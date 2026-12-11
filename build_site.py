@@ -10,7 +10,7 @@ from datetime import datetime
 import requests
 
 # ==========================================
-# CONFIGURAZIONE PORTALE (ricambiautocheck.it v1.0)
+# CONFIGURAZIONE PORTALE (ricambiautocheck.it v2.0 AutoTech)
 # ==========================================
 NOME_PORTALE = "RicambiAuto Check"
 DOMINIO_SITO = "https" + "://ricambiautocheck.it"
@@ -34,9 +34,26 @@ BESTSELLER_KEYWORDS = [
 ]
 
 CORE_CSS = r"""
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --carbon: #0b0f19;
+  --carbon-soft: #161e2e;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text: #0f172a;
+  --muted: #475569;
+  --orange: #f97316;
+  --orange-dark: #ea580c;
+  --cobalt: #2563eb;
+  --cobalt-dark: #1d4ed8;
+  --emerald: #16a34a;
+  --crimson: #dc2626;
+}
 *, *::before, *::after { box-sizing: border-box; }
 html { line-height: 1.55; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body { margin: 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f6f5f0; color: #141413; -webkit-font-smoothing: antialiased; }
+body { margin: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-decoration: none; }
 svg { display: inline-block; vertical-align: middle; flex-shrink: 0; }
 table { border-collapse: collapse; width: 100%; }
@@ -44,88 +61,115 @@ button, input, select { font-family: inherit; }
 button { cursor: pointer; border: none; }
 h1, h2, h3, p, ul { margin: 0; }
 ul { padding: 0; list-style: none; }
-input:focus, select:focus { outline: none; border-color: #0f2942; box-shadow: 0 0 0 3px rgba(15, 41, 66, 0.14); }
+input:focus, select:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.22); }
 
-.font-editorial { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.02em; }
+.font-display { font-family: 'Space Grotesk', 'Inter', sans-serif; letter-spacing: -0.025em; }
 .font-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
-.wrap-4 { max-width: 56rem; margin: 0 auto; padding: 0 1rem; }
-.wrap-5 { max-width: 66rem; margin: 0 auto; padding: 0 1rem; }
+.shell { max-width: 74rem; margin: 0 auto; padding: 0 1rem; }
+.shell-narrow { max-width: 64rem; margin: 0 auto; padding: 0 1rem; }
 
-.topbar { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 2px solid #0f2942; }
-.topbar-in { max-width: 66rem; margin: 0 auto; padding: 0 1rem; height: 4.25rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; }
-.brand-logo { display: flex; align-items: center; gap: 0.625rem; }
-.brand-mark { width: 2.25rem; height: 2.25rem; border-radius: 0.375rem; background: #0f2942; color: #fff; display: flex; align-items: center; justify-content: center; }
-.nav-links { display: flex; align-items: center; gap: 0.4rem; }
-.nav-link { display: none; font-size: 0.75rem; font-weight: 700; color: #57534e; padding: 0.375rem 0.5rem; }
-.nav-link:hover { color: #0f2942; }
-.nav-rev { display: none; font-size: 11px; font-family: 'JetBrains Mono', monospace; background: #f6f5f0; border: 1px solid #e2dfd7; padding: 0.25rem 0.625rem; border-radius: 0.25rem; color: #57534e; }
-.btn-nav { font-size: 0.75rem; font-weight: 700; background: #0f2942; color: #fff; padding: 0.5rem 0.75rem; border-radius: 0.25rem; }
+/* TOPBAR CARBON */
+.nav-bar { position: sticky; top: 0; z-index: 50; background: var(--carbon); color: #f8fafc; border-bottom: 1px solid #1e293b; }
+.nav-in { max-width: 74rem; margin: 0 auto; padding: 0 1rem; height: 4.15rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; }
+.logo-link { display: flex; align-items: center; gap: 0.65rem; }
+.logo-icon { width: 2.3rem; height: 2.3rem; border-radius: 0.5rem; background: linear-gradient(135deg, var(--orange), var(--orange-dark)); color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(249, 115, 22, 0.35); }
+.nav-menu { display: flex; align-items: center; gap: 0.35rem; }
+.nav-item { display: none; font-size: 0.8rem; font-weight: 600; color: #cbd5e1; padding: 0.4rem 0.65rem; border-radius: 0.375rem; transition: all 0.15s; }
+.nav-item:hover { background: var(--carbon-soft); color: #fff; }
+.nav-date { display: none; font-size: 11px; font-family: 'JetBrains Mono', monospace; background: var(--carbon-soft); border: 1px solid #334155; padding: 0.25rem 0.6rem; border-radius: 999px; color: #94a3b8; }
+.nav-cta { font-size: 0.75rem; font-weight: 700; background: #fff; color: var(--carbon); padding: 0.48rem 0.85rem; border-radius: 0.375rem; }
+.nav-cta:hover { background: #f1f5f9; }
 
-.hero-band { background: #efece4; border-bottom: 1px solid #e2dfd7; padding: 2.25rem 0; }
-.hero-white { background: #fff; border-bottom: 1px solid #e2dfd7; padding: 2.25rem 0; }
-.card { background: #fff; border: 1px solid #e2dfd7; border-radius: 0.75rem; box-shadow: 0 1px 2px rgba(20, 20, 19, 0.04); }
-.card-top { border-top: 4px solid #0f2942; overflow: hidden; }
-.card-err { border-top: 4px solid #c83218; overflow: hidden; }
-.card-head { padding: 1.5rem; background: #faf9f5; border-bottom: 1px solid #e2dfd7; }
-.card-body { padding: 1.5rem; }
-.box-soft { background: #faf9f5; border: 1px solid #e2dfd7; border-radius: 0.5rem; padding: 1rem; }
-.box-ok { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 0.5rem; padding: 1rem; }
-.box-warn { background: #fef2f0; border: 2px solid #c83218; border-radius: 0.5rem; padding: 1rem; }
-.box-amber { background: #fffbeb; border: 1px solid #fde68a; border-radius: 0.5rem; padding: 1rem; }
-.box-cad { background: #0b1f3a; border: 1px solid #0f2942; border-radius: 0.5rem; padding: 1rem; color: #fff; margin-bottom: 1.5rem; }
+/* HERO COCKPIT */
+.cockpit-hero { background: radial-gradient(circle at 85% 20%, #1e293b 0%, var(--carbon) 62%); color: #fff; padding: 2.75rem 0 2.5rem; border-bottom: 3px solid var(--orange); }
+.sub-hero { background: var(--surface); border-bottom: 1px solid var(--border); padding: 2rem 0; }
+.search-console { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 0.875rem; padding: 1rem; margin-top: 1.5rem; backdrop-filter: blur(8px); }
+.search-field { width: 100%; padding: 0.9rem 1.1rem; border-radius: 0.5rem; background: #fff; border: 2px solid transparent; color: var(--text); font-size: 0.95rem; font-weight: 500; }
 
-.badge { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 11px; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 0.25rem; border: 1px solid #e2dfd7; background: #fff; color: #0f2942; }
-.badge-ok { background: #f0fdf4; border-color: #bbf7d0; color: #14532d; font-family: 'JetBrains Mono', monospace; }
-.badge-red { background: #c83218; border-color: #c83218; color: #fff; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; }
-.badge-red-soft { background: #fef2f0; border-color: #f8c4ba; color: #c83218; }
-.badge-petrol { background: #0f2942; border-color: #0f2942; color: #fff; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; }
+/* SURFACES & PANELS */
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 0.875rem; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05); }
+.panel-accent { border-top: 4px solid var(--cobalt); overflow: hidden; }
+.panel-danger { border-top: 4px solid var(--crimson); overflow: hidden; }
+.panel-hdr { padding: 1.5rem; background: var(--surface); border-bottom: 1px solid var(--border); }
+.panel-cnt { padding: 1.5rem; }
+.tile-soft { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 0.625rem; padding: 1rem; }
+.tile-green { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 0.625rem; padding: 1rem; }
+.tile-alert { background: #fef2f2; border: 1px solid #fecaca; border-left: 5px solid var(--crimson); border-radius: 0.625rem; padding: 1rem 1.15rem; }
+.tile-warn { background: #fffbeb; border: 1px solid #fde68a; border-radius: 0.625rem; padding: 1rem; }
+.cad-box { background: var(--carbon); border: 1px solid #1e293b; border-radius: 0.75rem; padding: 1.1rem; color: #fff; margin-bottom: 1.5rem; }
 
-.jump-bar { display: flex; gap: 0.4rem; overflow-x: auto; white-space: nowrap; padding: 0.65rem 1.5rem; background: #fff; border-bottom: 1px solid #e2dfd7; }
-.jump-pill { font-size: 11px; font-weight: 700; color: #57534e; background: #f6f5f0; border: 1px solid #e2dfd7; padding: 0.3rem 0.65rem; border-radius: 0.25rem; }
-.jump-pill:hover { border-color: #0f2942; color: #0f2942; }
+/* TAGS & CHIPS */
+.tag { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 11px; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-alt); color: var(--text); }
+.tag-green { background: #dcfce7; border-color: #86efac; color: #166534; font-family: 'JetBrains Mono', monospace; }
+.tag-red { background: var(--crimson); border-color: var(--crimson); color: #fff; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; }
+.tag-red-light { background: #fee2e2; border-color: #fca5a5; color: #991b1b; }
+.tag-orange { background: rgba(249, 115, 22, 0.16); border-color: rgba(249, 115, 22, 0.45); color: #fdba74; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; }
+.tag-cobalt { background: #dbeafe; border-color: #93c5fd; color: #1e40af; font-family: 'JetBrains Mono', monospace; }
 
-.grid-2 { display: grid; grid-template-columns: 1fr; gap: 0.75rem; }
-.grid-3 { display: grid; grid-template-columns: 1fr; gap: 0.875rem; }
-.grid-4 { display: grid; grid-template-columns: 1fr; gap: 0.875rem; }
+.anchor-strip { display: flex; gap: 0.45rem; overflow-x: auto; white-space: nowrap; padding: 0.75rem 1.5rem; background: var(--surface-alt); border-bottom: 1px solid var(--border); }
+.anchor-link { font-size: 11px; font-weight: 700; color: var(--muted); background: #fff; border: 1px solid var(--border); padding: 0.32rem 0.75rem; border-radius: 999px; transition: all 0.15s; }
+.anchor-link:hover { border-color: var(--cobalt); color: var(--cobalt); }
 
-.btn-amz { display: flex; align-items: center; justify-content: center; gap: 0.5rem; background: #f59e0b; color: #141413; font-weight: 800; font-size: 0.875rem; padding: 0.85rem 1.1rem; border-radius: 0.375rem; transition: background 0.15s; }
-.btn-amz:hover { background: #d97706; }
-.btn-eby { display: flex; align-items: center; justify-content: center; gap: 0.5rem; background: #1d4ed8; color: #fff; font-weight: 800; font-size: 0.875rem; padding: 0.85rem 1.1rem; border-radius: 0.375rem; transition: background 0.15s; }
-.btn-eby:hover { background: #1e40af; }
-.btn-petrol { display: flex; align-items: center; justify-content: center; gap: 0.5rem; background: #0f2942; color: #fff; font-weight: 800; font-size: 0.875rem; padding: 0.85rem 1.1rem; border-radius: 0.375rem; transition: background 0.15s; }
-.btn-petrol:hover { background: #091b2c; }
-.btn-ink { display: flex; align-items: center; justify-content: center; gap: 0.5rem; background: #141413; color: #fff; font-weight: 800; font-size: 0.875rem; padding: 0.85rem 1.1rem; border-radius: 0.375rem; transition: background 0.15s; }
-.btn-ink:hover { background: #0f2942; }
-.btn-sm { font-size: 11px; font-weight: 700; background: #fff; color: #141413; border: 1px solid #cfc9bc; padding: 0.3rem 0.6rem; border-radius: 0.25rem; }
-.btn-sm:hover { background: #efece4; }
+/* GRIDS */
+.cols-2 { display: grid; grid-template-columns: 1fr; gap: 0.85rem; }
+.cols-3 { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.cols-4 { display: grid; grid-template-columns: 1fr; gap: 0.85rem; }
+.dash-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
 
-.tbl-wrap { border: 1px solid #e2dfd7; border-radius: 0.5rem; overflow: hidden; background: #fff; margin-bottom: 1.5rem; }
-.tbl-head { background: #faf9f5; padding: 0.75rem 1rem; border-bottom: 1px solid #e2dfd7; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
-.tbl th { background: #faf9f5; padding: 0.65rem 0.9rem; font-size: 0.75rem; font-weight: 700; color: #57534e; text-align: left; border-bottom: 1px solid #e2dfd7; }
-.tbl td { padding: 0.7rem 0.9rem; font-size: 0.8125rem; border-top: 1px solid #e2dfd7; vertical-align: middle; }
+/* BUTTONS */
+.cta-amz { display: flex; align-items: center; justify-content: center; gap: 0.5rem; background: #f59e0b; color: #0f172a; font-weight: 800; font-size: 0.875rem; padding: 0.85rem 1.1rem; border-radius: 0.5rem; transition: all 0.15s; box-shadow: 0 2px 6px rgba(245, 158, 11, 0.25); }
+.cta-amz:hover { background: #d97706; transform: translateY(-1px); }
+.cta-eby { display: flex; align-items: center; justify-content: center; gap: 0.5rem; background: var(--cobalt); color: #fff; font-weight: 800; font-size: 0.875rem; padding: 0.85rem 1.1rem; border-radius: 0.5rem; transition: all 0.15s; }
+.cta-eby:hover { background: var(--cobalt-dark); transform: translateY(-1px); }
+.cta-orange { display: flex; align-items: center; justify-content: center; gap: 0.5rem; background: var(--orange); color: #fff; font-weight: 800; font-size: 0.875rem; padding: 0.85rem 1.1rem; border-radius: 0.5rem; transition: all 0.15s; }
+.cta-orange:hover { background: var(--orange-dark); }
+.cta-carbon { display: flex; align-items: center; justify-content: center; gap: 0.5rem; background: var(--carbon); color: #fff; font-weight: 800; font-size: 0.875rem; padding: 0.85rem 1.1rem; border-radius: 0.5rem; transition: all 0.15s; }
+.cta-carbon:hover { background: #1e293b; }
+.pill-btn { font-size: 11px; font-weight: 700; background: #fff; color: var(--text); border: 1px solid var(--border-strong); padding: 0.35rem 0.7rem; border-radius: 0.375rem; transition: all 0.15s; }
+.pill-btn:hover { background: var(--surface-alt); border-color: var(--text); }
+.pill-dark { font-size: 11px; font-weight: 600; background: rgba(255,255,255,0.08); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.16); padding: 0.3rem 0.65rem; border-radius: 0.375rem; transition: all 0.15s; }
+.pill-dark:hover { background: var(--orange); border-color: var(--orange); color: #fff; }
 
-.m-card { display: flex; flex-direction: column; justify-content: space-between; background: #fff; padding: 1.15rem; border-radius: 0.5rem; border: 1px solid #e2dfd7; transition: all 0.15s; }
-.m-card:hover { border-color: #0f2942; box-shadow: 0 6px 16px rgba(15, 41, 66, 0.08); }
-.sticky-mob { position: fixed; bottom: 0; left: 0; right: 0; z-index: 40; background: #fff; border-top: 2px solid #0f2942; padding: 0.55rem 0.75rem; box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08); }
+/* TABLES */
+.data-box { border: 1px solid var(--border); border-radius: 0.75rem; overflow: hidden; background: #fff; margin-bottom: 1.5rem; }
+.data-hdr { background: var(--surface-alt); padding: 0.8rem 1.1rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.data-tbl th { background: var(--surface-alt); padding: 0.7rem 1rem; font-size: 0.75rem; font-weight: 700; color: var(--muted); text-align: left; border-bottom: 1px solid var(--border); }
+.data-tbl td { padding: 0.75rem 1rem; font-size: 0.825rem; border-top: 1px solid var(--border); vertical-align: middle; }
+.data-tbl tr:hover td { background: #f8fafc; }
 
-.footer { background: #fff; color: #57534e; border-top: 2px solid #0f2942; margin-top: 3.5rem; padding: 2.5rem 0 4.5rem; }
+/* VEHICLE CARDS & QUICK TILES */
+.cat-tile { display: flex; align-items: center; gap: 0.85rem; background: #fff; border: 1px solid var(--border); border-radius: 0.75rem; padding: 1rem; transition: all 0.15s; }
+.cat-tile:hover { border-color: var(--orange); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06); }
+.cat-ico { width: 2.65rem; height: 2.65rem; border-radius: 0.625rem; background: #fff7ed; color: var(--orange-dark); display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid #fed7aa; }
+
+.v-card { display: flex; flex-direction: column; justify-content: space-between; background: #fff; padding: 1.2rem; border-radius: 0.75rem; border: 1px solid var(--border); border-left: 4px solid var(--cobalt); transition: all 0.15s; }
+.v-card:hover { border-color: var(--cobalt); box-shadow: 0 10px 22px rgba(37, 99, 235, 0.08); transform: translateY(-2px); }
+.v-card[data-cat="moto-e-scooter"] { border-left-color: var(--orange); }
+.v-card[data-cat="suv-e-crossover"] { border-left-color: var(--emerald); }
+.v-card[data-cat="auto-ibride"] { border-left-color: #0891b2; }
+
+.mob-dock { position: fixed; bottom: 0; left: 0; right: 0; z-index: 40; background: var(--carbon); border-top: 2px solid var(--orange); padding: 0.6rem 0.75rem; box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.25); }
+.site-footer { background: var(--carbon); color: #94a3b8; border-top: 3px solid var(--orange); margin-top: 4rem; padding: 2.75rem 0 4.75rem; }
+.site-footer a:hover { color: #fff; }
 .hidden { display: none !important; }
-.bg-verify-active { background: #15803d !important; color: #fff !important; border-color: #15803d !important; }
-.box-checked { background: #dcfce7 !important; border-color: #15803d !important; }
+.bg-verify-active { background: #16a34a !important; color: #fff !important; border-color: #16a34a !important; }
+.box-checked { background: #dcfce7 !important; border-color: #16a34a !important; }
 
 @media (min-width: 640px) {
-  .wrap-4, .wrap-5 { padding: 0 1.5rem; }
-  .nav-link { display: inline-block; }
-  .card-head, .card-body { padding: 1.75rem; }
-  .grid-2 { grid-template-columns: repeat(2, 1fr); }
-  .grid-3 { grid-template-columns: repeat(3, 1fr); }
-  .grid-4 { grid-template-columns: repeat(2, 1fr); }
-  .sticky-mob { display: none; }
-  .footer { padding-bottom: 2.5rem; }
+  .shell, .shell-narrow { padding: 0 1.5rem; }
+  .nav-item { display: inline-block; }
+  .panel-hdr, .panel-cnt { padding: 1.75rem; }
+  .cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .cols-4 { grid-template-columns: repeat(2, 1fr); }
+  .mob-dock { display: none; }
+  .site-footer { padding-bottom: 2.75rem; }
 }
-@media (min-width: 900px) {
-  .nav-rev { display: inline-flex; }
-  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+@media (min-width: 960px) {
+  .nav-date { display: inline-flex; }
+  .cols-4 { grid-template-columns: repeat(4, 1fr); }
+  .dash-grid { grid-template-columns: 1.65fr 1fr; align-items: start; }
+  .sticky-side { position: sticky; top: 5.15rem; }
 }
 """
 
@@ -290,15 +334,15 @@ def get_vehicle_blueprint_svg(item):
     polo_lbl = "POLO SX (+)" if "sx" in item["dimensioni_batteria_mm"].lower() else "POLO DX (+)"
 
     if moto:
-        body = f'<rect x="125" y="42" width="170" height="76" rx="6" fill="#0f2942" stroke="#38bdf8" stroke-width="1.8"/><rect x="142" y="34" width="24" height="8" rx="1" fill="#1e3a5f" stroke="#94a3b8" stroke-width="1.5"/><rect x="254" y="34" width="24" height="8" rx="1" fill="#7f1d1d" stroke="#f87171" stroke-width="1.5"/><text x="210" y="75" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="11" font-weight="bold">{din_esc}</text><text x="210" y="93" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="9">OEM: {oem_esc}</text><text x="210" y="143" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="10">Vano Batteria: {dim_esc}</text>'
-        sub = "TAVOLA 01 — SCHEMA BATTERIA AGM MOTO / SCOOTER (12V DC)"
+        body = f'<rect x="125" y="42" width="170" height="76" rx="6" fill="#161e2e" stroke="#f97316" stroke-width="1.8"/><rect x="142" y="34" width="24" height="8" rx="1" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/><rect x="254" y="34" width="24" height="8" rx="1" fill="#7f1d1d" stroke="#f87171" stroke-width="1.5"/><text x="210" y="75" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="11" font-weight="bold">{din_esc}</text><text x="210" y="93" text-anchor="middle" fill="#fdba74" font-family="monospace" font-size="9">OEM: {oem_esc}</text><text x="210" y="143" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="10">Vano Batteria: {dim_esc}</text>'
+        sub = "SCHEMA 01 — BATTERIA AGM MOTO / SCOOTER (12V DC)"
     else:
         tergi_esc = html.escape(item["spazzole_tergicristallo"].split("(")[0].strip())
         gomme_esc = html.escape(item["misure_pneumatici"].split(",")[0].strip())
-        body = f'<rect x="65" y="42" width="150" height="74" rx="5" fill="#0f2942" stroke="#38bdf8" stroke-width="1.8"/><rect x="82" y="34" width="22" height="8" fill="#1e3a5f" stroke="#94a3b8" stroke-width="1.4"/><rect x="176" y="34" width="22" height="8" fill="#7f1d1d" stroke="#f87171" stroke-width="1.4"/><text x="140" y="74" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="10.5" font-weight="bold">{din_esc}</text><text x="140" y="91" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="8.5">{polo_lbl}</text><rect x="235" y="42" width="155" height="33" rx="4" fill="#0f2942" stroke="#fbbf24" stroke-width="1.5"/><text x="312" y="62" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="8.5">Tergi: {tergi_esc}</text><rect x="235" y="83" width="155" height="33" rx="4" fill="#0f2942" stroke="#34d399" stroke-width="1.5"/><text x="312" y="103" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="8.5">Gomma: {gomme_esc}</text><text x="210" y="143" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="10">Quota Alloggiamento DIN: {dim_esc}</text>'
-        sub = "TAVOLA 01 — BLUEPRINT BATTERIA DIN, TERGICRISTALLI E PNEUMATICI"
+        body = f'<rect x="55" y="40" width="155" height="76" rx="6" fill="#161e2e" stroke="#f97316" stroke-width="1.8"/><rect x="74" y="32" width="22" height="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.4"/><rect x="170" y="32" width="22" height="8" fill="#991b1b" stroke="#f87171" stroke-width="1.4"/><text x="132" y="73" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="10.5" font-weight="bold">{din_esc}</text><text x="132" y="90" text-anchor="middle" fill="#fdba74" font-family="monospace" font-size="8.5">{polo_lbl}</text><rect x="228" y="40" width="165" height="34" rx="5" fill="#161e2e" stroke="#38bdf8" stroke-width="1.5"/><text x="310" y="61" text-anchor="middle" fill="#bae6fd" font-family="monospace" font-size="8.5">Tergi: {tergi_esc}</text><rect x="228" y="82" width="165" height="34" rx="5" fill="#161e2e" stroke="#34d399" stroke-width="1.5"/><text x="310" y="103" text-anchor="middle" fill="#a7f3d0" font-family="monospace" font-size="8.5">Gomma: {gomme_esc}</text><text x="210" y="143" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="10">Alloggiamento DIN: {dim_esc}</text>'
+        sub = "DIAGRAMMA 01 — QUOTE BATTERIA DIN, TERGICRISTALLI E PNEUMATICI"
 
-    return f'<div class="box-cad"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;margin-bottom:0.6rem"><span class="font-mono" style="font-size:11px;font-weight:700;color:#7dd3fc">{sub}</span><span class="font-mono" style="font-size:11px;color:#cbd5e1">OEM: {oem_esc}</span></div><svg viewBox="0 0 420 156" style="width:100%;max-height:175px" role="img" aria-label="Schema tecnico veicolo"><defs><pattern id="cadGrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16355c" stroke-width="0.8"/></pattern></defs><rect width="420" height="156" rx="4" fill="#0b1f3a"/><rect width="420" height="156" rx="4" fill="url(#cadGrid)"/>{body}</svg></div>'
+    return f'<div class="cad-box"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;margin-bottom:0.65rem"><span class="font-mono" style="font-size:11px;font-weight:700;color:#fdba74">{sub}</span><span class="font-mono" style="font-size:11px;color:#94a3b8">OEM: {oem_esc}</span></div><svg viewBox="0 0 420 156" style="width:100%;max-height:175px" role="img" aria-label="Schema tecnico veicolo"><defs><pattern id="cadGrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1e293b" stroke-width="0.9"/></pattern></defs><rect width="420" height="156" rx="6" fill="#0b0f19"/><rect width="420" height="156" rx="6" fill="url(#cadGrid)"/>{body}</svg></div>'
 
 
 def discover_gemini_models():
@@ -432,11 +476,11 @@ def build_affiliate_links(item, suffix=""):
 
     raw_batt = f"batteria {v_name} {din_s}"
     if moto:
-        raw_sec = f"mantenitore carica batteria moto 12v agm"
-        sec_title = "Mantenitore di Carica Intelligente 12V AGM/Litio"
+        raw_sec = "mantenitore carica batteria moto 12v agm"
+        sec_title = "Mantenitore di Carica 12V AGM/Litio"
         raw_ter = f"olio motore filtro {v_name}"
         ter_title = f"Kit Tagliando Olio e Filtro {v_name}"
-        raw_acc = f"avviatore emergenza moto auto litio"
+        raw_acc = "avviatore emergenza moto auto litio"
         acc_title = "Avviatore Portatile di Emergenza al Litio"
     else:
         raw_sec = f"spazzole tergicristallo bosch aerotwin {v_name}"
@@ -445,7 +489,7 @@ def build_affiliate_links(item, suffix=""):
         raw_ter = f"catene neve 7mm calze omologate {first_tire}"
         ter_title = f"Catene 7 mm e Calze Omologate ({first_tire})"
         lamp_clean = clean_search_term(item["lampadine_fari"])
-        raw_acc = f"lampadine auto {lamp_clean} omologate" if "led" not in lamp_clean.lower() else f"avviatore emergenza auto batteria litio"
+        raw_acc = f"lampadine auto {lamp_clean} omologate" if "led" not in lamp_clean.lower() else "avviatore emergenza auto batteria litio"
         acc_title = f"Lampadine Fari Omologate ({lamp_clean})" if "led" not in lamp_clean.lower() else "Avviatore Portatile di Emergenza 12V"
 
     tag_s = f"-{suffix}" if suffix else ""
@@ -468,11 +512,11 @@ def build_affiliate_links(item, suffix=""):
 def get_head_assets(title, desc, canonical_url, extra_head=""):
     fonts_api = "https" + "://fonts.googleapis.com"
     fonts_cdn = "https" + "://fonts.gstatic.com"
-    return f"""<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{canonical_url}"><meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="{NOME_PORTALE}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{canonical_url}"><link rel="preconnect" href="{fonts_api}"><link rel="preconnect" href="{fonts_cdn}" crossorigin><link href="{fonts_api}/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>{CORE_CSS}</style>{extra_head}"""
+    return f"""<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{canonical_url}"><meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="{NOME_PORTALE}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{canonical_url}"><link rel="preconnect" href="{fonts_api}"><link rel="preconnect" href="{fonts_cdn}" crossorigin><link href="{fonts_api}/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet"><style>{CORE_CSS}</style>{extra_head}"""
 
 
 def get_navbar(today_str):
-    return f"""<header class="topbar"><div class="topbar-in"><a href="/" class="brand-logo"><div class="brand-mark"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M7 6V4h3v2M14 6V4h3v2M8 12h2M14 12h2M15 11v2"/></svg></div><div><div style="display:flex;align-items:center;gap:0.35rem"><span class="font-editorial" style="font-weight:800;font-size:1.1rem;line-height:1">RicambiAuto</span><span class="badge-red" style="font-size:10px;padding:1px 5px;border-radius:3px">OEM</span></div><span style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:#78716c;display:block;margin-top:2px">Archivio Tecnico Auto &amp; Moto</span></div></a><div class="nav-links"><span class="nav-rev">Rev. {today_str}</span><a href="/categoria/utilitarie-e-citycar/" class="nav-link">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-link">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-link">SUV</a><a href="/categoria/auto-ibride/" class="nav-link">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-link">Moto</a><a href="/" class="btn-nav">Indice</a></div></div></header>"""
+    return f"""<header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">DATABASE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. {today_str}</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>"""
 
 
 def get_footer(brands_list, din_list, tires_list):
@@ -481,79 +525,71 @@ def get_footer(brands_list, din_list, tires_list):
     tire_links = " &middot; ".join([f'<a href="/gomme/{t["slug"]}/" class="font-mono">{html.escape(t["label"])}</a>' for t in tires_list[:15]])
     cat_links = " &middot; ".join([f'<a href="/categoria/{s}/">{m["short"]}</a>' for s, m in CATEGORIES_META.items()])
     prob_links = " &middot; ".join([f'<a href="/problema/{s}/">{m["short"]}</a>' for s, m in PROBLEM_HUBS.items()])
-    return f"""<footer class="footer"><div class="wrap-5"><div style="border-bottom:1px solid #e2dfd7;padding-bottom:1.25rem;margin-bottom:1.25rem;font-size:0.75rem;line-height:1.7"><p style="margin-bottom:0.5rem"><strong style="color:#141413">Categorie Veicoli:</strong> {cat_links} &middot; <a href="/mappa-completa/" style="color:#0f2942;font-weight:700">Indice Completo Sito</a></p><p style="margin-bottom:0.5rem"><strong style="color:#141413">Guide Rapide:</strong> {prob_links}</p><p style="margin-bottom:0.5rem"><strong style="color:#141413">Costruttori:</strong> {brand_links}</p><p style="margin-bottom:0.5rem"><strong style="color:#141413">Batterie DIN / AGM:</strong> {din_links}</p><p><strong style="color:#141413">Misure Pneumatici:</strong> {tire_links}</p></div><div class="grid-3" style="font-size:0.75rem;line-height:1.6;padding-bottom:1.25rem;border-bottom:1px solid #e2dfd7"><div><strong style="color:#141413;display:block;margin-bottom:0.3rem">{NOME_PORTALE} Italia</strong>Archivio tecnico indipendente. I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono usati al solo scopo descrittivo di compatibilità (Art. 21 CPI).</div><div><strong style="color:#141413;display:block;margin-bottom:0.3rem">Protocollo di Verifica</strong>Dati incrociati con tabelle DIN, libretti d'uso e cataloghi ufficiali. <a href="/metodo-di-verifica/" style="color:#0f2942;font-weight:700">Leggi il metodo &rarr;</a></div><div><strong style="color:#141413;display:block;margin-bottom:0.3rem">Informativa Affiliazione</strong>In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei. Il sito partecipa inoltre a eBay Partner Network senza sovrapprezzo per l'utente.</div></div><div style="padding-top:1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;font-size:0.75rem;color:#78716c"><span>&copy; {datetime.now().year} {NOME_PORTALE} (ricambiautocheck.it)</span><div style="display:flex;gap:1rem"><a href="/metodo-di-verifica/">Metodo</a><a href="/privacy-e-note-legali/">Privacy &amp; Note Legali</a><a href="/mappa-completa/">Mappa HTML</a><a href="/" style="color:#0f2942;font-weight:700">Torna all'indice &uarr;</a></div></div></div></footer>"""
+    return f"""<footer class="site-footer"><div class="shell"><div style="border-bottom:1px solid #1e293b;padding-bottom:1.35rem;margin-bottom:1.35rem;font-size:0.75rem;line-height:1.8"><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Segmenti:</strong> {cat_links} &middot; <a href="/mappa-completa/" style="color:#fdba74;font-weight:700">Indice Completo Sito</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Guide Tecniche:</strong> {prob_links}</p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Costruttori:</strong> {brand_links}</p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Sigle Batteria DIN:</strong> {din_links}</p><p><strong style="color:#f8fafc">Misure Pneumatici:</strong> {tire_links}</p></div><div class="cols-3" style="font-size:0.75rem;line-height:1.65;padding-bottom:1.35rem;border-bottom:1px solid #1e293b"><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">{NOME_PORTALE} Italia</strong>Archivio tecnico indipendente. I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono usati al solo scopo descrittivo di compatibilità (Art. 21 CPI).</div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Verifica Specifiche</strong>Dati incrociati con tabelle DIN, libretti d'uso e cataloghi ufficiali. <a href="/metodo-di-verifica/" style="color:#fdba74;font-weight:700">Protocollo &rarr;</a></div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Trasparenza Affiliazione</strong>In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei. Il portale partecipa inoltre a eBay Partner Network senza sovrapprezzo per l'utente.</div></div><div style="padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;font-size:0.75rem"><span>&copy; {datetime.now().year} {NOME_PORTALE} &mdash; ricambiautocheck.it</span><div style="display:flex;gap:1rem"><a href="/metodo-di-verifica/">Metodo</a><a href="/privacy-e-note-legali/">Privacy &amp; Note Legali</a><a href="/mappa-completa/">Mappa Sito</a><a href="/" style="color:#fdba74;font-weight:700">Torna su &uarr;</a></div></div></div></footer>"""
 
 
-def get_affiliate_block(item, amz_bat, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, page_url, suffix="main"):
+def get_buy_sidebar(item, amz_bat, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, page_url, suffix="side"):
     din_s = extract_din_short(item["codice_batteria_din"])
     oem_s = clean_search_term(item["codice_oem"])
     code_js = oem_s.replace("'", "\\'")
     btn_id = f"copyBtn_{suffix}"
     wa_url = f"[https://api.whatsapp.com/send?text=](https://api.whatsapp.com/send?text=){urllib.parse.quote(f'Scheda {format_vehicle_name(item)} - Batteria {din_s} (OEM {oem_s}): {page_url}')}"
 
-    return f"""<div class="box-warn" style="margin-bottom:1.25rem">
-        <div style="display:flex;align-items:center;gap:0.45rem;margin-bottom:0.35rem">
-            <span class="badge-red" style="font-size:10px;padding:2px 6px;border-radius:3px">ATTENZIONE COMPATIBILITÀ</span>
-            <strong style="font-size:0.8rem;color:#991b1b">Verifica tecnica obbligatoria prima dell'acquisto</strong>
-        </div>
-        <p style="font-size:0.825rem;color:#7f1d1d;line-height:1.55">{html.escape(item['avviso_compatibilita'])}</p>
-    </div>
-
-    <div id="prezzi" class="box-ok" style="margin-bottom:1.25rem">
-        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.5rem;margin-bottom:0.75rem">
-            <strong style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.05em;color:#14532d">Checklist Pre-Ordine (Tocca i 3 riquadri per confermare)</strong>
-            <div style="display:flex;gap:0.4rem">
-                <button type="button" id="{btn_id}" onclick="copyCodeText('{code_js}', '{btn_id}')" class="btn-sm">Copia Codice OEM</button>
-                <a href="{wa_url}" target="_blank" rel="noopener" class="btn-sm" style="color:#14532d">WhatsApp</a>
+    return f"""<div id="prezzi" style="display:flex;flex-direction:column;gap:1rem">
+        <div class="panel" style="border:2px solid var(--cobalt);padding:1.25rem">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.65rem">
+                <span class="tag tag-cobalt">01. BATTERIA VERIFICATA</span>
+                <span class="font-mono" style="font-weight:800;font-size:0.85rem;color:#16a34a">{html.escape(item['fascia_prezzo_batteria'])}</span>
             </div>
-        </div>
-        <div class="grid-3" style="font-size:0.75rem">
-            <div onclick="togglePreCheck(this)" data-checked="0" style="cursor:pointer;background:#fff;padding:0.7rem;border-radius:0.375rem;border:1px solid #bbf7d0">
-                <div style="display:flex;justify-content:space-between;font-size:10px"><span style="color:#78716c;font-weight:700">01. SIGLA DIN / TECNOLOGIA</span><span class="chk-state font-mono" style="color:#15803d;font-weight:700">Tocca per confermare</span></div>
-                <strong class="font-mono" style="color:#14532d;display:block;margin-top:0.25rem">{html.escape(item['codice_batteria_din'])}</strong>
-            </div>
-            <div onclick="togglePreCheck(this)" data-checked="0" style="cursor:pointer;background:#fff;padding:0.7rem;border-radius:0.375rem;border:1px solid #bbf7d0">
-                <div style="display:flex;justify-content:space-between;font-size:10px"><span style="color:#78716c;font-weight:700">02. MISURE &amp; POLO POSITIVO</span><span class="chk-state font-mono" style="color:#15803d;font-weight:700">Tocca per confermare</span></div>
-                <strong class="font-mono" style="display:block;margin-top:0.25rem">{html.escape(item['dimensioni_batteria_mm'])}</strong>
-            </div>
-            <div onclick="togglePreCheck(this)" data-checked="0" style="cursor:pointer;background:#fff;padding:0.7rem;border-radius:0.375rem;border:1px solid #bbf7d0">
-                <div style="display:flex;justify-content:space-between;font-size:10px"><span style="color:#78716c;font-weight:700">03. CODICE OEM RIFERIMENTO</span><span class="chk-state font-mono" style="color:#15803d;font-weight:700">Tocca per confermare</span></div>
-                <strong class="font-mono" style="display:block;margin-top:0.25rem">{html.escape(item['codice_oem'])}</strong>
-            </div>
-        </div>
-    </div>
-
-    <div style="display:flex;flex-direction:column;gap:0.9rem;margin-bottom:1.5rem">
-        <div style="padding:1.15rem;border-radius:0.5rem;border:2px solid #0f2942;background:#fff">
-            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;margin-bottom:0.75rem">
-                <div><span class="badge badge-red-soft" style="font-size:10px">01. Batteria Avviamento Verificata</span><h2 style="font-size:1rem;font-weight:800;margin-top:0.35rem">Batteria {html.escape(din_s)} ({html.escape(item['fascia_prezzo_batteria'])})</h2></div>
-                <span style="font-size:0.75rem;color:#78716c">Consegna rapida e reso 30 gg</span>
-            </div>
-            <div class="grid-2">
-                <a href="{amz_bat}" target="_blank" rel="nofollow sponsored noopener" class="btn-amz">Verifica Prezzo su Amazon.it &rarr;</a>
-                <a href="{eby_bat}" target="_blank" rel="nofollow sponsored noopener" class="btn-eby">Confronta su eBay.it &rarr;</a>
+            <h2 class="font-display" style="font-size:1.1rem;font-weight:800;margin-bottom:0.25rem">Batteria {html.escape(din_s)}</h2>
+            <p class="font-mono" style="font-size:0.75rem;color:var(--muted);margin-bottom:0.9rem">{html.escape(item['dimensioni_batteria_mm'])}</p>
+            <div style="display:flex;flex-direction:column;gap:0.55rem">
+                <a href="{amz_bat}" target="_blank" rel="nofollow sponsored noopener" class="cta-amz">Verifica Prezzo su Amazon.it &rarr;</a>
+                <a href="{eby_bat}" target="_blank" rel="nofollow sponsored noopener" class="cta-eby">Confronta su eBay.it &rarr;</a>
             </div>
         </div>
 
-        <div style="padding:1.15rem;border-radius:0.5rem;border:1px solid #e2dfd7;background:#fff">
-            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;margin-bottom:0.75rem">
-                <div><span class="badge" style="font-size:10px">02. Manutenzione Periodica</span><h2 style="font-size:1rem;font-weight:800;margin-top:0.35rem">{html.escape(sec_title)} ({html.escape(item['fascia_prezzo_tergi'])})</h2></div>
-                <span style="font-size:0.75rem;color:#78716c">Attacco specifico verificato</span>
+        <div class="panel" style="padding:1.25rem">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.6rem">
+                <span class="tag">02. MANUTENZIONE</span>
+                <span class="font-mono" style="font-weight:700;font-size:0.8rem;color:var(--muted)">{html.escape(item['fascia_prezzo_tergi'])}</span>
             </div>
-            <div class="grid-2">
-                <a href="{amz_sec}" target="_blank" rel="nofollow sponsored noopener" class="btn-petrol">Vedi su Amazon.it &rarr;</a>
-                <a href="{eby_sec}" target="_blank" rel="nofollow sponsored noopener" class="btn-ink">Confronta su eBay.it &rarr;</a>
+            <h3 style="font-size:0.95rem;font-weight:800;margin-bottom:0.85rem">{html.escape(sec_title)}</h3>
+            <div style="display:flex;flex-direction:column;gap:0.5rem">
+                <a href="{amz_sec}" target="_blank" rel="nofollow sponsored noopener" class="cta-orange" style="padding:0.7rem 1rem;font-size:0.8rem">Vedi su Amazon.it &rarr;</a>
+                <a href="{eby_sec}" target="_blank" rel="nofollow sponsored noopener" class="cta-carbon" style="padding:0.7rem 1rem;font-size:0.8rem">Vedi su eBay.it &rarr;</a>
             </div>
         </div>
 
-        <div class="grid-2">
-            <div class="box-soft" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.65rem">
-                <div><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#78716c">03. Dotazione Stagionale</span><p style="font-size:0.85rem;font-weight:800;margin-top:0.15rem">{html.escape(ter_title)}</p></div>
-                <a href="{amz_ter}" target="_blank" rel="nofollow sponsored noopener" class="btn-sm" style="text-align:center;padding:0.55rem">Controlla su Amazon.it &rarr;</a>
+        <div class="panel" style="padding:1.15rem">
+            <span class="tag" style="margin-bottom:0.65rem">03. DOTAZIONE &amp; SICUREZZA</span>
+            <div style="display:flex;flex-direction:column;gap:0.65rem;margin-top:0.4rem">
+                <a href="{amz_ter}" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span>{html.escape(ter_title)}</span><span style="color:var(--orange-dark)">Amazon &rarr;</span></a>
+                <a href="{amz_acc}" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span>{html.escape(acc_title)}</span><span style="color:var(--orange-dark)">Amazon &rarr;</span></a>
             </div>
-            <div class="box-soft" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.65rem">
-                <div><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#78716c">04. Sicurezza &amp; Emergenza</span><p style="font-size:0.85rem;font-weight:800;margin-top:0.15rem">{html.escape(acc_title)}</p></div>
-                <a href="{amz_acc}" target="_blank" rel="nofollow sponsored noopener" class="btn-sm" style="text-align:center;padding:0.55rem">Controlla su Amazon.it &rarr;</a>
+        </div>
+
+        <div class="tile-green">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.65rem">
+                <strong style="font-size:11px;text-transform:uppercase;color:#166534">Checklist Pre-Ordine</strong>
+                <div style="display:flex;gap:0.35rem">
+                    <button type="button" id="{btn_id}" onclick="copyCodeText('{code_js}', '{btn_id}')" class="pill-btn">Copia OEM</button>
+                    <a href="{wa_url}" target="_blank" rel="noopener" class="pill-btn" style="color:#166534">WhatsApp</a>
+                </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.75rem">
+                <div onclick="togglePreCheck(this)" data-checked="0" style="cursor:pointer;background:#fff;padding:0.6rem 0.75rem;border-radius:0.5rem;border:1px solid #86efac">
+                    <div style="display:flex;justify-content:space-between;font-size:10px"><span style="color:var(--muted);font-weight:700">1. SIGLA DIN</span><span class="chk-state font-mono" style="color:#16a34a;font-weight:700">Tocca per confermare</span></div>
+                    <strong class="font-mono" style="color:#166534;display:block;margin-top:2px">{html.escape(item['codice_batteria_din'])}</strong>
+                </div>
+                <div onclick="togglePreCheck(this)" data-checked="0" style="cursor:pointer;background:#fff;padding:0.6rem 0.75rem;border-radius:0.5rem;border:1px solid #86efac">
+                    <div style="display:flex;justify-content:space-between;font-size:10px"><span style="color:var(--muted);font-weight:700">2. VANO &amp; POLO</span><span class="chk-state font-mono" style="color:#16a34a;font-weight:700">Tocca per confermare</span></div>
+                    <strong class="font-mono" style="display:block;margin-top:2px">{html.escape(item['dimensioni_batteria_mm'])}</strong>
+                </div>
+                <div onclick="togglePreCheck(this)" data-checked="0" style="cursor:pointer;background:#fff;padding:0.6rem 0.75rem;border-radius:0.5rem;border:1px solid #86efac">
+                    <div style="display:flex;justify-content:space-between;font-size:10px"><span style="color:var(--muted);font-weight:700">3. CODICE OEM</span><span class="chk-state font-mono" style="color:#16a34a;font-weight:700">Tocca per confermare</span></div>
+                    <strong class="font-mono" style="display:block;margin-top:2px">{html.escape(item['codice_oem'])}</strong>
+                </div>
             </div>
         </div>
     </div>"""
@@ -564,7 +600,7 @@ def get_related_grid(item, db):
     if len(related) < 4:
         related.extend([x for x in db if x["categoria"] == item["categoria"] and x["id"] != item["id"] and x not in related][:4 - len(related)])
     return "".join([
-        f'<a href="/modello/{r["id"]}/" class="m-card"><div><span class="badge" style="font-size:10px">{html.escape(r["marca"])}</span><p style="font-weight:700;font-size:0.875rem;margin-top:0.5rem">{html.escape(format_vehicle_name(r))}</p></div><p class="font-mono" style="font-size:0.75rem;color:#78716c;margin-top:0.5rem">{html.escape(extract_din_short(r["codice_batteria_din"]))}</p></a>'
+        f'<a href="/modello/{r["id"]}/" class="v-card" data-cat="{get_cat_group(r["categoria"])}"><div><span class="tag" style="font-size:10px">{html.escape(r["marca"])}</span><p class="font-display" style="font-weight:800;font-size:0.95rem;margin-top:0.55rem">{html.escape(format_vehicle_name(r))}</p></div><p class="font-mono" style="font-size:0.75rem;color:var(--cobalt);font-weight:700;margin-top:0.65rem">{html.escape(extract_din_short(r["codice_batteria_din"]))} &rarr;</p></a>'
         for r in related[:4]
     ])
 
@@ -580,7 +616,6 @@ def generate_model_page(item, db, brands_list, din_list, tires_list, din_map, to
     v_name = format_vehicle_name(item)
     din_s = extract_din_short(item["codice_batteria_din"])
     oem_s = clean_search_term(item["codice_oem"])
-    oem_js = oem_s.replace("'", "\\'")
     low_p, high_p = parse_price_range(item["fascia_prezzo_batteria"])
 
     title = f"Batteria, Tergicristalli e Catene {v_name} ({din_s}) - Compatibilità e Prezzi {today_str}"
@@ -590,30 +625,30 @@ def generate_model_page(item, db, brands_list, din_list, tires_list, din_map, to
     siblings = [s for s in din_map.get(din_slug, {}).get("items", []) if s["id"] != item["id"]]
     sibling_html = ""
     if siblings:
-        sib_links = ", ".join([f'<a href="/modello/{s["id"]}/" style="font-weight:700;color:#0f2942;text-decoration:underline">{html.escape(format_vehicle_name(s))}</a>' for s in siblings[:6]])
-        sibling_html = f'<div class="box-soft" style="border-left:4px solid #0f2942;margin-bottom:1.25rem;font-size:0.75rem;color:#57534e"><strong style="color:#141413">Compatibilità Incrociata Verificata:</strong> lo stesso formato batteria <a href="/batteria/{din_slug}/" class="font-mono" style="font-weight:700;color:#0f2942;text-decoration:underline">{html.escape(din_label)}</a> è utilizzato anche su {sib_links}.</div>'
+        sib_links = ", ".join([f'<a href="/modello/{s["id"]}/" style="font-weight:700;color:var(--cobalt);text-decoration:underline">{html.escape(format_vehicle_name(s))}</a>' for s in siblings[:6]])
+        sibling_html = f'<div class="tile-soft" style="border-left:4px solid var(--cobalt);margin-bottom:1.25rem;font-size:0.8rem;color:var(--muted)"><strong style="color:var(--text)">Compatibilità Incrociata:</strong> il formato batteria <a href="/batteria/{din_slug}/" class="font-mono" style="font-weight:700;color:var(--cobalt);text-decoration:underline">{html.escape(din_label)}</a> è montato anche su {sib_links}.</div>'
 
     tire_objs = extract_tire_sizes(item["misure_pneumatici"])
-    tire_links_html = " &middot; ".join([f'<a href="/gomme/{t["slug"]}/" class="font-mono" style="color:#0f2942;font-weight:700;text-decoration:underline">{html.escape(t["label"])}</a>' for t in tire_objs]) if tire_objs else html.escape(item["misure_pneumatici"])
+    tire_links_html = " &middot; ".join([f'<a href="/gomme/{t["slug"]}/" class="font-mono" style="color:var(--cobalt);font-weight:700;text-decoration:underline">{html.escape(t["label"])}</a>' for t in tire_objs]) if tire_objs else html.escape(item["misure_pneumatici"])
 
     ah_base = extract_ah_value(item["codice_batteria_din"])
     cca_base = extract_cca_value(item["codice_batteria_din"])
-    calc_html = f"""<div id="calcolatore" class="box-soft" style="margin-bottom:1.5rem">
-        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;margin-bottom:0.4rem"><strong style="font-size:0.75rem;text-transform:uppercase">Calcolatore Upgrade Capacità (Ah) &amp; Spunto (CCA)</strong><span class="badge-ok" style="padding:2px 8px;border-radius:4px;font-size:11px">Standard Veicolo: {ah_base}Ah / {cca_base}A</span></div>
-        <p style="font-size:0.75rem;color:#57534e;margin-bottom:0.6rem">Inserisci i valori di <strong>Ah</strong> e <strong>Spunto (A)</strong> della batteria che stai valutando per verificare se è sicura su {html.escape(v_name)}:</p>
+    calc_html = f"""<div id="calcolatore" class="panel" style="padding:1.35rem;margin-bottom:1.5rem">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;margin-bottom:0.45rem"><strong style="font-size:0.8rem;text-transform:uppercase">Calcolatore Capacità (Ah) &amp; Spunto (CCA)</strong><span class="tag tag-green">Standard: {ah_base}Ah / {cca_base}A</span></div>
+        <p style="font-size:0.8rem;color:var(--muted);margin-bottom:0.75rem">Verifica subito se la batteria che stai valutando ha spunto sufficiente per {html.escape(v_name)}:</p>
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem">
-            <input type="number" id="inAh" placeholder="Ah nuova (es. {ah_base + 5})" style="flex:1;min-width:140px;padding:0.55rem 0.75rem;border-radius:0.375rem;border:1px solid #e2dfd7;background:#fff;font-size:0.85rem">
-            <input type="number" id="inCca" placeholder="Spunto A (es. {cca_base + 40})" style="flex:1;min-width:140px;padding:0.55rem 0.75rem;border-radius:0.375rem;border:1px solid #e2dfd7;background:#fff;font-size:0.85rem">
-            <button type="button" onclick="checkAutoBatt({ah_base}, {cca_base})" class="btn-petrol" style="padding:0.55rem 1rem;font-size:0.75rem">Verifica Compatibilità</button>
+            <input type="number" id="inAh" placeholder="Ah nuova (es. {ah_base + 5})" style="flex:1;min-width:135px;padding:0.6rem 0.8rem;border-radius:0.5rem;border:1px solid var(--border-strong);background:var(--surface-alt);font-size:0.85rem">
+            <input type="number" id="inCca" placeholder="Spunto A (es. {cca_base + 40})" style="flex:1;min-width:135px;padding:0.6rem 0.8rem;border-radius:0.5rem;border:1px solid var(--border-strong);background:var(--surface-alt);font-size:0.85rem">
+            <button type="button" onclick="checkAutoBatt({ah_base}, {cca_base})" class="cta-carbon" style="padding:0.6rem 1.05rem;font-size:0.78rem">Verifica</button>
         </div>
-        <p id="battCalcOut" class="hidden box-ok" style="font-size:0.75rem;font-weight:700;margin-top:0.65rem"></p>
+        <p id="battCalcOut" class="hidden tile-green" style="font-size:0.8rem;font-weight:700;margin-top:0.75rem"></p>
     </div>
-    <script>function checkAutoBatt(minAh,minCca){{var a=parseFloat(document.getElementById('inAh').value),c=parseFloat(document.getElementById('inCca').value),o=document.getElementById('battCalcOut');if(!a||!c){{o.textContent='Inserisci entrambi i valori numerici (Ah e Spunto in Ampere).';o.style.background='#fef2f0';o.style.color='#991b1b';o.classList.remove('hidden');return;}}if(a<minAh||c<minCca){{o.textContent='ATTENZIONE: capacità o spunto inferiore allo standard ('+minAh+'Ah / '+minCca+'A). Rischio difficoltà avviamento a freddo.';o.style.background='#fef2f0';o.style.color='#991b1b';}}else{{var extra=Math.round(((c-minCca)/minCca)*100);o.textContent='COMPATIBILE AL 100%: spunto pari o superiore (+'+extra+'% rispetto al minimo '+minCca+'A). Verifica solo misure vano e tecnologia EFB/AGM.';o.style.background='#f0fdf4';o.style.color='#14532d';}}o.classList.remove('hidden');}}</script>"""
+    <script>function checkAutoBatt(minAh,minCca){{var a=parseFloat(document.getElementById('inAh').value),c=parseFloat(document.getElementById('inCca').value),o=document.getElementById('battCalcOut');if(!a||!c){{o.textContent='Inserisci entrambi i valori numerici (Ah e Spunto in Ampere).';o.style.background='#fef2f2';o.style.color='#991b1b';o.classList.remove('hidden');return;}}if(a<minAh||c<minCca){{o.textContent='ATTENZIONE: capacità o spunto inferiore allo standard ('+minAh+'Ah / '+minCca+'A). Rischio difficoltà avviamento a freddo.';o.style.background='#fef2f2';o.style.color='#991b1b';}}else{{var extra=Math.round(((c-minCca)/minCca)*100);o.textContent='COMPATIBILE AL 100%: spunto pari o superiore (+'+extra+'% rispetto al minimo '+minCca+'A). Verifica solo misure vano e tecnologia EFB/AGM.';o.style.background='#f0fdf4';o.style.color='#166534';}}o.classList.remove('hidden');}}</script>"""
 
     faq_schema, faq_html = [], ""
     for f in item["faq_ai"]:
         faq_schema.append({"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}})
-        faq_html += f'<div class="box-soft" style="margin-bottom:0.75rem"><h3 style="font-size:0.95rem;font-weight:700;color:#141413"><span class="font-mono" style="color:#c83218;margin-right:0.4rem">D.</span>{html.escape(f["q"])}</h3><p style="font-size:0.85rem;color:#57534e;margin-top:0.4rem;line-height:1.6">{html.escape(f["a"])}</p></div>'
+        faq_html += f'<div class="tile-soft" style="margin-bottom:0.75rem"><h3 style="font-size:0.95rem;font-weight:700"><span class="font-mono" style="color:var(--orange-dark);margin-right:0.45rem">Q.</span>{html.escape(f["q"])}</h3><p style="font-size:0.85rem;color:var(--muted);margin-top:0.4rem;line-height:1.6">{html.escape(f["a"])}</p></div>'
 
     schema_ctx = "https" + "://schema.org"
     schemas_graph = json.dumps({
@@ -626,101 +661,89 @@ def generate_model_page(item, db, brands_list, din_list, tires_list, din_map, to
     }, ensure_ascii=False)
 
     head_html = get_head_assets(html.escape(title), html.escape(desc), canonical_url, f'<script type="application/ld+json">{schemas_graph}</script>')
+    sidebar_html = get_buy_sidebar(item, amz_bat, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, canonical_url, suffix="model")
 
     return f"""<!DOCTYPE html><html lang="it"><head>{head_html}</head><body>{get_navbar(today_str)}
-    <main class="wrap-4" style="padding-top:1.75rem;padding-bottom:2rem">
-        <nav style="font-size:0.75rem;color:#78716c;margin-bottom:1rem;overflow-x:auto;white-space:nowrap"><a href="/">Catalogo</a> / <a href="/categoria/{cat_slug}/">{CATEGORIES_META[cat_slug]['short']}</a> / <a href="/marca/{brand_slug}/">{html.escape(item['marca'])}</a> / <strong style="color:#141413">{html.escape(v_name)}</strong></nav>
+    <section class="sub-hero"><div class="shell">
+        <nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;overflow-x:auto;white-space:nowrap"><a href="/">Catalogo</a> / <a href="/categoria/{cat_slug}/">{CATEGORIES_META[cat_slug]['short']}</a> / <a href="/marca/{brand_slug}/">{html.escape(item['marca'])}</a> / <strong style="color:var(--text)">{html.escape(v_name)}</strong></nav>
+        <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.75rem">
+            <span class="tag tag-green">VERIFICATO {today_str}</span>
+            <a href="/categoria/{cat_slug}/" class="tag">{html.escape(item['categoria'])}</a>
+            <a href="/problema/{prob_slug}/" class="tag tag-red-light">{html.escape(prob_meta['short'])}</a>
+        </div>
+        <h1 class="font-display" style="font-size:1.95rem;font-weight:800;line-height:1.18">Batteria, Tergicristalli e Catene {html.escape(v_name)}</h1>
+        <p style="color:var(--muted);font-size:0.92rem;margin-top:0.5rem;max-width:52rem">Specifiche tecniche verificate per sigla batteria DIN (<strong class="font-mono" style="color:var(--text)">{html.escape(din_s)}</strong>), dimensioni alloggiamento, spazzole tergicristallo e pneumatici omologati.</p>
+    </div></section>
 
-        <div class="card card-top" style="margin-bottom:1.75rem">
-            <div class="card-head">
-                <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.75rem">
-                    <span class="badge badge-ok">SPECIFICHE VERIFICATE</span>
-                    <a href="/categoria/{cat_slug}/" class="badge">{html.escape(item['categoria'])}</a>
-                    <a href="/problema/{prob_slug}/" class="badge badge-red-soft">{html.escape(prob_meta['short'])}</a>
-                </div>
-                <h1 class="font-editorial" style="font-size:1.7rem;font-weight:800;line-height:1.2">Batteria, Tergicristalli e Catene {html.escape(v_name)}</h1>
-                <p style="color:#57534e;font-size:0.875rem;margin-top:0.5rem">Dati tecnici verificati per formato batteria DIN, dimensioni vano in millimetri, attacco spazzole tergicristallo e misure pneumatici.</p>
-
-                <div style="margin-top:1rem;padding:0.85rem;border-radius:0.5rem;background:#fff;border:2px solid #0f2942;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem">
-                    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem;font-size:0.75rem">
-                        <a href="/batteria/{din_slug}/" class="font-mono" style="font-weight:700;color:#0f2942;background:#f6f5f0;padding:0.3rem 0.55rem;border-radius:0.25rem;border:1px solid #e2dfd7">{html.escape(din_s)}</a>
-                        <span class="font-mono" style="font-weight:800">{html.escape(item['fascia_prezzo_batteria'])}</span>
-                        <button type="button" id="copyBtn_hero" onclick="copyCodeText('{oem_js}', 'copyBtn_hero')" class="btn-sm">Copia OEM ({html.escape(oem_s)})</button>
+    <main class="shell" style="padding-top:1.75rem;padding-bottom:2rem">
+        <div class="dash-grid">
+            <div>
+                <div class="tile-alert" style="margin-bottom:1.25rem">
+                    <div style="display:flex;align-items:center;gap:0.45rem;margin-bottom:0.35rem">
+                        <span class="tag-red" style="font-size:10px;padding:2px 7px;border-radius:4px;font-weight:800">ATTENZIONE COMPATIBILITÀ</span>
+                        <strong style="font-size:0.8rem;color:#991b1b">Nota tecnica prima dell'ordine</strong>
                     </div>
-                    <div class="grid-2" style="min-width:240px">
-                        <a href="{amz_bat}" target="_blank" rel="nofollow sponsored noopener" class="btn-amz" style="padding:0.5rem 0.75rem;font-size:0.75rem">Vedi su Amazon.it &rarr;</a>
-                        <a href="{eby_bat}" target="_blank" rel="nofollow sponsored noopener" class="btn-eby" style="padding:0.5rem 0.75rem;font-size:0.75rem">Vedi su eBay.it &rarr;</a>
-                    </div>
+                    <p style="font-size:0.85rem;color:#7f1d1d;line-height:1.55">{html.escape(item['avviso_compatibilita'])}</p>
                 </div>
-            </div>
 
-            <div class="jump-bar">
-                <a href="#specifiche" class="jump-pill">Tabella Veicolo</a>
-                <a href="#confronto" class="jump-pill">Officina vs Online</a>
-                <a href="#prezzi" class="jump-pill">Prezzi &amp; Store</a>
-                <a href="#calcolatore" class="jump-pill">Calcolatore Ah/CCA</a>
-                <a href="#errori" class="jump-pill">Diagnosi &amp; Montaggio</a>
-            </div>
-
-            <div class="card-body">
-                <div class="grid-4" style="margin-bottom:1.25rem">
-                    <div class="box-soft"><span style="font-size:10px;font-weight:700;color:#78716c">BATTERIA DIN</span><p class="font-mono" style="font-size:0.8rem;font-weight:700;color:#0f2942;margin-top:0.25rem"><a href="/batteria/{din_slug}/" style="text-decoration:underline">{html.escape(item['codice_batteria_din'])}</a></p></div>
-                    <div class="box-soft"><span style="font-size:10px;font-weight:700;color:#78716c">MISURE &amp; POLO</span><p class="font-mono" style="font-size:0.75rem;font-weight:700;margin-top:0.25rem">{html.escape(item['dimensioni_batteria_mm'])}</p></div>
-                    <div class="box-soft"><span style="font-size:10px;font-weight:700;color:#78716c">TERGICRISTALLI</span><p style="font-size:0.75rem;font-weight:700;margin-top:0.25rem">{html.escape(item['spazzole_tergicristallo'])}</p></div>
-                    <div class="box-soft"><span style="font-size:10px;font-weight:700;color:#78716c">PNEUMATICI</span><p style="font-size:0.75rem;font-weight:700;margin-top:0.25rem">{tire_links_html}</p></div>
+                <div class="cols-2" style="margin-bottom:1.25rem">
+                    <div class="panel" style="padding:1rem"><span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">Sigla Batteria DIN</span><p class="font-mono" style="font-size:0.88rem;font-weight:700;color:var(--cobalt);margin-top:0.25rem"><a href="/batteria/{din_slug}/" style="text-decoration:underline">{html.escape(item['codice_batteria_din'])}</a></p></div>
+                    <div class="panel" style="padding:1rem"><span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">Dimensioni &amp; Polo</span><p class="font-mono" style="font-size:0.85rem;font-weight:700;margin-top:0.25rem">{html.escape(item['dimensioni_batteria_mm'])}</p></div>
+                    <div class="panel" style="padding:1rem"><span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">Spazzole Tergicristallo</span><p style="font-size:0.82rem;font-weight:700;margin-top:0.25rem">{html.escape(item['spazzole_tergicristallo'])}</p></div>
+                    <div class="panel" style="padding:1rem"><span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">Pneumatici a Libretto</span><p style="font-size:0.85rem;font-weight:700;margin-top:0.25rem">{tire_links_html}</p></div>
                 </div>
 
                 {sibling_html}
                 {get_vehicle_blueprint_svg(item)}
 
-                <div id="confronto" class="tbl-wrap">
-                    <div class="tbl-head"><strong style="font-size:0.75rem;text-transform:uppercase">Confronto Acquisto: Officina / Concessionaria vs Ricambio Online</strong><span class="badge-ok" style="padding:2px 7px;border-radius:4px;font-size:11px">Risparmio 35–45%</span></div>
-                    <div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Voce di Spesa</th><th>Officina / Ricambista Fisico</th><th style="color:#15803d">Acquisto Diretto Amazon / eBay</th></tr></thead><tbody>
-                        <tr><td style="font-weight:600;color:#57534e">Batteria {html.escape(din_s)}</td><td>€135 – €220 (listino banco)</td><td class="font-mono" style="color:#15803d;font-weight:700">{html.escape(item['fascia_prezzo_batteria'])}</td></tr>
-                        <tr><td style="font-weight:600;color:#57534e">Spazzole Tergicristallo</td><td>€38 – €52</td><td class="font-mono" style="color:#15803d;font-weight:700">{html.escape(item['fascia_prezzo_tergi'])}</td></tr>
-                        <tr><td style="font-weight:600;color:#57534e">Catene / Calze Omologate</td><td>€75 – €135</td><td class="font-mono" style="color:#15803d;font-weight:700">{html.escape(item['fascia_prezzo_catene'])}</td></tr>
-                        <tr><td style="font-weight:600;color:#57534e">Garanzia e Reso</td><td>Scontrino negozio fisico</td><td>Reso gratuito 30 giorni e consegna rapida</td></tr>
+                <div id="specifiche" class="data-box">
+                    <div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">Scheda Tecnica Completa {html.escape(v_name)}</strong><span class="font-mono" style="font-size:11px;color:var(--muted)">OEM: {html.escape(oem_s)}</span></div>
+                    <table class="data-tbl"><tbody>
+                        <tr><th style="width:36%">Veicolo</th><td style="font-weight:700">{html.escape(v_name)}</td></tr>
+                        <tr><th>Batteria Standard / Start&amp;Stop</th><td class="font-mono" style="color:var(--cobalt);font-weight:700">{html.escape(item['codice_batteria_din'])}</td></tr>
+                        <tr><th>Codici OEM Equivalenti</th><td class="font-mono">{html.escape(item['codice_oem'])}</td></tr>
+                        <tr><th>Misure Vano &amp; Polarità</th><td class="font-mono">{html.escape(item['dimensioni_batteria_mm'])}</td></tr>
+                        <tr><th>Spazzole Tergicristallo</th><td>{html.escape(item['spazzole_tergicristallo'])}</td></tr>
+                        <tr><th>Misure Pneumatici (Catene/Calze)</th><td>{tire_links_html}</td></tr>
+                        <tr><th>Lampadine Fari Anteriori</th><td>{html.escape(item['lampadine_fari'])}</td></tr>
+                    </tbody></table>
+                </div>
+
+                <div id="confronto" class="data-box">
+                    <div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">Confronto Costi: Banco Ricambista vs Acquisto Online</strong><span class="tag tag-green">Risparmio 35–45%</span></div>
+                    <div style="overflow-x:auto"><table class="data-tbl"><thead><tr><th>Ricambio</th><th>Officina / Banco Fisico</th><th style="color:#16a34a">Amazon / eBay</th></tr></thead><tbody>
+                        <tr><td style="font-weight:600">Batteria {html.escape(din_s)}</td><td>€135 – €220</td><td class="font-mono" style="color:#16a34a;font-weight:700">{html.escape(item['fascia_prezzo_batteria'])}</td></tr>
+                        <tr><td style="font-weight:600">Spazzole Tergicristallo</td><td>€38 – €52</td><td class="font-mono" style="color:#16a34a;font-weight:700">{html.escape(item['fascia_prezzo_tergi'])}</td></tr>
+                        <tr><td style="font-weight:600">Catene / Calze Omologate</td><td>€75 – €135</td><td class="font-mono" style="color:#16a34a;font-weight:700">{html.escape(item['fascia_prezzo_catene'])}</td></tr>
                     </tbody></table></div>
                 </div>
 
-                {get_affiliate_block(item, amz_bat, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, canonical_url, suffix="model")}
                 {calc_html}
 
-                <div id="errori" class="box-soft" style="border-left:4px solid #c83218;margin-bottom:1.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem">
-                    <div style="flex:1;min-width:220px"><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#c83218">Diagnosi &amp; Procedura Sostituzione</span><p style="font-size:0.8125rem;font-weight:800;margin-top:0.15rem">{html.escape(item['sintomo_guasto_ai'])}</p></div>
-                    <div style="display:flex;gap:0.5rem"><a href="/diagnosi/errori-{item['id']}/" class="btn-sm" style="padding:0.55rem 0.85rem">Tabella Sintomi</a><a href="/guida/sostituzione-{item['id']}/" class="btn-petrol" style="padding:0.55rem 0.9rem;font-size:0.75rem;background:#c83218">Guida Montaggio &rarr;</a></div>
+                <div class="panel" style="padding:1.35rem;margin-bottom:1.5rem;border-left:4px solid var(--orange);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem">
+                    <div style="flex:1;min-width:220px"><span style="font-size:10px;font-weight:800;text-transform:uppercase;color:var(--orange-dark)">Diagnosi &amp; Montaggio</span><p style="font-size:0.85rem;font-weight:700;margin-top:0.2rem">{html.escape(item['sintomo_guasto_ai'])}</p></div>
+                    <div style="display:flex;gap:0.5rem"><a href="/diagnosi/errori-{item['id']}/" class="pill-btn" style="padding:0.55rem 0.85rem">Sintomi</a><a href="/guida/sostituzione-{item['id']}/" class="cta-orange" style="padding:0.55rem 0.95rem;font-size:0.78rem">Guida Sostituzione &rarr;</a></div>
                 </div>
 
-                <div id="specifiche" class="tbl-wrap" style="margin-bottom:0">
-                    <div class="tbl-head"><strong style="font-size:0.75rem;text-transform:uppercase">Scheda Tecnica Completa {html.escape(v_name)}</strong></div>
-                    <table class="tbl"><tbody>
-                        <tr><th style="width:34%;background:#faf9f5">Costruttore e Modello</th><td style="font-weight:700">{html.escape(v_name)}</td></tr>
-                        <tr><th style="background:#faf9f5">Batteria Standard / Start&amp;Stop</th><td class="font-mono" style="color:#0f2942;font-weight:700">{html.escape(item['codice_batteria_din'])}</td></tr>
-                        <tr><th style="background:#faf9f5">Codici OEM Equivalenti</th><td class="font-mono">{html.escape(item['codice_oem'])}</td></tr>
-                        <tr><th style="background:#faf9f5">Dimensioni Vano e Polarità</th><td class="font-mono">{html.escape(item['dimensioni_batteria_mm'])}</td></tr>
-                        <tr><th style="background:#faf9f5">Spazzole Tergicristallo</th><td>{html.escape(item['spazzole_tergicristallo'])}</td></tr>
-                        <tr><th style="background:#faf9f5">Misure Pneumatici (Catene/Calze)</th><td>{tire_links_html}</td></tr>
-                        <tr><th style="background:#faf9f5">Lampadine Fari Anteriori</th><td>{html.escape(item['lampadine_fari'])}</td></tr>
-                    </tbody></table>
+                <div class="panel" style="padding:1.5rem;margin-bottom:1.5rem">
+                    <h2 class="font-display" style="font-size:1.2rem;font-weight:800;margin-bottom:0.6rem">Note Tecniche di Installazione</h2>
+                    <p style="color:var(--muted);font-size:0.9rem;line-height:1.68">{html.escape(item['nota_tecnica_ai'])}</p>
+                </div>
+
+                <div class="panel" style="padding:1.5rem">
+                    <h2 class="font-display" style="font-size:1.2rem;font-weight:800;margin-bottom:0.85rem">Domande Frequenti su {html.escape(v_name)}</h2>
+                    {faq_html}
                 </div>
             </div>
+
+            <aside class="sticky-side">{sidebar_html}</aside>
         </div>
 
-        <div class="card card-body" style="margin-bottom:1.5rem">
-            <h2 class="font-editorial" style="font-size:1.15rem;font-weight:800;margin-bottom:0.6rem">Note Tecniche di Montaggio e Sicurezza</h2>
-            <p style="color:#57534e;font-size:0.9rem;line-height:1.65">{html.escape(item['nota_tecnica_ai'])}</p>
-        </div>
-
-        <div class="card card-body" style="margin-bottom:1.5rem">
-            <h2 class="font-editorial" style="font-size:1.15rem;font-weight:800;margin-bottom:0.85rem">Domande Frequenti su {html.escape(v_name)}</h2>
-            {faq_html}
-        </div>
-
-        <div><h2 style="font-size:0.75rem;font-weight:800;text-transform:uppercase;color:#78716c;margin-bottom:0.75rem">Altri Modelli Verificati ({html.escape(item['marca'])})</h2><div class="grid-4">{get_related_grid(item, db)}</div></div>
+        <div style="margin-top:2.25rem"><h2 style="font-size:0.8rem;font-weight:800;text-transform:uppercase;color:var(--muted);margin-bottom:0.85rem">Altri Modelli Verificati ({html.escape(item['marca'])})</h2><div class="cols-4">{get_related_grid(item, db)}</div></div>
     </main>
 
     {get_footer(brands_list, din_list, tires_list)}
-    <div class="sticky-mob"><div class="grid-2" style="gap:0.5rem"><a href="{amz_bat}" target="_blank" rel="nofollow sponsored noopener" class="btn-amz" style="padding:0.6rem;font-size:0.75rem">Batteria Amazon &rarr;</a><a href="{amz_sec}" target="_blank" rel="nofollow sponsored noopener" class="btn-petrol" style="padding:0.6rem;font-size:0.75rem">Ricambi &amp; Tergi &rarr;</a></div></div>
+    <div class="mob-dock"><div class="cols-2" style="gap:0.5rem"><a href="{amz_bat}" target="_blank" rel="nofollow sponsored noopener" class="cta-amz" style="padding:0.62rem;font-size:0.78rem">Batteria Amazon &rarr;</a><a href="{amz_sec}" target="_blank" rel="nofollow sponsored noopener" class="cta-orange" style="padding:0.62rem;font-size:0.78rem">Tergi &amp; Ricambi &rarr;</a></div></div>
     {COMMON_JS}
 </body></html>"""
 
@@ -737,22 +760,27 @@ def generate_guide_page(item, db, brands_list, din_list, tires_list, today_str):
     desc = f"Guida passo-passo per sostituire la batteria ({din_s}) e le spazzole tergicristallo su {v_name} senza errori alla centralina."
     schema_ctx = "https" + "://schema.org"
     schemas = json.dumps({"@context": schema_ctx, "@graph": [{"@type": "HowTo", "name": title, "description": desc, "step": [{"@type": "HowToStep", "name": s["name"], "text": s["text"]} for s in steps]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": f"{DOMINIO_SITO}/"}, {"@type": "ListItem", "position": 2, "name": v_name, "item": f"{DOMINIO_SITO}/modello/{item['id']}/"}, {"@type": "ListItem", "position": 3, "name": "Guida", "item": canonical_url}]}]}, ensure_ascii=False)
-    steps_html = "".join([f'<div class="box-soft" style="display:flex;gap:0.85rem;margin-bottom:0.75rem"><div class="brand-mark font-mono" style="width:2rem;height:2rem;font-size:0.75rem;font-weight:700;flex-shrink:0">0{i}</div><div><h3 style="font-size:0.95rem;font-weight:700">{html.escape(s["name"])}</h3><p style="font-size:0.85rem;color:#57534e;margin-top:0.3rem;line-height:1.6">{html.escape(s["text"])}</p></div></div>' for i, s in enumerate(steps, 1)])
+    steps_html = "".join([f'<div class="tile-soft" style="display:flex;gap:0.9rem;margin-bottom:0.85rem"><div class="logo-icon font-mono" style="width:2.1rem;height:2.1rem;font-size:0.78rem;font-weight:800;flex-shrink:0">0{i}</div><div><h3 style="font-size:0.95rem;font-weight:800">{html.escape(s["name"])}</h3><p style="font-size:0.85rem;color:var(--muted);margin-top:0.3rem;line-height:1.6">{html.escape(s["text"])}</p></div></div>' for i, s in enumerate(steps, 1)])
+    sidebar_html = get_buy_sidebar(item, amz_bat, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, canonical_url, suffix="guide")
 
     return f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(html.escape(title), html.escape(desc), canonical_url, f'<script type="application/ld+json">{schemas}</script>')}</head><body>{get_navbar(today_str)}
-    <main class="wrap-4" style="padding-top:1.75rem;padding-bottom:2rem">
-        <nav style="font-size:0.75rem;color:#78716c;margin-bottom:1rem"><a href="/">Catalogo</a> / <a href="/marca/{brand_slug}/">{html.escape(item['marca'])}</a> / <a href="/modello/{item['id']}/">{html.escape(v_name)}</a> / <strong style="color:#141413">Guida Montaggio</strong></nav>
-        <div class="card card-top" style="margin-bottom:1.75rem">
-            <div class="card-head"><span class="badge-petrol" style="padding:3px 8px;border-radius:4px;font-size:11px">PROCEDURA OFFICINA</span><h1 class="font-editorial" style="font-size:1.65rem;font-weight:800;margin-top:0.65rem">Sostituzione Batteria e Manutenzione {html.escape(v_name)}</h1><p style="color:#57534e;font-size:0.875rem;margin-top:0.4rem">{html.escape(item['sintomo_guasto_ai'])} Batteria di riferimento: <strong class="font-mono" style="color:#0f2942">{html.escape(din_s)}</strong>.</p></div>
-            <div class="card-body">
-                <div class="box-soft" style="margin-bottom:1.25rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem"><div><span style="font-size:10px;font-weight:700;color:#78716c">VEICOLO DI RIFERIMENTO</span><p style="font-size:0.875rem;font-weight:800">{html.escape(v_name)} &mdash; {html.escape(item['dimensioni_batteria_mm'])}</p></div><div style="display:flex;gap:0.5rem"><a href="/diagnosi/errori-{item['id']}/" class="btn-sm" style="color:#c83218">Diagnosi Sintomi</a><a href="/modello/{item['id']}/" class="btn-sm">&larr; Scheda Tecnica</a></div></div>
-                <h2 class="font-editorial" style="font-size:1.15rem;font-weight:800;margin-bottom:0.85rem">Procedura Passo-Passo</h2>{steps_html}
-                <h2 class="font-editorial" style="font-size:1.15rem;font-weight:800;margin:1.25rem 0 0.75rem">Ricambi Compatibili Pronti per il Montaggio</h2>
-                {get_affiliate_block(item, amz_bat, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, canonical_url, suffix="guide")}
-                <div class="box-soft"><h3 style="font-size:0.875rem;font-weight:800;margin-bottom:0.35rem">Note del Tecnico</h3><p style="font-size:0.85rem;color:#57534e;line-height:1.6">{html.escape(item['nota_tecnica_ai'])}</p></div>
+    <section class="sub-hero"><div class="shell"><nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.65rem"><a href="/">Catalogo</a> / <a href="/marca/{brand_slug}/">{html.escape(item['marca'])}</a> / <a href="/modello/{item['id']}/">{html.escape(v_name)}</a> / <strong style="color:var(--text)">Guida Montaggio</strong></nav><span class="tag tag-cobalt">PROCEDURA OFFICINA</span><h1 class="font-display" style="font-size:1.85rem;font-weight:800;margin-top:0.6rem">Sostituzione Batteria e Manutenzione {html.escape(v_name)}</h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">{html.escape(item['sintomo_guasto_ai'])} Batteria di riferimento: <strong class="font-mono" style="color:var(--cobalt)">{html.escape(din_s)}</strong>.</p></div></section>
+    <main class="shell" style="padding-top:1.75rem;padding-bottom:2rem">
+        <div class="dash-grid">
+            <div>
+                <div class="panel" style="padding:1.5rem;margin-bottom:1.5rem">
+                    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem;margin-bottom:1.1rem;padding-bottom:0.85rem;border-bottom:1px solid var(--border)">
+                        <h2 class="font-display" style="font-size:1.2rem;font-weight:800">Procedura Passo-Passo</h2>
+                        <div style="display:flex;gap:0.45rem"><a href="/diagnosi/errori-{item['id']}/" class="pill-btn" style="color:var(--crimson)">Diagnosi</a><a href="/modello/{item['id']}/" class="pill-btn">&larr; Scheda</a></div>
+                    </div>
+                    {steps_html}
+                    <div class="tile-alert" style="margin-top:1rem"><strong style="font-size:0.8rem;color:#991b1b;display:block;margin-bottom:0.25rem">Avvertenza Tecnica</strong><p style="font-size:0.82rem;color:#7f1d1d">{html.escape(item['avviso_compatibilita'])}</p></div>
+                </div>
+                <div class="panel" style="padding:1.4rem"><h3 style="font-size:0.95rem;font-weight:800;margin-bottom:0.4rem">Note del Tecnico</h3><p style="font-size:0.86rem;color:var(--muted);line-height:1.65">{html.escape(item['nota_tecnica_ai'])}</p></div>
             </div>
+            <aside class="sticky-side">{sidebar_html}</aside>
         </div>
-        <div class="grid-4">{get_related_grid(item, db)}</div>
+        <div style="margin-top:2rem"><div class="cols-4">{get_related_grid(item, db)}</div></div>
     </main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""
 
 
@@ -764,22 +792,23 @@ def generate_diagnosis_page(item, db, brands_list, din_list, tires_list, today_s
     canonical_url = f"{DOMINIO_SITO}/diagnosi/errori-{item['id']}/"
     title = f"Problemi Batteria, Start&Stop e Ricambi {v_name}: Diagnosi ({today_str})"
     desc = f"Tabella diagnosi rapida per problemi di avviamento, Start&Stop non disponibile e ricambi ({din_s}) su {v_name}."
-    rows = "".join([f'<tr><td style="font-weight:700;color:#c83218;background:#fef2f0">{html.escape(e)}</td><td style="color:#57534e">{html.escape(c)}</td><td style="font-weight:700;color:#14532d">{html.escape(f)}</td></tr>' for e, c, f in get_diagnostic_rows(item)])
+    rows = "".join([f'<tr><td style="font-weight:700;color:#991b1b;background:#fef2f2">{html.escape(e)}</td><td style="color:var(--muted)">{html.escape(c)}</td><td style="font-weight:700;color:#166534">{html.escape(f)}</td></tr>' for e, c, f in get_diagnostic_rows(item)])
     schema_ctx = "https" + "://schema.org"
     schemas = json.dumps({"@context": schema_ctx, "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f"Perché {v_name} segnala Start&Stop non disponibile o fatica ad avviarsi?", "acceptedAnswer": {"@type": "Answer", "text": f"{item['sintomo_guasto_ai']} Verifica la batteria {din_s}."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": f"{DOMINIO_SITO}/"}, {"@type": "ListItem", "position": 2, "name": v_name, "item": f"{DOMINIO_SITO}/modello/{item['id']}/"}, {"@type": "ListItem", "position": 3, "name": "Diagnosi", "item": canonical_url}]}]}, ensure_ascii=False)
+    sidebar_html = get_buy_sidebar(item, amz_bat, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, canonical_url, suffix="diag")
 
     return f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(html.escape(title), html.escape(desc), canonical_url, f'<script type="application/ld+json">{schemas}</script>')}</head><body>{get_navbar(today_str)}
-    <main class="wrap-4" style="padding-top:1.75rem;padding-bottom:2rem">
-        <nav style="font-size:0.75rem;color:#78716c;margin-bottom:1rem"><a href="/">Catalogo</a> / <a href="/marca/{brand_slug}/">{html.escape(item['marca'])}</a> / <a href="/modello/{item['id']}/">{html.escape(v_name)}</a> / <strong style="color:#141413">Diagnosi</strong></nav>
-        <div class="card card-err" style="margin-bottom:1.75rem">
-            <div class="card-head"><span class="badge-red" style="padding:3px 8px;border-radius:4px;font-size:11px">DIAGNOSI VEICOLO</span><h1 class="font-editorial" style="font-size:1.65rem;font-weight:800;margin-top:0.65rem">Diagnosi Batteria, Start&amp;Stop e Usura {html.escape(v_name)}</h1><p style="color:#57534e;font-size:0.875rem;margin-top:0.4rem">Identifica la causa del problema su {html.escape(v_name)} e verifica il ricambio <strong class="font-mono" style="color:#0f2942">{html.escape(din_s)}</strong>.</p></div>
-            <div class="card-body">
-                <div class="tbl-wrap"><div class="tbl-head"><strong style="font-size:0.75rem;text-transform:uppercase">Tabella Sintomi e Interventi Risolutivi</strong></div><table class="tbl"><thead><tr><th>Sintomo / Avviso Cruscotto</th><th>Causa Tecnica</th><th>Ricambio Consigliato</th></tr></thead><tbody>{rows}</tbody></table></div>
-                {get_affiliate_block(item, amz_bat, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, canonical_url, suffix="diag")}
-                <div class="box-soft" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;font-size:0.75rem"><a href="/modello/{item['id']}/" style="font-weight:700">&larr; Scheda Tecnica {html.escape(v_name)}</a><a href="/guida/sostituzione-{item['id']}/" style="font-weight:700;color:#0f2942">Guida Sostituzione Passo-Passo &rarr;</a></div>
+    <section class="sub-hero"><div class="shell"><nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.65rem"><a href="/">Catalogo</a> / <a href="/marca/{brand_slug}/">{html.escape(item['marca'])}</a> / <a href="/modello/{item['id']}/">{html.escape(v_name)}</a> / <strong style="color:var(--text)">Diagnosi</strong></nav><span class="tag-red" style="padding:3px 9px;border-radius:999px;font-size:11px;font-weight:800">DIAGNOSI VEICOLO</span><h1 class="font-display" style="font-size:1.85rem;font-weight:800;margin-top:0.6rem">Diagnosi Batteria, Start&amp;Stop e Usura {html.escape(v_name)}</h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">Identifica la causa dell'anomalia su {html.escape(v_name)} e verifica il ricambio <strong class="font-mono" style="color:var(--cobalt)">{html.escape(din_s)}</strong>.</p></div></section>
+    <main class="shell" style="padding-top:1.75rem;padding-bottom:2rem">
+        <div class="dash-grid">
+            <div>
+                <div class="data-box"><div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">Tabella Sintomi e Interventi Risolutivi</strong></div><table class="data-tbl"><thead><tr><th>Sintomo / Avviso Cruscotto</th><th>Causa Tecnica</th><th>Ricambio Consigliato</th></tr></thead><tbody>{rows}</tbody></table></div>
+                <div class="tile-alert" style="margin-bottom:1.25rem"><strong style="font-size:0.8rem;color:#991b1b;display:block;margin-bottom:0.25rem">Attenzione Compatibilità</strong><p style="font-size:0.83rem;color:#7f1d1d">{html.escape(item['avviso_compatibilita'])}</p></div>
+                <div class="panel" style="padding:1.15rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;font-size:0.8rem"><a href="/modello/{item['id']}/" style="font-weight:700">&larr; Scheda Tecnica {html.escape(v_name)}</a><a href="/guida/sostituzione-{item['id']}/" style="font-weight:700;color:var(--cobalt)">Guida Sostituzione Passo-Passo &rarr;</a></div>
             </div>
+            <aside class="sticky-side">{sidebar_html}</aside>
         </div>
-        <div class="grid-4">{get_related_grid(item, db)}</div>
+        <div style="margin-top:2rem"><div class="cols-4">{get_related_grid(item, db)}</div></div>
     </main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""
 
 
@@ -790,10 +819,10 @@ def generate_brand_page(brand_info, brand_items, brands_list, din_list, tires_li
     table_rows = ""
     for it in brand_items:
         v_name = format_vehicle_name(it)
-        table_rows += f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:#0f2942">{html.escape(v_name)}</a></td><td class="font-mono" style="font-weight:700">{html.escape(extract_din_short(it["codice_batteria_din"]))}</td><td class="font-mono">{html.escape(it["dimensioni_batteria_mm"])}</td><td>{html.escape(it["misure_pneumatici"])}</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="btn-sm">Scheda &rarr;</a></td></tr>'
+        table_rows += f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:var(--cobalt)">{html.escape(v_name)}</a></td><td class="font-mono" style="font-weight:700">{html.escape(extract_din_short(it["codice_batteria_din"]))}</td><td class="font-mono">{html.escape(it["dimensioni_batteria_mm"])}</td><td>{html.escape(it["misure_pneumatici"])}</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="pill-btn">Scheda &rarr;</a></td></tr>'
     return f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(html.escape(title), html.escape(desc), f"{DOMINIO_SITO}/marca/{brand_slug}/")}</head><body>{get_navbar(today_str)}
-    <section class="hero-white"><div class="wrap-5"><nav style="font-size:0.75rem;color:#78716c;margin-bottom:0.5rem"><a href="/">Catalogo</a> / <strong style="color:#0f2942">{html.escape(brand_name)}</strong></nav><h1 class="font-editorial" style="font-size:2rem;font-weight:800">Batterie e Ricambi {html.escape(brand_name)} per Modello</h1><p style="color:#57534e;font-size:0.9rem;margin-top:0.4rem">Confronto tecnico dei {len(brand_items)} modelli {html.escape(brand_name)} verificati.</p></div></section>
-    <main class="wrap-5" style="padding-top:1.75rem"><div class="tbl-wrap"><div class="tbl-head"><strong style="font-size:0.75rem;text-transform:uppercase">Modelli {html.escape(brand_name)} ({len(brand_items)})</strong></div><div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Modello</th><th>Batteria DIN</th><th>Misure &amp; Polo</th><th>Pneumatici</th><th></th></tr></thead><tbody>{table_rows}</tbody></table></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
+    <section class="sub-hero"><div class="shell"><nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.5rem"><a href="/">Catalogo</a> / <strong style="color:var(--cobalt)">{html.escape(brand_name)}</strong></nav><h1 class="font-display" style="font-size:2rem;font-weight:800">Batterie e Ricambi {html.escape(brand_name)} per Modello</h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">Tabella tecnica comparativa dei {len(brand_items)} modelli {html.escape(brand_name)} verificati.</p></div></section>
+    <main class="shell" style="padding-top:1.75rem"><div class="data-box"><div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">Modelli {html.escape(brand_name)} ({len(brand_items)})</strong></div><div style="overflow-x:auto"><table class="data-tbl"><thead><tr><th>Modello</th><th>Batteria DIN</th><th>Misure &amp; Polo</th><th>Pneumatici</th><th></th></tr></thead><tbody>{table_rows}</tbody></table></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
 
 
 def generate_tire_hub_page(tire_entry, brands_list, din_list, tires_list, today_str):
@@ -805,11 +834,11 @@ def generate_tire_hub_page(tire_entry, brands_list, din_list, tires_list, today_
     q_calze = urllib.parse.quote_plus(f"calze da neve omologate EN 16662-1 {t_lbl}")
     amz_7 = f"[https://www.amazon.it/s?k=](https://www.amazon.it/s?k=){q_7mm}&tag={AMAZON_TAG}"
     amz_c = f"[https://www.amazon.it/s?k=](https://www.amazon.it/s?k=){q_calze}&tag={AMAZON_TAG}"
-    rows = "".join([f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:#0f2942">{html.escape(format_vehicle_name(it))}</a></td><td>{html.escape(it["categoria"])}</td><td>{html.escape(it["avviso_compatibilita"][:95])}...</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="btn-sm">Scheda &rarr;</a></td></tr>' for it in items])
+    rows = "".join([f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:var(--cobalt)">{html.escape(format_vehicle_name(it))}</a></td><td>{html.escape(it["categoria"])}</td><td>{html.escape(it["avviso_compatibilita"][:95])}...</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="pill-btn">Scheda &rarr;</a></td></tr>' for it in items])
     return f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(html.escape(title), html.escape(desc), canonical_url)}</head><body>{get_navbar(today_str)}
-    <main class="wrap-4" style="padding-top:1.75rem"><div class="card card-top"><div class="card-head"><span class="badge-petrol" style="padding:3px 8px;border-radius:4px;font-size:11px">MATRICE PNEUMATICI</span><h1 class="font-editorial" style="font-size:1.75rem;font-weight:800;margin-top:0.6rem">Catene da Neve e Calze Omologate per Misura <span class="font-mono" style="color:#0f2942">{html.escape(t_lbl)}</span></h1><p style="color:#57534e;font-size:0.875rem;margin-top:0.4rem">Verifica lo spazio nel passaruota prima dell'acquisto: sulle vetture con cerchi in lega non catenabili servono catene slim da 7 mm o calze omologate EN 16662-1.</p></div>
-    <div class="card-body"><div class="grid-2" style="margin-bottom:1.5rem"><a href="{amz_7}" target="_blank" rel="nofollow sponsored noopener" class="btn-amz">Catene Slim 7 mm ({html.escape(t_lbl)}) su Amazon &rarr;</a><a href="{amz_c}" target="_blank" rel="nofollow sponsored noopener" class="btn-petrol">Calze Omologate EN 16662-1 su Amazon &rarr;</a></div>
-    <div class="tbl-wrap" style="margin-bottom:0"><div class="tbl-head"><strong style="font-size:0.75rem;text-transform:uppercase">Veicoli che Montano Gomme {html.escape(t_lbl)} ({len(items)})</strong></div><table class="tbl"><thead><tr><th>Veicolo</th><th>Segmento</th><th>Nota Tecnica</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
+    <main class="shell-narrow" style="padding-top:1.75rem"><div class="panel panel-accent"><div class="panel-hdr"><span class="tag tag-cobalt">MATRICE PNEUMATICI</span><h1 class="font-display" style="font-size:1.85rem;font-weight:800;margin-top:0.6rem">Catene da Neve e Calze Omologate Misura <span class="font-mono" style="color:var(--cobalt)">{html.escape(t_lbl)}</span></h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">Sulle vetture con cerchi in lega non catenabili occorrono catene slim da 7 mm oppure calze da neve omologate EN 16662-1.</p></div>
+    <div class="panel-cnt"><div class="cols-2" style="margin-bottom:1.5rem"><a href="{amz_7}" target="_blank" rel="nofollow sponsored noopener" class="cta-amz">Catene Slim 7 mm ({html.escape(t_lbl)}) su Amazon &rarr;</a><a href="{amz_c}" target="_blank" rel="nofollow sponsored noopener" class="cta-eby">Calze Omologate EN 16662-1 su Amazon &rarr;</a></div>
+    <div class="data-box" style="margin-bottom:0"><div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">Veicoli con Pneumatici {html.escape(t_lbl)} ({len(items)})</strong></div><table class="data-tbl"><thead><tr><th>Veicolo</th><th>Segmento</th><th>Nota Tecnica</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
 
 
 def generate_din_hub_page(din_entry, brands_list, din_list, tires_list, today_str):
@@ -821,35 +850,35 @@ def generate_din_hub_page(din_entry, brands_list, din_list, tires_list, today_st
     q_din = urllib.parse.quote_plus(f"batteria {d_lbl} EFB AGM")
     amz_u = f"[https://www.amazon.it/s?k=](https://www.amazon.it/s?k=){q_din}&tag={AMAZON_TAG}"
     eby_u = f"[https://www.ebay.it/sch/i.html?_nkw=](https://www.ebay.it/sch/i.html?_nkw=){q_din}&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid={EBAY_CAMPID}&customid=din-{d_slug}&toolid=10001&mkevt=1"
-    rows = "".join([f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:#0f2942">{html.escape(format_vehicle_name(it))}</a></td><td class="font-mono">{html.escape(it["codice_oem"])}</td><td class="font-mono">{html.escape(it["dimensioni_batteria_mm"])}</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="btn-sm">Scheda &rarr;</a></td></tr>' for it in items])
+    rows = "".join([f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:var(--cobalt)">{html.escape(format_vehicle_name(it))}</a></td><td class="font-mono">{html.escape(it["codice_oem"])}</td><td class="font-mono">{html.escape(it["dimensioni_batteria_mm"])}</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="pill-btn">Scheda &rarr;</a></td></tr>' for it in items])
     return f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(html.escape(title), html.escape(desc), canonical_url)}</head><body>{get_navbar(today_str)}
-    <main class="wrap-4" style="padding-top:1.75rem"><div class="card card-top"><div class="card-head"><span class="badge-petrol" style="padding:3px 8px;border-radius:4px;font-size:11px">ARCHIVIO FORMATO DIN</span><h1 class="font-editorial" style="font-size:1.75rem;font-weight:800;margin-top:0.6rem">Batteria Formato <span class="font-mono" style="color:#0f2942">{html.escape(d_lbl)}</span></h1><p style="color:#57534e;font-size:0.875rem;margin-top:0.4rem">Ingombro standard: <strong>{html.escape(rep['dimensioni_batteria_mm'])}</strong> &middot; Compatibile con {len(items)} veicoli verificati.</p></div>
-    <div class="card-body"><div class="grid-2" style="margin-bottom:1.5rem"><a href="{amz_u}" target="_blank" rel="nofollow sponsored noopener" class="btn-amz">Cerca Batteria {html.escape(d_lbl)} su Amazon.it &rarr;</a><a href="{eby_u}" target="_blank" rel="nofollow sponsored noopener" class="btn-eby">Confronta su eBay.it &rarr;</a></div>
-    <div class="tbl-wrap" style="margin-bottom:0"><div class="tbl-head"><strong style="font-size:0.75rem;text-transform:uppercase">Veicoli Compatibili ({len(items)})</strong></div><table class="tbl"><thead><tr><th>Veicolo</th><th>Codice OEM</th><th>Misure Vano</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
+    <main class="shell-narrow" style="padding-top:1.75rem"><div class="panel panel-accent"><div class="panel-hdr"><span class="tag tag-cobalt">FORMATO STANDARD DIN</span><h1 class="font-display" style="font-size:1.85rem;font-weight:800;margin-top:0.6rem">Batteria Formato <span class="font-mono" style="color:var(--cobalt)">{html.escape(d_lbl)}</span></h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">Ingombro vano: <strong>{html.escape(rep['dimensioni_batteria_mm'])}</strong> &middot; Compatibile con {len(items)} veicoli verificati.</p></div>
+    <div class="panel-cnt"><div class="cols-2" style="margin-bottom:1.5rem"><a href="{amz_u}" target="_blank" rel="nofollow sponsored noopener" class="cta-amz">Cerca Batteria {html.escape(d_lbl)} su Amazon.it &rarr;</a><a href="{eby_u}" target="_blank" rel="nofollow sponsored noopener" class="cta-eby">Confronta su eBay.it &rarr;</a></div>
+    <div class="data-box" style="margin-bottom:0"><div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">Veicoli Compatibili ({len(items)})</strong></div><table class="data-tbl"><thead><tr><th>Veicolo</th><th>Codice OEM</th><th>Misure Vano</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
 
 
 def generate_category_page(cat_slug, cat_meta, cat_items, brands_list, din_list, tires_list, today_str):
     title = f"{cat_meta['name']} - Archivio Tecnico {today_str}"
-    cards = "".join([f'<div class="m-card"><div><div style="display:flex;justify-content:space-between"><span class="badge" style="font-size:10px">{html.escape(it["marca"])}</span><span class="font-mono" style="font-size:11px;color:#78716c">{html.escape(it["fascia_prezzo_batteria"])}</span></div><h2 style="font-size:0.95rem;font-weight:800;margin-top:0.55rem">{html.escape(format_vehicle_name(it))}</h2><p class="font-mono" style="font-size:0.75rem;color:#57534e;margin-top:0.3rem">Batteria: <strong>{html.escape(extract_din_short(it["codice_batteria_din"]))}</strong></p><p style="font-size:0.75rem;color:#78716c;margin-top:0.2rem">Gomme: {html.escape(it["misure_pneumatici"])}</p></div><div style="margin-top:0.85rem;padding-top:0.7rem;border-top:1px solid #e2dfd7;display:flex;justify-content:space-between;align-items:center"><a href="/modello/{it["id"]}/" class="btn-petrol" style="padding:0.45rem 0.75rem;font-size:0.75rem">Scheda &rarr;</a><a href="/guida/sostituzione-{it["id"]}/" style="font-size:0.75rem;color:#57534e">Guida</a></div></div>' for it in cat_items])
+    cards = "".join([render_vehicle_card(it, "default") for it in cat_items])
     return f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(html.escape(title), html.escape(cat_meta['desc']), f"{DOMINIO_SITO}/categoria/{cat_slug}/")}</head><body>{get_navbar(today_str)}
-    <section class="hero-white"><div class="wrap-5"><nav style="font-size:0.75rem;color:#78716c;margin-bottom:0.5rem"><a href="/">Catalogo</a> / <strong style="color:#0f2942">{cat_meta['short']}</strong></nav><h1 class="font-editorial" style="font-size:2rem;font-weight:800">{cat_meta['name']}</h1><p style="color:#57534e;font-size:0.9rem;margin-top:0.4rem">{cat_meta['desc']} ({len(cat_items)} veicoli).</p></div></section>
-    <main class="wrap-5" style="padding-top:1.75rem"><div class="grid-3">{cards}</div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
+    <section class="sub-hero"><div class="shell"><nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.5rem"><a href="/">Catalogo</a> / <strong style="color:var(--cobalt)">{cat_meta['short']}</strong></nav><h1 class="font-display" style="font-size:2rem;font-weight:800">{cat_meta['name']}</h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">{cat_meta['desc']} ({len(cat_items)} veicoli).</p></div></section>
+    <main class="shell" style="padding-top:1.75rem"><div class="cols-3">{cards}</div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
 
 
 def generate_problem_hub_page(prob_slug, prob_meta, db, brands_list, din_list, tires_list, today_str):
     canonical_url = f"{DOMINIO_SITO}/problema/{prob_slug}/"
     title = f"{prob_meta['title']} ({today_str}) - {NOME_PORTALE}"
-    rows = "".join([f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:#0f2942">{html.escape(format_vehicle_name(it))}</a></td><td class="font-mono">{html.escape(extract_din_short(it["codice_batteria_din"]))}</td><td>{html.escape(it["misure_pneumatici"])}</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="btn-sm">Scheda &rarr;</a></td></tr>' for it in db[:80]])
+    rows = "".join([f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:var(--cobalt)">{html.escape(format_vehicle_name(it))}</a></td><td class="font-mono">{html.escape(extract_din_short(it["codice_batteria_din"]))}</td><td>{html.escape(it["misure_pneumatici"])}</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="pill-btn">Scheda &rarr;</a></td></tr>' for it in db[:80]])
     return f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(html.escape(title), html.escape(prob_meta['desc']), canonical_url)}</head><body>{get_navbar(today_str)}
-    <section class="hero-white"><div class="wrap-5"><span class="badge-red" style="padding:3px 8px;border-radius:4px;font-size:11px">GUIDA TECNICA</span><h1 class="font-editorial" style="font-size:1.95rem;font-weight:800;margin-top:0.6rem">{html.escape(prob_meta['title'])}</h1><p style="color:#57534e;font-size:0.9rem;margin-top:0.45rem;max-width:48rem">{html.escape(prob_meta['desc'])}</p></div></section>
-    <main class="wrap-5" style="padding-top:1.75rem"><div class="tbl-wrap"><div class="tbl-head"><strong style="font-size:0.75rem;text-transform:uppercase">Veicoli Verificati ({len(db)})</strong></div><div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Veicolo</th><th>Batteria</th><th>Pneumatici</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
+    <section class="sub-hero"><div class="shell"><span class="tag-red" style="padding:3px 9px;border-radius:999px;font-size:11px;font-weight:800">GUIDA TECNICA</span><h1 class="font-display" style="font-size:1.95rem;font-weight:800;margin-top:0.6rem">{html.escape(prob_meta['title'])}</h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.45rem;max-width:50rem">{html.escape(prob_meta['desc'])}</p></div></section>
+    <main class="shell" style="padding-top:1.75rem"><div class="data-box"><div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">Veicoli Verificati ({len(db)})</strong></div><div style="overflow-x:auto"><table class="data-tbl"><thead><tr><th>Veicolo</th><th>Batteria</th><th>Pneumatici</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""
 
 
 def generate_static_pages(brands_map, brands_list, din_list, tires_list, total_models, today_str):
     for folder, fname, content in [
-        ("metodo-di-verifica", "index.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Protocollo di Verifica Tecnica - {NOME_PORTALE}", "Come verifichiamo sigle DIN, polarità, attacchi tergicristallo e misure pneumatici.", f"{DOMINIO_SITO}/metodo-di-verifica/")}</head><body>{get_navbar(today_str)}<main class="wrap-4" style="padding-top:2rem"><div class="card card-top card-body" style="font-size:0.875rem;color:#57534e;line-height:1.65"><h1 class="font-editorial" style="font-size:1.85rem;color:#141413;margin-bottom:0.5rem">Protocollo di Verifica Tecnica {NOME_PORTALE}</h1><p style="margin-bottom:1rem">Archivio attivo: <strong>{total_models} veicoli verificati</strong> (aggiornato al {today_str}). Ogni scheda incrocia norme dimensionali europee DIN/EN, posizione dei poli, tecnologie EFB/AGM per Start&amp;Stop e ingombri passaruota.</p><div class="box-ok"><strong style="color:#14532d">Segnalazioni tecniche:</strong> <a href="mailto:{CONTACT_EMAIL}" class="font-mono" style="text-decoration:underline">{CONTACT_EMAIL}</a></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""),
-        ("privacy-e-note-legali", "index.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Privacy Policy e Note Legali - {NOME_PORTALE}", "Informativa privacy, uso descrittivo marchi e trasparenza affiliazione.", f"{DOMINIO_SITO}/privacy-e-note-legali/")}</head><body>{get_navbar(today_str)}<main class="wrap-4" style="padding-top:2rem"><div class="card card-top card-body" style="font-size:0.875rem;color:#57534e;line-height:1.65"><h1 class="font-editorial" style="font-size:1.85rem;color:#141413;margin-bottom:0.75rem">Privacy Policy e Note Legali</h1><div class="box-amber" style="margin-bottom:1rem"><strong style="color:#78350f">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</strong> Il portale partecipa inoltre al programma eBay Partner Network senza sovrapprezzo per l'utente.</div><p style="margin-bottom:0.75rem">I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono utilizzati esclusivamente a scopo descrittivo per identificare la compatibilità dei ricambi ai sensi dell'Art. 21 del Codice della Proprietà Industriale.</p><p>La navigazione avviene senza registrazione né cookie di profilazione proprietari.</p></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""),
-        ("", "404.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Pagina Non Trovata (404) - {NOME_PORTALE}", "Cerca il veicolo nel catalogo aggiornato.", f"{DOMINIO_SITO}/404.html", '<meta name="robots" content="noindex">')}</head><body>{get_navbar(today_str)}<main class="wrap-4" style="padding-top:2.5rem"><div class="card card-err card-body" style="text-align:center"><span class="badge-red" style="padding:3px 8px;border-radius:4px;font-size:11px">ERRORE 404</span><h1 class="font-editorial" style="font-size:1.75rem;margin:0.75rem 0 0.4rem">Scheda Veicolo Non Trovata</h1><p style="color:#57534e;font-size:0.875rem;margin-bottom:1.25rem">Torna all'indice generale per cercare marca, modello o misura pneumatico.</p><a href="/" class="btn-petrol" style="display:inline-flex">Vai alla Ricerca Catalogo &rarr;</a></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>""")
+        ("metodo-di-verifica", "index.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Protocollo di Verifica Tecnica - {NOME_PORTALE}", "Come verifichiamo sigle DIN, polarità, attacchi tergicristallo e misure pneumatici.", f"{DOMINIO_SITO}/metodo-di-verifica/")}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2rem"><div class="panel panel-accent panel-cnt" style="font-size:0.9rem;color:var(--muted);line-height:1.7"><h1 class="font-display" style="font-size:1.9rem;color:var(--text);margin-bottom:0.6rem">Protocollo di Verifica Tecnica {NOME_PORTALE}</h1><p style="margin-bottom:1rem">Archivio attivo: <strong>{total_models} veicoli verificati</strong> (aggiornato al {today_str}). Ogni scheda incrocia norme dimensionali europee DIN/EN, posizione dei poli, tecnologie EFB/AGM per Start&amp;Stop e ingombri passaruota.</p><div class="tile-green"><strong style="color:#166534">Segnalazioni tecniche:</strong> <a href="mailto:{CONTACT_EMAIL}" class="font-mono" style="text-decoration:underline">{CONTACT_EMAIL}</a></div></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""),
+        ("privacy-e-note-legali", "index.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Privacy Policy e Note Legali - {NOME_PORTALE}", "Informativa privacy, uso descrittivo marchi e trasparenza affiliazione.", f"{DOMINIO_SITO}/privacy-e-note-legali/")}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2rem"><div class="panel panel-accent panel-cnt" style="font-size:0.9rem;color:var(--muted);line-height:1.7"><h1 class="font-display" style="font-size:1.9rem;color:var(--text);margin-bottom:0.75rem">Privacy Policy e Note Legali</h1><div class="tile-warn" style="margin-bottom:1rem"><strong style="color:#92400e">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</strong> Il portale partecipa inoltre al programma eBay Partner Network senza sovrapprezzo per l'utente.</div><p style="margin-bottom:0.75rem">I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono utilizzati esclusivamente a scopo descrittivo per identificare la compatibilità dei ricambi ai sensi dell'Art. 21 del Codice della Proprietà Industriale.</p><p>La navigazione avviene senza registrazione né cookie di profilazione proprietari.</p></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>"""),
+        ("", "404.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Pagina Non Trovata (404) - {NOME_PORTALE}", "Cerca il veicolo nel catalogo aggiornato.", f"{DOMINIO_SITO}/404.html", '<meta name="robots" content="noindex">')}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2.5rem"><div class="panel panel-danger panel-cnt" style="text-align:center"><span class="tag-red" style="padding:3px 9px;border-radius:999px;font-size:11px;font-weight:800">ERRORE 404</span><h1 class="font-display" style="font-size:1.85rem;margin:0.75rem 0 0.4rem">Scheda Veicolo Non Trovata</h1><p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.25rem">Torna all'indice generale per cercare marca, modello o misura pneumatico.</p><a href="/" class="cta-orange" style="display:inline-flex">Vai alla Ricerca Catalogo &rarr;</a></div></main>{get_footer(brands_list, din_list, tires_list)}</body></html>""")
     ]:
         out_dir = os.path.join(OUTPUT_DIR, folder) if folder else OUTPUT_DIR
         os.makedirs(out_dir, exist_ok=True)
@@ -858,12 +887,12 @@ def generate_static_pages(brands_map, brands_list, din_list, tires_list, total_m
 
     sections = ""
     for b in brands_list:
-        lis = "".join([f'<li style="padding:0.45rem 0;border-bottom:1px solid #e2dfd7;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;font-size:0.8rem"><a href="/modello/{it["id"]}/" style="font-weight:700">{html.escape(format_vehicle_name(it))} <span class="font-mono" style="color:#78716c">({html.escape(extract_din_short(it["codice_batteria_din"]))})</span></a><span><a href="/diagnosi/errori-{it["id"]}/" style="color:#c83218;margin-right:0.75rem">Diagnosi</a><a href="/guida/sostituzione-{it["id"]}/" style="color:#0f2942">Guida &rarr;</a></span></li>' for it in brands_map[b["slug"]]["items"]])
-        sections += f'<div class="card card-body" style="margin-bottom:1rem"><div style="display:flex;justify-content:space-between;padding-bottom:0.6rem;border-bottom:1px solid #e2dfd7;margin-bottom:0.4rem"><h2 style="font-size:1rem;font-weight:800"><a href="/marca/{b["slug"]}/">{html.escape(b["name"])}</a></h2><span class="badge">{b["count"]} veicoli</span></div><ul>{lis}</ul></div>'
+        lis = "".join([f'<li style="padding:0.5rem 0;border-bottom:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;font-size:0.82rem"><a href="/modello/{it["id"]}/" style="font-weight:700">{html.escape(format_vehicle_name(it))} <span class="font-mono" style="color:var(--cobalt)">({html.escape(extract_din_short(it["codice_batteria_din"]))})</span></a><span><a href="/diagnosi/errori-{it["id"]}/" style="color:var(--crimson);margin-right:0.85rem">Diagnosi</a><a href="/guida/sostituzione-{it["id"]}/" style="color:var(--text);font-weight:600">Guida &rarr;</a></span></li>' for it in brands_map[b["slug"]]["items"]])
+        sections += f'<div class="panel panel-cnt" style="margin-bottom:1rem"><div style="display:flex;justify-content:space-between;padding-bottom:0.65rem;border-bottom:1px solid var(--border);margin-bottom:0.45rem"><h2 class="font-display" style="font-size:1.1rem;font-weight:800"><a href="/marca/{b["slug"]}/">{html.escape(b["name"])}</a></h2><span class="tag">{b["count"]} veicoli</span></div><ul>{lis}</ul></div>'
     map_dir = os.path.join(OUTPUT_DIR, "mappa-completa")
     os.makedirs(map_dir, exist_ok=True)
     with open(os.path.join(map_dir, "index.html"), "w", encoding="utf-8") as f:
-        f.write(f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Mappa Completa Catalogo ({today_str}) - {NOME_PORTALE}", "Indice completo di auto, moto, batterie DIN e misure pneumatici.", f"{DOMINIO_SITO}/mappa-completa/")}</head><body>{get_navbar(today_str)}<section class="hero-white"><div class="wrap-5"><h1 class="font-editorial" style="font-size:2rem;font-weight:800">Indice Completo Veicoli, Batterie DIN e Misure Pneumatici</h1></div></section><main class="wrap-5" style="padding-top:1.75rem">{sections}</main>{get_footer(brands_list, din_list, tires_list)}</body></html>""")
+        f.write(f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Mappa Completa Catalogo ({today_str}) - {NOME_PORTALE}", "Indice completo di auto, moto, batterie DIN e misure pneumatici.", f"{DOMINIO_SITO}/mappa-completa/")}</head><body>{get_navbar(today_str)}<section class="sub-hero"><div class="shell"><h1 class="font-display" style="font-size:2rem;font-weight:800">Indice Completo Veicoli, Batterie DIN e Misure Pneumatici</h1></div></section><main class="shell" style="padding-top:1.75rem">{sections}</main>{get_footer(brands_list, din_list, tires_list)}</body></html>""")
 
 
 def render_vehicle_card(item, mode="default"):
@@ -871,26 +900,42 @@ def render_vehicle_card(item, mode="default"):
     b_slug = slugify(item["marca"])
     v_name = format_vehicle_name(item)
     din_s = extract_din_short(item["codice_batteria_din"])
+    tergi_s = item["spazzole_tergicristallo"].split("(")[0].strip()
     search_blob = html.escape(f"{v_name.lower()} {din_s.lower()} {item['codice_oem'].lower()} {item['misure_pneumatici'].lower()} {item['categoria'].lower()}")
-    if mode == "hot":
-        rb = '<span class="badge badge-red-soft" style="font-size:10px">Più Cercato</span>'
-        cls = "m-card"
-    elif mode == "new":
-        rb = '<span class="badge badge-ok" style="font-size:10px">Nuovo</span>'
-        cls = "m-card"
-    else:
-        rb = f'<span class="font-mono" style="font-size:11px;color:#78716c">{html.escape(item["fascia_prezzo_batteria"])}</span>'
-        cls = "m-card model-card"
-    return f'<a href="/modello/{item["id"]}/" class="{cls}" data-cat="{cat_g}" data-brand="{b_slug}" data-search="{search_blob}"><div><div style="display:flex;justify-content:space-between;gap:0.4rem;margin-bottom:0.55rem"><span class="badge" style="font-size:10px">{html.escape(item["marca"])}</span>{rb}</div><h3 style="font-size:0.95rem;font-weight:800;line-height:1.3">{html.escape(v_name)}</h3><p style="font-size:0.75rem;color:#78716c;margin-top:0.2rem">{html.escape(item["categoria"])}</p></div><div style="margin-top:0.85rem;padding-top:0.7rem;border-top:1px solid #e2dfd7"><div style="display:flex;justify-content:space-between;font-size:0.75rem;margin-bottom:0.35rem"><span style="color:#78716c">Batteria:</span><span class="font-mono" style="font-weight:700">{html.escape(din_s)}</span></div><div style="display:flex;justify-content:space-between;font-size:0.75rem;font-weight:700;color:#0f2942"><span>Scheda &amp; misure</span><span>&rarr;</span></div></div></a>'
+    badge = '<span class="tag tag-green" style="font-size:10px">NUOVO</span>' if mode == "new" else f'<span class="font-mono" style="font-size:11px;font-weight:700;color:#16a34a">{html.escape(item["fascia_prezzo_batteria"])}</span>'
+    cls = "v-card" if mode == "new" else "v-card model-card"
+    return f"""<a href="/modello/{item["id"]}/" class="{cls}" data-cat="{cat_g}" data-brand="{b_slug}" data-search="{search_blob}">
+        <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
+                <span class="tag" style="font-size:10px">{html.escape(item["marca"])}</span>
+                {badge}
+            </div>
+            <h3 class="font-display" style="font-size:1.02rem;font-weight:800;line-height:1.28">{html.escape(v_name)}</h3>
+            <p style="font-size:0.75rem;color:var(--muted);margin-top:0.2rem">{html.escape(item["categoria"])}</p>
+        </div>
+        <div style="margin-top:0.95rem;padding-top:0.75rem;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:0.35rem;font-size:0.75rem">
+            <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Batteria:</span><span class="font-mono" style="font-weight:700;color:var(--cobalt)">{html.escape(din_s)}</span></div>
+            <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">{html.escape(tergi_s)}</span></div>
+            <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">{html.escape(item["misure_pneumatici"].split(",")[0].strip())}</span></div>
+        </div>
+    </a>"""
 
 
 def generate_index_page(db, brands_list, din_list, tires_list, today_str):
-    recent_cards = "".join([render_vehicle_card(it, "new") for it in reversed(db[-6:])])
-    hot_cards = "".join([render_vehicle_card(it, "hot") for it in [x for x in db if any(k in format_vehicle_name(x).lower() for k in BESTSELLER_KEYWORDS)][:12]])
+    hot_items = [x for x in db if any(k in format_vehicle_name(x).lower() for k in BESTSELLER_KEYWORDS)][:10]
+    hot_rows = "".join([
+        f'<tr><td style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:var(--text)">{html.escape(format_vehicle_name(it))}</a><span style="display:block;font-size:11px;color:var(--muted);font-weight:500">{html.escape(it["categoria"])}</span></td>'
+        f'<td class="font-mono" style="font-weight:700;color:var(--cobalt)">{html.escape(extract_din_short(it["codice_batteria_din"]))}</td>'
+        f'<td>{html.escape(it["spazzole_tergicristallo"].split("(")[0].strip())}</td>'
+        f'<td class="font-mono">{html.escape(it["misure_pneumatici"])}</td>'
+        f'<td style="text-align:right"><a href="/modello/{it["id"]}/" class="cta-orange" style="display:inline-flex;padding:0.42rem 0.75rem;font-size:0.75rem">Apri &rarr;</a></td></tr>'
+        for it in hot_items
+    ])
+    recent_cards = "".join([render_vehicle_card(it, "new") for it in reversed(db[-3:])])
     all_cards = "".join([render_vehicle_card(it, "default") for it in db])
-    brand_pills = "".join([f'<a href="/marca/{b["slug"]}/" class="btn-sm">{html.escape(b["name"])} ({b["count"]})</a>' for b in brands_list[:12]])
+    brand_pills = "".join([f'<a href="/marca/{b["slug"]}/" class="pill-dark">{html.escape(b["name"])} ({b["count"]})</a>' for b in brands_list[:10]])
     brand_opts = "".join([f'<option value="{b["slug"]}">{html.escape(b["name"])} ({b["count"]})</option>' for b in sorted(brands_list, key=lambda x: x["name"].lower())])
-    tire_pills = "".join([f'<a href="/gomme/{t["slug"]}/" class="btn-sm font-mono" style="color:#0f2942">{html.escape(t["label"])}</a>' for t in tires_list[:8]])
+    tire_pills = "".join([f'<a href="/gomme/{t["slug"]}/" class="pill-dark font-mono">{html.escape(t["label"])}</a>' for t in tires_list[:7]])
 
     schema_ctx = "https" + "://schema.org"
     ws_schema = json.dumps({"@context": schema_ctx, "@type": "WebSite", "name": NOME_PORTALE, "url": f"{DOMINIO_SITO}/", "inLanguage": "it-IT"}, ensure_ascii=False)
@@ -898,46 +943,61 @@ def generate_index_page(db, brands_list, din_list, tires_list, today_str):
     head = get_head_assets(f"Batterie Auto, Tergicristalli e Catene da Neve ({today_str}) - Verifica Compatibilità | {NOME_PORTALE}", "Archivio tecnico indipendente di batterie EFB/AGM, spazzole tergicristallo e catene da neve per auto, SUV e moto.", f"{DOMINIO_SITO}/", extra)
 
     return f"""<!DOCTYPE html><html lang="it"><head>{head}</head><body>{get_navbar(today_str)}
-    <section class="hero-band"><div class="wrap-5">
-        <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.85rem"><span class="badge-petrol" style="padding:3px 8px;border-radius:4px;font-size:11px">ARCHIVIO TECNICO AUTO &amp; MOTO</span><span class="badge font-mono">{len(db)} VEICOLI &middot; {len(din_list)} FORMATI DIN</span></div>
-        <h1 class="font-editorial" style="font-size:2.1rem;font-weight:800;max-width:46rem;line-height:1.15">Batterie, Tergicristalli e Catene da Neve: verifica la sigla esatta per la tua auto.</h1>
-        <p style="color:#57534e;font-size:0.95rem;margin-top:0.65rem;max-width:42rem">Dimensioni vano batteria in millimetri, polarità, tecnologia EFB o AGM per Start&amp;Stop, attacchi tergicristallo e catene 7 mm per cerchi non catenabili.</p>
-        <div style="max-width:44rem;margin-top:1.25rem"><input type="text" id="searchInput" onkeyup="filterModels()" placeholder="Cerca auto, moto, batteria o misura gomma (es. Fiat Panda, Golf 7, 205/55 R16, L2 60Ah, Honda SH)..." style="width:100%;padding:0.85rem 1rem;border-radius:0.5rem;background:#fff;border:2px solid #0f2942;font-size:0.95rem;font-weight:500"></div>
-        <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.9rem;align-items:center"><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#78716c">Costruttori:</span>{brand_pills}</div>
-        <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.5rem;align-items:center"><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#78716c">Misure Gomme:</span>{tire_pills}</div>
+    <section class="cockpit-hero"><div class="shell">
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.9rem">
+            <span class="tag-orange" style="padding:3px 9px;border-radius:999px;font-size:11px;font-weight:800">DATABASE COMPATIBILITÀ AUTO &amp; MOTO</span>
+            <span class="pill-dark font-mono" style="border-radius:999px">{len(db)} VEICOLI &middot; {len(din_list)} FORMATI DIN</span>
+        </div>
+        <h1 class="font-display" style="font-size:2.35rem;font-weight:800;max-width:48rem;line-height:1.12;letter-spacing:-0.03em">Trova subito la batteria, le spazzole e le catene esatte per il tuo veicolo.</h1>
+        <p style="color:#cbd5e1;font-size:0.98rem;margin-top:0.75rem;max-width:44rem">Codici DIN, dimensioni vano in millimetri, polo positivo, tecnologia EFB o AGM per Start&amp;Stop e catene slim 7 mm per cerchi non catenabili.</p>
+
+        <div class="search-console">
+            <input type="text" id="searchInput" onkeyup="filterModels()" placeholder="Cerca modello, sigla batteria o gomma (es. Fiat Panda, Golf 7, 205/55 R16, L2 60Ah, Honda SH)..." class="search-field">
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.85rem;align-items:center"><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#94a3b8">Costruttori:</span>{brand_pills}</div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.5rem;align-items:center"><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#94a3b8">Pneumatici:</span>{tire_pills}</div>
+        </div>
     </div></section>
 
-    <main class="wrap-5" style="padding-top:2rem">
+    <main class="shell" style="padding-top:1.75rem">
+        <section style="margin-bottom:2.25rem">
+            <div class="cols-4">
+                <a href="/problema/batteria-scarica-start-stop/" class="cat-tile"><div class="cat-ico"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M7 6V4h3v2M14 6V4h3v2M8 12h2M14 12h2M15 11v2"/></svg></div><div><strong style="font-size:0.88rem;display:block">Batterie EFB &amp; AGM</strong><span style="font-size:0.75rem;color:var(--muted)">Sigle DIN, Ah, spunto &amp; polo</span></div></a>
+                <a href="/problema/spazzole-tergicristallo-misure-attacchi/" class="cat-tile"><div class="cat-ico" style="background:#eff6ff;color:var(--cobalt);border-color:#bfdbfe"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16c4.5-4.5 13.5-4.5 18 0M12 16l5-9"/></svg></div><div><strong style="font-size:0.88rem;display:block">Spazzole Tergicristallo</strong><span style="font-size:0.75rem;color:var(--muted)">Lunghezze mm e attacchi</span></div></a>
+                <a href="/problema/catene-da-neve-auto-non-catenabili/" class="cat-tile"><div class="cat-ico" style="background:#f0fdf4;color:var(--emerald);border-color:#bbf7d0"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div><div><strong style="font-size:0.88rem;display:block">Catene 7 mm &amp; Calze</strong><span style="font-size:0.75rem;color:var(--muted)">Per misura gomma a libretto</span></div></a>
+                <a href="/categoria/moto-e-scooter/" class="cat-tile"><div class="cat-ico" style="background:#f1f5f9;color:var(--text);border-color:#cbd5e1"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 16l4-7h4l4 7M10 9l-2-3"/></svg></div><div><strong style="font-size:0.88rem;display:block">Moto &amp; Scooter</strong><span style="font-size:0.75rem;color:var(--muted)">Batterie sigillate YTZ / YTX</span></div></a>
+            </div>
+        </section>
+
+        <section id="bestsellerSection" style="margin-bottom:2.25rem">
+            <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:0.85rem"><div><span class="font-mono" style="font-size:11px;font-weight:700;color:var(--orange-dark);text-transform:uppercase">Tabella Rapida Italia</span><h2 class="font-display" style="font-size:1.4rem;font-weight:800">Modelli Più Cercati a Colpo d'Occhio</h2></div><a href="#catalogoCompleto" style="font-size:0.78rem;font-weight:700;color:var(--cobalt)">Tutti i {len(db)} veicoli &darr;</a></div>
+            <div class="data-box" style="margin-bottom:0"><div style="overflow-x:auto"><table class="data-tbl"><thead><tr><th>Veicolo</th><th>Batteria DIN</th><th>Spazzole Tergi</th><th>Pneumatici</th><th></th></tr></thead><tbody>{hot_rows}</tbody></table></div></div>
+        </section>
+
         <section id="recentSection" style="margin-bottom:2.25rem">
-            <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:0.85rem"><div><span class="font-mono" style="font-size:10px;font-weight:700;color:#15803d;text-transform:uppercase">Aggiornamento Quotidiano</span><h2 class="font-editorial" style="font-size:1.3rem;font-weight:800">Ultimi Veicoli Inseriti e Verificati</h2></div><a href="/mappa-completa/" style="font-size:0.75rem;font-weight:700;color:#0f2942">Indice alfabetico &rarr;</a></div>
-            <div class="grid-3">{recent_cards}</div>
+            <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:0.85rem"><div><span class="font-mono" style="font-size:11px;font-weight:700;color:var(--emerald);text-transform:uppercase">Ultime Aggiunte</span><h2 class="font-display" style="font-size:1.4rem;font-weight:800">Nuove Schede Verificate</h2></div><a href="/mappa-completa/" style="font-size:0.78rem;font-weight:700;color:var(--cobalt)">Indice A-Z &rarr;</a></div>
+            <div class="cols-3">{recent_cards}</div>
         </section>
 
-        <section id="bestsellerSection" style="margin-bottom:2.25rem;padding-top:1.5rem;border-top:1px solid #e2dfd7">
-            <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:0.85rem"><div><span class="font-mono" style="font-size:10px;font-weight:700;color:#c83218;text-transform:uppercase">Più Diffusi in Italia</span><h2 class="font-editorial" style="font-size:1.3rem;font-weight:800">Modelli Bestseller ad Alta Richiesta</h2></div><a href="#catalogoCompleto" style="font-size:0.75rem;font-weight:700;color:#0f2942">Tutti i {len(db)} veicoli &darr;</a></div>
-            <div class="grid-3">{hot_cards}</div>
-        </section>
-
-        <section id="catalogoCompleto" style="padding-top:1.5rem;border-top:1px solid #e2dfd7">
+        <section id="catalogoCompleto" style="padding-top:1.5rem;border-top:1px solid var(--border)">
             <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:1rem">
-                <div><h2 class="font-editorial" style="font-size:1.3rem;font-weight:800">Catalogo Completo Auto, SUV e Moto</h2><p id="resultsCounter" class="font-mono" style="font-size:0.75rem;color:#78716c">Visualizzati: {len(db)} veicoli</p></div>
-                <div><label for="brandSelect" style="font-size:0.75rem;font-weight:700;margin-right:0.35rem">Marca:</label><select id="brandSelect" onchange="filterModels()" style="font-size:0.75rem;font-weight:700;background:#fff;border:1px solid #e2dfd7;border-radius:0.25rem;padding:0.45rem 0.65rem"><option value="all">Tutte ({len(brands_list)})</option>{brand_opts}</select></div>
+                <div><h2 class="font-display" style="font-size:1.4rem;font-weight:800">Archivio Completo Veicoli</h2><p id="resultsCounter" class="font-mono" style="font-size:0.75rem;color:var(--muted)">Visualizzati: {len(db)} veicoli</p></div>
+                <div><label for="brandSelect" style="font-size:0.78rem;font-weight:700;margin-right:0.35rem">Costruttore:</label><select id="brandSelect" onchange="filterModels()" style="font-size:0.78rem;font-weight:700;background:#fff;border:1px solid var(--border-strong);border-radius:0.375rem;padding:0.45rem 0.7rem"><option value="all">Tutti ({len(brands_list)})</option>{brand_opts}</select></div>
             </div>
-            <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:1.15rem">
-                <button type="button" onclick="setCategory('all',this)" class="cat-btn btn-petrol" style="padding:0.45rem 0.8rem;font-size:0.75rem">Tutti ({len(db)})</button>
-                <button type="button" onclick="setCategory('utilitarie-e-citycar',this)" class="cat-btn btn-sm" style="padding:0.45rem 0.8rem">Utilitarie &amp; Citycar</button>
-                <button type="button" onclick="setCategory('berline-e-compatte',this)" class="cat-btn btn-sm" style="padding:0.45rem 0.8rem">Berline &amp; Compatte</button>
-                <button type="button" onclick="setCategory('suv-e-crossover',this)" class="cat-btn btn-sm" style="padding:0.45rem 0.8rem">SUV &amp; Crossover</button>
-                <button type="button" onclick="setCategory('auto-ibride',this)" class="cat-btn btn-sm" style="padding:0.45rem 0.8rem">Auto Ibride</button>
-                <button type="button" onclick="setCategory('moto-e-scooter',this)" class="cat-btn btn-sm" style="padding:0.45rem 0.8rem">Moto &amp; Scooter</button>
+            <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:1.25rem">
+                <button type="button" onclick="setCategory('all',this)" class="cat-btn cta-carbon" style="padding:0.48rem 0.85rem;font-size:0.75rem">Tutti ({len(db)})</button>
+                <button type="button" onclick="setCategory('utilitarie-e-citycar',this)" class="cat-btn pill-btn" style="padding:0.48rem 0.85rem">Utilitarie &amp; Citycar</button>
+                <button type="button" onclick="setCategory('berline-e-compatte',this)" class="cat-btn pill-btn" style="padding:0.48rem 0.85rem">Berline &amp; Compatte</button>
+                <button type="button" onclick="setCategory('suv-e-crossover',this)" class="cat-btn pill-btn" style="padding:0.48rem 0.85rem">SUV &amp; Crossover</button>
+                <button type="button" onclick="setCategory('auto-ibride',this)" class="cat-btn pill-btn" style="padding:0.48rem 0.85rem">Auto Ibride</button>
+                <button type="button" onclick="setCategory('moto-e-scooter',this)" class="cat-btn pill-btn" style="padding:0.48rem 0.85rem">Moto &amp; Scooter</button>
             </div>
-            <div id="modelsGrid" class="grid-3">{all_cards}</div>
+            <div id="modelsGrid" class="cols-3">{all_cards}</div>
         </section>
     </main>
     {get_footer(brands_list, din_list, tires_list)}
     <script>
     let currentCat='all';
-    function setCategory(c,btn){{currentCat=c;document.querySelectorAll('.cat-btn').forEach(b=>{{b.className='cat-btn btn-sm';b.style.padding='0.45rem 0.8rem';}});btn.className='cat-btn btn-petrol';btn.style.padding='0.45rem 0.8rem';btn.style.fontSize='0.75rem';filterModels();}}
+    function setCategory(c,btn){{currentCat=c;document.querySelectorAll('.cat-btn').forEach(b=>{{b.className='cat-btn pill-btn';b.style.padding='0.48rem 0.85rem';}});btn.className='cat-btn cta-carbon';btn.style.padding='0.48rem 0.85rem';btn.style.fontSize='0.75rem';filterModels();}}
     function filterModels(){{const q=document.getElementById('searchInput').value.toLowerCase().trim(),bs=document.getElementById('brandSelect').value,ex=(q===''&&currentCat==='all'&&bs==='all')?'block':'none';document.getElementById('bestsellerSection').style.display=ex;document.getElementById('recentSection').style.display=ex;let v=0;document.querySelectorAll('#modelsGrid .model-card').forEach(c=>{{const ok=c.getAttribute('data-search').includes(q)&&(currentCat==='all'||c.getAttribute('data-cat')===currentCat)&&(bs==='all'||c.getAttribute('data-brand')===bs);c.style.display=ok?'flex':'none';if(ok)v++;}});document.getElementById('resultsCounter').textContent='Visualizzati: '+v+' veicoli';}}
     </script></body></html>"""
 
@@ -950,16 +1010,16 @@ def write_urlset_xml(filepath, entries):
 
 def generate_pinterest_cover_png(filepath):
     w, h = 1000, 1500
-    c_petrol = bytes((15, 41, 66))
-    c_grid = bytes((22, 53, 92))
-    c_paper = bytes((246, 245, 240))
-    c_vermilion = bytes((200, 50, 24))
-    c_sky = bytes((125, 211, 252))
-    c_ink = bytes((20, 20, 19))
-    c_stone = bytes((226, 223, 215))
-    c_green = bytes((21, 128, 61))
+    c_carbon = bytes((11, 15, 25))
+    c_grid = bytes((30, 41, 59))
+    c_white = bytes((248, 250, 252))
+    c_orange = bytes((249, 115, 22))
+    c_cobalt = bytes((37, 99, 235))
+    c_ink = bytes((15, 23, 42))
+    c_border = bytes((203, 213, 225))
+    c_green = bytes((22, 163, 74))
 
-    rows = [bytearray(c_petrol * w) for _ in range(h)]
+    rows = [bytearray(c_carbon * w) for _ in range(h)]
 
     def fill_rect(x0, y0, x1, y1, color_b):
         x0, y0, x1, y1 = max(0, x0), max(0, y0), min(w, x1), min(h, y1)
@@ -974,17 +1034,17 @@ def generate_pinterest_cover_png(filepath):
     for gy in range(0, h, 50):
         fill_rect(0, gy, w, gy + 2, c_grid)
 
-    fill_rect(0, 0, w, 24, c_vermilion)
-    fill_rect(0, h - 24, w, h, c_vermilion)
-    fill_rect(90, 140, 910, 1360, c_paper)
-    fill_rect(90, 140, 910, 156, c_vermilion)
+    fill_rect(0, 0, w, 26, c_orange)
+    fill_rect(0, h - 26, w, h, c_orange)
+    fill_rect(85, 130, 915, 1370, c_white)
+    fill_rect(85, 130, 915, 150, c_cobalt)
 
-    fill_rect(260, 320, 740, 620, c_petrol)
-    fill_rect(280, 340, 720, 600, c_grid)
-    fill_rect(330, 292, 410, 320, c_sky)
-    fill_rect(590, 292, 670, 320, c_vermilion)
-    fill_rect(340, 410, 480, 530, c_sky)
-    fill_rect(520, 410, 660, 530, c_paper)
+    fill_rect(260, 310, 740, 610, c_carbon)
+    fill_rect(280, 330, 720, 590, c_grid)
+    fill_rect(330, 282, 410, 310, c_cobalt)
+    fill_rect(590, 282, 670, 310, c_orange)
+    fill_rect(340, 400, 480, 520, c_orange)
+    fill_rect(520, 400, 660, 520, c_white)
 
     font_5x7 = {
         "A": ["01110", "10001", "10001", "11111", "10001", "10001", "10001"],
@@ -1024,13 +1084,13 @@ def generate_pinterest_cover_png(filepath):
                         fill_rect(px0, py0, px0 + scale, py0 + scale, color_b)
             x_cursor += 6 * scale
 
-    draw_centered_text("RICAMBIAUTO", 710, 12, c_ink)
-    draw_centered_text("CHECK OEM", 815, 11, c_vermilion)
-    fill_rect(180, 930, 820, 936, c_stone)
-    draw_centered_text("ARCHIVIO AUTO E MOTO", 985, 6, c_petrol)
-    draw_centered_text("COMPATIBILITA VERIFICATA", 1070, 5, c_green)
-    fill_rect(180, 1160, 820, 1250, c_petrol)
-    draw_centered_text("RICAMBIAUTOCHECK.IT", 1188, 5, c_paper)
+    draw_centered_text("RICAMBIAUTO", 700, 12, c_ink)
+    draw_centered_text("CHECK OEM", 805, 11, c_orange)
+    fill_rect(180, 920, 820, 926, c_border)
+    draw_centered_text("DATABASE AUTO E MOTO", 975, 6, c_cobalt)
+    draw_centered_text("COMPATIBILITA VERIFICATA", 1060, 5, c_green)
+    fill_rect(180, 1150, 820, 1245, c_carbon)
+    draw_centered_text("RICAMBIAUTOCHECK.IT", 1180, 5, c_white)
 
     raw_data = b"".join(b"\x00" + bytes(r) for r in rows)
     compressed = zlib.compress(raw_data, level=6)
@@ -1226,7 +1286,7 @@ def main():
         out.write("[https://ricambi-auto.pages.dev/](https://ricambi-auto.pages.dev/)* [https://ricambiautocheck.it/:splat](https://ricambiautocheck.it/:splat) 301\n")
 
     ping_indexnow(all_urls)
-    print(f"Portale ricambiautocheck.it v1.0 generato: {len(all_urls)} pagine pulite senza .html!")
+    print(f"Portale ricambiautocheck.it v2.0 AutoTech generato: {len(all_urls)} pagine!")
 
 
 if __name__ == "__main__":
