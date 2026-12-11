@@ -33,7 +33,9 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .shell { max-width: 74rem; margin: 0 auto; padding: 0 1rem; }
 .shell-narrow { max-width: 64rem; margin: 0 auto; padding: 0 1rem; }
 
-/* TOPBAR CARBON */
+/* TOPBAR & SEASONAL STRIP */
+.season-bar { background: #1e293b; color: #e2e8f0; font-size: 11px; font-weight: 600; text-align: center; padding: 0.35rem 0.75rem; border-bottom: 1px solid #334155; }
+.season-bar strong { color: #fdba74; }
 .nav-bar { position: sticky; top: 0; z-index: 50; background: var(--carbon); color: #f8fafc; border-bottom: 1px solid #1e293b; }
 .nav-in { max-width: 74rem; margin: 0 auto; padding: 0 1rem; height: 4.15rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; }
 .logo-link { display: flex; align-items: center; gap: 0.65rem; }
@@ -46,13 +48,19 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .nav-cta:hover { background: #f1f5f9; }
 
 /* HERO COCKPIT & CONFIGURATORE */
-.cockpit-hero { background: radial-gradient(circle at 85% 20%, #1e293b 0%, var(--carbon) 62%); color: #fff; padding: 2.5rem 0 2.35rem; border-bottom: 3px solid var(--orange); }
-.sub-hero { background: var(--surface); border-bottom: 1px solid var(--border); padding: 1.85rem 0; }
-.config-box { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 0.875rem; padding: 1.15rem; margin-top: 1.4rem; }
+.cockpit-hero { background: radial-gradient(circle at 85% 20%, #1e293b 0%, var(--carbon) 62%); color: #fff; padding: 2.35rem 0 2.25rem; border-bottom: 3px solid var(--orange); }
+.sub-hero { background: var(--surface); border-bottom: 1px solid var(--border); padding: 1.75rem 0; }
+.config-box { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 0.875rem; padding: 1.15rem; margin-top: 1.35rem; }
 .config-grid { display: grid; grid-template-columns: 1fr; gap: 0.65rem; }
 .cfg-select { width: 100%; padding: 0.85rem 0.95rem; border-radius: 0.5rem; background: #fff; border: 2px solid transparent; color: var(--text); font-size: 0.9rem; font-weight: 700; }
 .search-field { width: 100%; padding: 0.82rem 1rem; border-radius: 0.5rem; background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; color: #f8fafc; font-size: 0.88rem; font-weight: 500; }
 .search-field::placeholder { color: #94a3b8; }
+
+/* SUB-NAVIGATION TABS FOR VEHICLE */
+.v-tabs { display: flex; gap: 0.45rem; overflow-x: auto; white-space: nowrap; margin-top: 1.15rem; padding-top: 0.95rem; border-top: 1px solid var(--border); }
+.v-tab { font-size: 0.76rem; font-weight: 700; padding: 0.42rem 0.85rem; border-radius: 0.45rem; border: 1px solid var(--border-strong); background: var(--surface-alt); color: var(--muted); transition: all 0.15s; }
+.v-tab:hover { border-color: var(--cobalt); color: var(--cobalt); background: #fff; }
+.v-tab-active { background: var(--carbon) !important; color: #fff !important; border-color: var(--carbon) !important; }
 
 /* SURFACES & PANELS */
 .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 0.875rem; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05); }
@@ -120,6 +128,15 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .bg-verify-active { background: #16a34a !important; color: #fff !important; border-color: #16a34a !important; }
 .box-checked { background: #dcfce7 !important; border-color: #16a34a !important; }
 
+/* MOBILE CARD STACKING FOR WIDE TABLES */
+@media (max-width: 639px) {
+  .mob-stack thead { display: none; }
+  .mob-stack, .mob-stack tbody, .mob-stack tr, .mob-stack td { display: block; width: 100%; }
+  .mob-stack tr { padding: 0.85rem 1rem; border-top: 1px solid var(--border); }
+  .mob-stack td { border: none; padding: 0.25rem 0; text-align: left !important; }
+  .mob-stack td[data-lbl]::before { content: attr(data-lbl) ": "; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+}
+
 @media (min-width: 640px) {
   .shell, .shell-narrow { padding: 0 1.5rem; }
   .nav-item { display: inline-block; }
@@ -137,7 +154,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
   .dash-grid { grid-template-columns: 1.65fr 1fr; align-items: start; }
   .sticky-side { position: sticky; top: 5.15rem; }
 }
-</style></head><body><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">CONFIGURATORE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. 11/12/2026</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>
+</style></head><body><div class="season-bar"><strong>ALLERTA INVERNO &amp; START&amp;STOP:</strong> Verifica spunto batteria a freddo e dotazioni catene 7 mm / calze EN 16662-1.</div><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">CONFIGURATORE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. 11/12/2026</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>
     <section class="sub-hero"><div class="shell"><nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.5rem"><a href="/">Catalogo</a> / <strong style="color:var(--cobalt)">SUV & Crossover</strong></nav><h1 class="font-display" style="font-size:2rem;font-weight:800">Batterie, Catene da Neve e Spazzole per SUV e Crossover</h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">Specifiche tecniche per Jeep Renegade, Fiat 500X, Nissan Qashqai, Hyundai Tucson e Kia Sportage con verifica spessore catene 7 mm. (2 veicoli).</p></div></section>
     <main class="shell" style="padding-top:1.75rem"><div class="cols-3"><a href="/modello/dacia-sandero-3/" class="v-card model-card" data-cat="suv-e-crossover" data-brand="dacia" data-search="dacia sandero e sandero stepway iii l2 60ah 640a efb 244103878r / 244100859r 195/55 r16, 205/60 r16 auto utilitarie e crossover">
         <div>
