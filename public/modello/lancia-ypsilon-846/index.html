@@ -45,11 +45,14 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .nav-cta { font-size: 0.75rem; font-weight: 700; background: #fff; color: var(--carbon); padding: 0.48rem 0.85rem; border-radius: 0.375rem; }
 .nav-cta:hover { background: #f1f5f9; }
 
-/* HERO COCKPIT */
-.cockpit-hero { background: radial-gradient(circle at 85% 20%, #1e293b 0%, var(--carbon) 62%); color: #fff; padding: 2.75rem 0 2.5rem; border-bottom: 3px solid var(--orange); }
-.sub-hero { background: var(--surface); border-bottom: 1px solid var(--border); padding: 2rem 0; }
-.search-console { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 0.875rem; padding: 1rem; margin-top: 1.5rem; backdrop-filter: blur(8px); }
-.search-field { width: 100%; padding: 0.9rem 1.1rem; border-radius: 0.5rem; background: #fff; border: 2px solid transparent; color: var(--text); font-size: 0.95rem; font-weight: 500; }
+/* HERO COCKPIT & CONFIGURATORE */
+.cockpit-hero { background: radial-gradient(circle at 85% 20%, #1e293b 0%, var(--carbon) 62%); color: #fff; padding: 2.5rem 0 2.35rem; border-bottom: 3px solid var(--orange); }
+.sub-hero { background: var(--surface); border-bottom: 1px solid var(--border); padding: 1.85rem 0; }
+.config-box { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 0.875rem; padding: 1.15rem; margin-top: 1.4rem; }
+.config-grid { display: grid; grid-template-columns: 1fr; gap: 0.65rem; }
+.cfg-select { width: 100%; padding: 0.85rem 0.95rem; border-radius: 0.5rem; background: #fff; border: 2px solid transparent; color: var(--text); font-size: 0.9rem; font-weight: 700; }
+.search-field { width: 100%; padding: 0.82rem 1rem; border-radius: 0.5rem; background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; color: #f8fafc; font-size: 0.88rem; font-weight: 500; }
+.search-field::placeholder { color: #94a3b8; }
 
 /* SURFACES & PANELS */
 .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 0.875rem; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05); }
@@ -71,10 +74,6 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .tag-orange { background: rgba(249, 115, 22, 0.16); border-color: rgba(249, 115, 22, 0.45); color: #fdba74; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; }
 .tag-cobalt { background: #dbeafe; border-color: #93c5fd; color: #1e40af; font-family: 'JetBrains Mono', monospace; }
 
-.anchor-strip { display: flex; gap: 0.45rem; overflow-x: auto; white-space: nowrap; padding: 0.75rem 1.5rem; background: var(--surface-alt); border-bottom: 1px solid var(--border); }
-.anchor-link { font-size: 11px; font-weight: 700; color: var(--muted); background: #fff; border: 1px solid var(--border); padding: 0.32rem 0.75rem; border-radius: 999px; transition: all 0.15s; }
-.anchor-link:hover { border-color: var(--cobalt); color: var(--cobalt); }
-
 /* GRIDS */
 .cols-2 { display: grid; grid-template-columns: 1fr; gap: 0.85rem; }
 .cols-3 { display: grid; grid-template-columns: 1fr; gap: 1rem; }
@@ -92,6 +91,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .cta-carbon:hover { background: #1e293b; }
 .pill-btn { font-size: 11px; font-weight: 700; background: #fff; color: var(--text); border: 1px solid var(--border-strong); padding: 0.35rem 0.7rem; border-radius: 0.375rem; transition: all 0.15s; }
 .pill-btn:hover { background: var(--surface-alt); border-color: var(--text); }
+.pill-active { background: var(--carbon) !important; color: #fff !important; border-color: var(--carbon) !important; }
 .pill-dark { font-size: 11px; font-weight: 600; background: rgba(255,255,255,0.08); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.16); padding: 0.3rem 0.65rem; border-radius: 0.375rem; transition: all 0.15s; }
 .pill-dark:hover { background: var(--orange); border-color: var(--orange); color: #fff; }
 
@@ -124,6 +124,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
   .shell, .shell-narrow { padding: 0 1.5rem; }
   .nav-item { display: inline-block; }
   .panel-hdr, .panel-cnt { padding: 1.75rem; }
+  .config-grid { grid-template-columns: 1fr 1.35fr auto; }
   .cols-2 { grid-template-columns: repeat(2, 1fr); }
   .cols-3 { grid-template-columns: repeat(3, 1fr); }
   .cols-4 { grid-template-columns: repeat(2, 1fr); }
@@ -136,7 +137,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
   .dash-grid { grid-template-columns: 1.65fr 1fr; align-items: start; }
   .sticky-side { position: sticky; top: 5.15rem; }
 }
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "Batteria e Ricambi Lancia Ypsilon 5 Porte e Hybrid", "description": "Scheda tecnica Lancia Ypsilon 5 Porte e Hybrid: batteria L1 50Ah 450A (EFB 60Ah Hybrid) (207 x 175 x 190 mm (Polo DX)), spazzole tergicristallo, misure gomme 185/55 R15, 195/45 R16 e prezzi.", "brand": {"@type": "Brand", "name": "Lancia"}, "mpn": "51867611", "category": "Auto Utilitarie e Citycar", "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": "68.00", "highPrice": "120.00", "offerCount": "6", "availability": "https://schema.org/InStock"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": "https://ricambiautocheck.it/"}, {"@type": "ListItem", "position": 2, "name": "Lancia", "item": "https://ricambiautocheck.it/marca/lancia/"}, {"@type": "ListItem", "position": 3, "name": "Lancia Ypsilon 5 Porte e Hybrid", "item": "https://ricambiautocheck.it/modello/lancia-ypsilon-846/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quale batteria monta Lancia Ypsilon 5 Porte e Hybrid?", "acceptedAnswer": {"@type": "Answer", "text": "Il riferimento tecnico è L1 50Ah 450A (codice OEM 51867611) con ingombro 207 x 175 x 190 mm (Polo DX)."}}, {"@type": "Question", "name": "Posso montare una batteria con più Ampere (Ah o CCA) su Lancia Ypsilon 5 Porte e Hybrid?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."}}, {"@type": "Question", "name": "Quali misure di spazzole e pneumatici usa Lancia Ypsilon 5 Porte e Hybrid?", "acceptedAnswer": {"@type": "Answer", "text": "Spazzole: 600 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 185/55 R15, 195/45 R16."}}]}]}</script></head><body><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">DATABASE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. 11/12/2026</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "Batteria e Ricambi Lancia Ypsilon 5 Porte e Hybrid", "description": "Scheda tecnica Lancia Ypsilon 5 Porte e Hybrid: batteria L1 50Ah 450A (EFB 60Ah Hybrid) (207 x 175 x 190 mm (Polo DX)), spazzole tergicristallo, misure gomme 185/55 R15, 195/45 R16 e prezzi.", "brand": {"@type": "Brand", "name": "Lancia"}, "mpn": "51867611", "category": "Auto Utilitarie e Citycar", "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": "68.00", "highPrice": "120.00", "offerCount": "6", "availability": "https://schema.org/InStock"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": "https://ricambiautocheck.it/"}, {"@type": "ListItem", "position": 2, "name": "Lancia", "item": "https://ricambiautocheck.it/marca/lancia/"}, {"@type": "ListItem", "position": 3, "name": "Lancia Ypsilon 5 Porte e Hybrid", "item": "https://ricambiautocheck.it/modello/lancia-ypsilon-846/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quale batteria monta Lancia Ypsilon 5 Porte e Hybrid?", "acceptedAnswer": {"@type": "Answer", "text": "Il riferimento tecnico è L1 50Ah 450A (codice OEM 51867611) con ingombro 207 x 175 x 190 mm (Polo DX)."}}, {"@type": "Question", "name": "Posso montare una batteria con più Ampere (Ah o CCA) su Lancia Ypsilon 5 Porte e Hybrid?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."}}, {"@type": "Question", "name": "Quali misure di spazzole e pneumatici usa Lancia Ypsilon 5 Porte e Hybrid?", "acceptedAnswer": {"@type": "Answer", "text": "Spazzole: 600 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 185/55 R15, 195/45 R16."}}]}]}</script></head><body><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">CONFIGURATORE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. 11/12/2026</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>
     <section class="sub-hero"><div class="shell">
         <nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;overflow-x:auto;white-space:nowrap"><a href="/">Catalogo</a> / <a href="/categoria/utilitarie-e-citycar/">Utilitarie & Citycar</a> / <a href="/marca/lancia/">Lancia</a> / <strong style="color:var(--text)">Lancia Ypsilon 5 Porte e Hybrid</strong></nav>
         <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.75rem">
@@ -158,6 +159,65 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
                     </div>
                     <p style="font-size:0.85rem;color:#7f1d1d;line-height:1.55">I cerchi in lega da 16 pollici (195/45 R16) non sono catenabili con maglie standard da 9 mm; scegliere catene slim da 7 mm o calze omologate EN 16662-1.</p>
                 </div>
+
+                <div class="panel" style="padding:1.25rem;margin-bottom:1.25rem;border:1px solid var(--border-strong);background:#fff">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.65rem">
+            <strong class="font-display" style="font-size:0.95rem">Configuratore Rapido Allestimento Lancia Ypsilon 5 Porte e Hybrid</strong>
+            <span class="tag tag-orange" style="color:var(--orange-dark);background:#fff7ed;border-color:#fed7aa">Aggiorna i link store</span>
+        </div>
+        <div>
+            <span style="font-size:11px;font-weight:700;color:var(--muted);display:block;margin-bottom:0.45rem">1. Il tuo veicolo ha il sistema Start&amp;Stop (o motorizzazione Hybrid)?</span>
+            <div style="display:flex;flex-wrap:wrap;gap:0.45rem">
+                <button type="button" onclick="selectStartStop('efb', this)" class="ss-pill pill-btn" style="padding:0.45rem 0.85rem">Sì, con Start&amp;Stop / Hybrid (EFB / AGM)</button>
+                <button type="button" onclick="selectStartStop('std', this)" class="ss-pill pill-btn" style="padding:0.45rem 0.85rem">No, avviamento tradizionale a chiave</button>
+            </div>
+            <p id="ssCfgOut" class="hidden" style="font-size:0.78rem;font-weight:700;margin-top:0.55rem;color:#166534"></p>
+        </div>
+        <div style="margin-top:0.85rem;padding-top:0.85rem;border-top:1px solid var(--border)">
+        <span style="font-size:11px;font-weight:700;color:var(--muted);display:block;margin-bottom:0.45rem">2. Seleziona la misura gomma riportata sul libretto per catene o calze neve:</span>
+        <div style="display:flex;flex-wrap:wrap;gap:0.45rem"><button type="button" onclick="selectVehicleTire('185/55 R15', this)" class="tire-pill pill-btn font-mono" style="padding:0.42rem 0.75rem">185/55 R15</button><button type="button" onclick="selectVehicleTire('195/45 R16', this)" class="tire-pill pill-btn font-mono" style="padding:0.42rem 0.75rem">195/45 R16</button></div>
+        <p id="tireCfgOut" class="hidden" style="font-size:0.78rem;font-weight:700;margin-top:0.55rem;color:var(--cobalt)"></p>
+    </div>
+    </div>
+    <script>
+    var CFG_V = "Lancia Ypsilon 5 Porte e Hybrid", CFG_DIN = "L1 50Ah 450A", CFG_TAG = "ricambirobot-21", CFG_EBY = "5339253914", CFG_ID = "lancia-ypsilon-846";
+    function selectStartStop(mode, btn) {
+        document.querySelectorAll('.ss-pill').forEach(function(b) { b.classList.remove('pill-active'); });
+        btn.classList.add('pill-active');
+        var qAll = mode === 'efb' ? ('batteria ' + CFG_V + ' ' + CFG_DIN + ' EFB AGM Start Stop') : ('batteria ' + CFG_V + ' ' + CFG_DIN);
+        var qTop = mode === 'efb' ? ('batteria varta bosch ' + CFG_DIN + ' EFB AGM') : ('batteria varta bosch ' + CFG_DIN);
+        var uAll = '[https://www.amazon.it/s?k=](https://www.amazon.it/s?k=)' + encodeURIComponent(qAll) + '&tag=' + CFG_TAG;
+        var uTop = '[https://www.amazon.it/s?k=](https://www.amazon.it/s?k=)' + encodeURIComponent(qTop) + '&tag=' + CFG_TAG;
+        var uEby = '[https://www.ebay.it/sch/i.html?_nkw=](https://www.ebay.it/sch/i.html?_nkw=)' + encodeURIComponent(qAll) + '&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid=' + CFG_EBY + '&customid=' + CFG_ID + '-bat-' + mode + '&toolid=10001&mkevt=1';
+        var elTop = document.getElementById('sideAmzBattTop'); if (elTop) elTop.href = uTop;
+        var elAll = document.getElementById('sideAmzBattAll'); if (elAll) elAll.href = uAll;
+        var elEby = document.getElementById('sideEbyBatt'); if (elEby) elEby.href = uEby;
+        var out = document.getElementById('ssCfgOut');
+        if (out) {
+            out.textContent = mode === 'efb'
+                ? 'Link aggiornati su tecnologia EFB/AGM rinforzata per cicli Start&Stop.'
+                : 'Link aggiornati su batteria standard (' + CFG_DIN + ') per motori senza Start&Stop.';
+            out.classList.remove('hidden');
+        }
+    }
+    function selectVehicleTire(tireLabel, btn) {
+        document.querySelectorAll('.tire-pill').forEach(function(b) { b.classList.remove('pill-active'); });
+        btn.classList.add('pill-active');
+        var isLargeRim = /R1[6789]|R20/.test(tireLabel);
+        var qTire = isLargeRim ? ('catene neve 7mm konig calze omologate ' + tireLabel) : ('catene neve 9mm 7mm omologate ' + tireLabel);
+        var uTire = '[https://www.amazon.it/s?k=](https://www.amazon.it/s?k=)' + encodeURIComponent(qTire) + '&tag=' + CFG_TAG;
+        var elTire = document.getElementById('sideAmzTire'); if (elTire) elTire.href = uTire;
+        var elLbl = document.getElementById('sideAmzTireLbl');
+        if (elLbl) elLbl.textContent = (isLargeRim ? 'Catene 7 mm / Calze (' : 'Catene / Calze Omologate (') + tireLabel + ')';
+        var out = document.getElementById('tireCfgOut');
+        if (out) {
+            out.textContent = isLargeRim
+                ? 'Cerchio ' + tireLabel + ': consigliate maglie slim 7 mm o calze omologate EN 16662-1 (link store aggiornato).'
+                : 'Misura ' + tireLabel + ': compatibile con catene 9 mm o 7 mm omologate EN 16662-1 (link store aggiornato).';
+            out.classList.remove('hidden');
+        }
+    }
+    </script>
 
                 <div class="cols-2" style="margin-bottom:1.25rem">
                     <div class="panel" style="padding:1rem"><span style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase">Sigla Batteria DIN</span><p class="font-mono" style="font-size:0.88rem;font-weight:700;color:var(--cobalt);margin-top:0.25rem"><a href="/batteria/l1-50ah/" style="text-decoration:underline">L1 50Ah 450A (EFB 60Ah Hybrid)</a></p></div>
@@ -201,7 +261,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
         </div>
         <p id="battCalcOut" class="hidden tile-green" style="font-size:0.8rem;font-weight:700;margin-top:0.75rem"></p>
     </div>
-    <script>function checkAutoBatt(minAh,minCca){var a=parseFloat(document.getElementById('inAh').value),c=parseFloat(document.getElementById('inCca').value),o=document.getElementById('battCalcOut');if(!a||!c){o.textContent='Inserisci entrambi i valori numerici (Ah e Spunto in Ampere).';o.style.background='#fef2f2';o.style.color='#991b1b';o.classList.remove('hidden');return;}if(a<minAh||c<minCca){o.textContent='ATTENZIONE: capacità o spunto inferiore allo standard ('+minAh+'Ah / '+minCca+'A). Rischio difficoltà avviamento a freddo.';o.style.background='#fef2f2';o.style.color='#991b1b';}else{var extra=Math.round(((c-minCca)/minCca)*100);o.textContent='COMPATIBILE AL 100%: spunto pari o superiore (+'+extra+'% rispetto al minimo '+minCca+'A). Verifica solo misure vano e tecnologia EFB/AGM.';o.style.background='#f0fdf4';o.style.color='#166534';}o.classList.remove('hidden');}</script>
+    <script>function checkAutoBatt(minAh,minCca){var a=parseFloat(document.getElementById('inAh').value),c=parseFloat(document.getElementById('inCca').value),o=document.getElementById('battCalcOut');if(!a||!c){o.textContent='Inserisci entrambi i valori numerici (Ah e Spunto in Ampere).';o.style.background='#fef2f2';o.style.color='#991b1b';o.classList.remove('hidden');return;}if(a<minAh||c<minCca){o.textContent='ATTENZIONE: capacità o spunto inferiore allo standard ('+minAh+'Ah / '+minCca+'A). Rischio difficoltà avviamento a freddo.';o.style.background='#fef2f2';o.style.color='#991b1b';}else{var extra=Math.round(((c-minCca)/minCca)*100);o.textContent='COMPATIBILITÀ VERIFICATA: spunto pari o superiore (+'+extra+'% rispetto al minimo '+minCca+'A). Controlla solo misure vano e tecnologia EFB/AGM.';o.style.background='#f0fdf4';o.style.color='#166534';}o.classList.remove('hidden');}</script>
 
                 <div class="panel" style="padding:1.35rem;margin-bottom:1.5rem;border-left:4px solid var(--orange);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem">
                     <div style="flex:1;min-width:220px"><span style="font-size:10px;font-weight:800;text-transform:uppercase;color:var(--orange-dark)">Diagnosi &amp; Montaggio</span><p style="font-size:0.85rem;font-weight:700;margin-top:0.2rem">Avviamento difficoltoso al mattino, messaggio Start&amp;Stop non disponibile sul cruscotto o reset dell&#x27;orologio su Lancia Ypsilon 5 Porte e Hybrid.</p></div>
@@ -225,11 +285,12 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
                 <span class="tag tag-cobalt">01. BATTERIA VERIFICATA</span>
                 <span class="font-mono" style="font-weight:800;font-size:0.85rem;color:#16a34a">€68 - €120</span>
             </div>
-            <h2 class="font-display" style="font-size:1.1rem;font-weight:800;margin-bottom:0.25rem">Batteria L1 50Ah 450A</h2>
-            <p class="font-mono" style="font-size:0.75rem;color:var(--muted);margin-bottom:0.9rem">207 x 175 x 190 mm (Polo DX)</p>
+            <h2 id="sideBattTitle" class="font-display" style="font-size:1.1rem;font-weight:800;margin-bottom:0.2rem">Batteria L1 50Ah 450A</h2>
+            <p id="sideBattSub" class="font-mono" style="font-size:0.75rem;color:var(--muted);margin-bottom:0.85rem">207 x 175 x 190 mm (Polo DX)</p>
             <div style="display:flex;flex-direction:column;gap:0.55rem">
-                <a href="https://www.amazon.it/s?k=batteria+Lancia+Ypsilon+5+Porte+e+Hybrid+L1+50Ah+450A&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-amz">Verifica Prezzo su Amazon.it &rarr;</a>
-                <a href="https://www.ebay.it/sch/i.html?_nkw=batteria+Lancia+Ypsilon+5+Porte+e+Hybrid+L1+50Ah+450A&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid=5339253914&customid=lancia-ypsilon-846-bat&toolid=10001&mkevt=1" target="_blank" rel="nofollow sponsored noopener" class="cta-eby">Confronta su eBay.it &rarr;</a>
+                <a id="sideAmzBattTop" href="https://www.amazon.it/s?k=batteria+varta+bosch+L1+50Ah+450A&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-amz">Scelta Varta / Bosch su Amazon &rarr;</a>
+                <a id="sideAmzBattAll" href="https://www.amazon.it/s?k=batteria+Lancia+Ypsilon+5+Porte+e+Hybrid+L1+50Ah+450A&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="pill-btn" style="text-align:center;padding:0.65rem;font-size:0.78rem">Tutte le Marche (L1 50Ah 450A) su Amazon &rarr;</a>
+                <a id="sideEbyBatt" href="https://www.ebay.it/sch/i.html?_nkw=batteria+Lancia+Ypsilon+5+Porte+e+Hybrid+L1+50Ah+450A&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid=5339253914&customid=lancia-ypsilon-846-bat&toolid=10001&mkevt=1" target="_blank" rel="nofollow sponsored noopener" class="cta-eby" style="padding:0.72rem 1rem;font-size:0.82rem">Confronta Prezzi su eBay.it &rarr;</a>
             </div>
         </div>
 
@@ -238,7 +299,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
                 <span class="tag">02. MANUTENZIONE</span>
                 <span class="font-mono" style="font-weight:700;font-size:0.8rem;color:var(--muted)">€18 - €28</span>
             </div>
-            <h3 style="font-size:0.95rem;font-weight:800;margin-bottom:0.85rem">Spazzole Tergicristallo (600 mm Lato Guida + 380 mm Passeggero)</h3>
+            <h3 style="font-size:0.95rem;font-weight:800;margin-bottom:0.85rem">Spazzole Bosch Aerotwin (600 mm Lato Guida + 380 mm Passeggero)</h3>
             <div style="display:flex;flex-direction:column;gap:0.5rem">
                 <a href="https://www.amazon.it/s?k=spazzole+tergicristallo+bosch+aerotwin+Lancia+Ypsilon+5+Porte+e+Hybrid&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-orange" style="padding:0.7rem 1rem;font-size:0.8rem">Vedi su Amazon.it &rarr;</a>
                 <a href="https://www.ebay.it/sch/i.html?_nkw=spazzole+tergicristallo+bosch+aerotwin+Lancia+Ypsilon+5+Porte+e+Hybrid&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid=5339253914&customid=lancia-ypsilon-846-sec&toolid=10001&mkevt=1" target="_blank" rel="nofollow sponsored noopener" class="cta-carbon" style="padding:0.7rem 1rem;font-size:0.8rem">Vedi su eBay.it &rarr;</a>
@@ -248,8 +309,8 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
         <div class="panel" style="padding:1.15rem">
             <span class="tag" style="margin-bottom:0.65rem">03. DOTAZIONE &amp; SICUREZZA</span>
             <div style="display:flex;flex-direction:column;gap:0.65rem;margin-top:0.4rem">
-                <a href="https://www.amazon.it/s?k=catene+neve+7mm+calze+omologate+185%2F55+R15&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span>Catene 7 mm e Calze Omologate (185/55 R15)</span><span style="color:var(--orange-dark)">Amazon &rarr;</span></a>
-                <a href="https://www.amazon.it/s?k=lampadine+auto+H7+Anabbagliante+%2B+H7+Abbagliante+omologate&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span>Lampadine Fari Omologate (H7 Anabbagliante + H7 Abbagliante)</span><span style="color:var(--orange-dark)">Amazon &rarr;</span></a>
+                <a id="sideAmzTire" href="https://www.amazon.it/s?k=catene+neve+7mm+konig+calze+omologate+185%2F55+R15&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span id="sideAmzTireLbl">Catene 7 mm / Calze Omologate (185/55 R15)</span><span style="color:var(--orange-dark);white-space:nowrap">Amazon &rarr;</span></a>
+                <a href="https://www.amazon.it/s?k=lampadine+auto+osram+philips+H7+Anabbagliante+%2B+H7+Abbagliante+omologate&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span>Lampadine Osram / Philips (H7 Anabbagliante + H7 Abbagliante)</span><span style="color:var(--orange-dark);white-space:nowrap">Amazon &rarr;</span></a>
             </div>
         </div>
 
@@ -283,7 +344,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
     </main>
 
     <footer class="site-footer"><div class="shell"><div style="border-bottom:1px solid #1e293b;padding-bottom:1.35rem;margin-bottom:1.35rem;font-size:0.75rem;line-height:1.8"><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Segmenti:</strong> <a href="/categoria/utilitarie-e-citycar/">Utilitarie & Citycar</a> &middot; <a href="/categoria/berline-e-compatte/">Berline & Compatte</a> &middot; <a href="/categoria/suv-e-crossover/">SUV & Crossover</a> &middot; <a href="/categoria/auto-ibride/">Auto Ibride</a> &middot; <a href="/categoria/moto-e-scooter/">Moto & Scooter</a> &middot; <a href="/mappa-completa/" style="color:#fdba74;font-weight:700">Indice Completo Sito</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Guide Tecniche:</strong> <a href="/problema/batteria-scarica-start-stop/">Batteria & Start&Stop</a> &middot; <a href="/problema/spazzole-tergicristallo-misure-attacchi/">Spazzole Tergicristallo</a> &middot; <a href="/problema/catene-da-neve-auto-non-catenabili/">Catene & Calze Neve</a> &middot; <a href="/problema/batteria-moto-scooter-inverno/">Batterie Moto & Scooter</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Costruttori:</strong> <a href="/marca/fiat/">Fiat</a> &middot; <a href="/marca/volkswagen/">Volkswagen</a> &middot; <a href="/marca/dacia/">Dacia</a> &middot; <a href="/marca/toyota/">Toyota</a> &middot; <a href="/marca/jeep/">Jeep</a> &middot; <a href="/marca/lancia/">Lancia</a> &middot; <a href="/marca/renault/">Renault</a> &middot; <a href="/marca/ford/">Ford</a> &middot; <a href="/marca/honda/">Honda</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Sigle Batteria DIN:</strong> <a href="/batteria/l2-60ah/" class="font-mono">L2 60Ah</a> &middot; <a href="/batteria/l1-50ah/" class="font-mono">L1 50Ah</a> &middot; <a href="/batteria/l3-70ah/" class="font-mono">L3 70Ah</a> &middot; <a href="/batteria/b20r-35ah/" class="font-mono">B20R 35Ah</a> &middot; <a href="/batteria/l1b-50ah/" class="font-mono">L1B 50Ah</a> &middot; <a href="/batteria/ytz8v-7ah/" class="font-mono">YTZ8V 7Ah</a></p><p><strong style="color:#f8fafc">Misure Pneumatici:</strong> <a href="/gomme/195-55-r16/" class="font-mono">195/55 R16</a> &middot; <a href="/gomme/185-55-r15/" class="font-mono">185/55 R15</a> &middot; <a href="/gomme/195-45-r16/" class="font-mono">195/45 R16</a> &middot; <a href="/gomme/205-45-r17/" class="font-mono">205/45 R17</a> &middot; <a href="/gomme/100-80-16/" class="font-mono">100/80-16</a> &middot; <a href="/gomme/120-80-16/" class="font-mono">120/80-16</a> &middot; <a href="/gomme/175-65-r14/" class="font-mono">175/65 R14</a> &middot; <a href="/gomme/185-65-r15/" class="font-mono">185/65 R15</a> &middot; <a href="/gomme/205-55-r16/" class="font-mono">205/55 R16</a> &middot; <a href="/gomme/205-60-r16/" class="font-mono">205/60 R16</a> &middot; <a href="/gomme/215-60-r17/" class="font-mono">215/60 R17</a> &middot; <a href="/gomme/215-65-r16/" class="font-mono">215/65 R16</a> &middot; <a href="/gomme/225-45-r17/" class="font-mono">225/45 R17</a></p></div><div class="cols-3" style="font-size:0.75rem;line-height:1.65;padding-bottom:1.35rem;border-bottom:1px solid #1e293b"><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">RicambiAuto Check Italia</strong>Archivio tecnico indipendente. I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono usati al solo scopo descrittivo di compatibilità (Art. 21 CPI).</div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Verifica Specifiche</strong>Dati incrociati con tabelle DIN, libretti d'uso e cataloghi ufficiali. <a href="/metodo-di-verifica/" style="color:#fdba74;font-weight:700">Protocollo &rarr;</a></div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Trasparenza Affiliazione</strong>In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei. Il portale partecipa inoltre a eBay Partner Network senza sovrapprezzo per l'utente.</div></div><div style="padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;font-size:0.75rem"><span>&copy; 2026 RicambiAuto Check &mdash; ricambiautocheck.it</span><div style="display:flex;gap:1rem"><a href="/metodo-di-verifica/">Metodo</a><a href="/privacy-e-note-legali/">Privacy &amp; Note Legali</a><a href="/mappa-completa/">Mappa Sito</a><a href="/" style="color:#fdba74;font-weight:700">Torna su &uarr;</a></div></div></div></footer>
-    <div class="mob-dock"><div class="cols-2" style="gap:0.5rem"><a href="https://www.amazon.it/s?k=batteria+Lancia+Ypsilon+5+Porte+e+Hybrid+L1+50Ah+450A&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-amz" style="padding:0.62rem;font-size:0.78rem">Batteria Amazon &rarr;</a><a href="https://www.amazon.it/s?k=spazzole+tergicristallo+bosch+aerotwin+Lancia+Ypsilon+5+Porte+e+Hybrid&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-orange" style="padding:0.62rem;font-size:0.78rem">Tergi &amp; Ricambi &rarr;</a></div></div>
+    <div class="mob-dock"><div class="cols-2" style="gap:0.5rem"><a href="https://www.amazon.it/s?k=batteria+varta+bosch+L1+50Ah+450A&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-amz" style="padding:0.62rem;font-size:0.78rem">Batteria Amazon &rarr;</a><a href="https://www.amazon.it/s?k=spazzole+tergicristallo+bosch+aerotwin+Lancia+Ypsilon+5+Porte+e+Hybrid&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-orange" style="padding:0.62rem;font-size:0.78rem">Tergi &amp; Ricambi &rarr;</a></div></div>
     
 <script>
 function copyCodeText(code, btnId) {

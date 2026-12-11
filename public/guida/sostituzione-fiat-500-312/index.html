@@ -45,11 +45,14 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .nav-cta { font-size: 0.75rem; font-weight: 700; background: #fff; color: var(--carbon); padding: 0.48rem 0.85rem; border-radius: 0.375rem; }
 .nav-cta:hover { background: #f1f5f9; }
 
-/* HERO COCKPIT */
-.cockpit-hero { background: radial-gradient(circle at 85% 20%, #1e293b 0%, var(--carbon) 62%); color: #fff; padding: 2.75rem 0 2.5rem; border-bottom: 3px solid var(--orange); }
-.sub-hero { background: var(--surface); border-bottom: 1px solid var(--border); padding: 2rem 0; }
-.search-console { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 0.875rem; padding: 1rem; margin-top: 1.5rem; backdrop-filter: blur(8px); }
-.search-field { width: 100%; padding: 0.9rem 1.1rem; border-radius: 0.5rem; background: #fff; border: 2px solid transparent; color: var(--text); font-size: 0.95rem; font-weight: 500; }
+/* HERO COCKPIT & CONFIGURATORE */
+.cockpit-hero { background: radial-gradient(circle at 85% 20%, #1e293b 0%, var(--carbon) 62%); color: #fff; padding: 2.5rem 0 2.35rem; border-bottom: 3px solid var(--orange); }
+.sub-hero { background: var(--surface); border-bottom: 1px solid var(--border); padding: 1.85rem 0; }
+.config-box { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 0.875rem; padding: 1.15rem; margin-top: 1.4rem; }
+.config-grid { display: grid; grid-template-columns: 1fr; gap: 0.65rem; }
+.cfg-select { width: 100%; padding: 0.85rem 0.95rem; border-radius: 0.5rem; background: #fff; border: 2px solid transparent; color: var(--text); font-size: 0.9rem; font-weight: 700; }
+.search-field { width: 100%; padding: 0.82rem 1rem; border-radius: 0.5rem; background: rgba(15, 23, 42, 0.75); border: 1px solid #334155; color: #f8fafc; font-size: 0.88rem; font-weight: 500; }
+.search-field::placeholder { color: #94a3b8; }
 
 /* SURFACES & PANELS */
 .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 0.875rem; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05); }
@@ -71,10 +74,6 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .tag-orange { background: rgba(249, 115, 22, 0.16); border-color: rgba(249, 115, 22, 0.45); color: #fdba74; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; }
 .tag-cobalt { background: #dbeafe; border-color: #93c5fd; color: #1e40af; font-family: 'JetBrains Mono', monospace; }
 
-.anchor-strip { display: flex; gap: 0.45rem; overflow-x: auto; white-space: nowrap; padding: 0.75rem 1.5rem; background: var(--surface-alt); border-bottom: 1px solid var(--border); }
-.anchor-link { font-size: 11px; font-weight: 700; color: var(--muted); background: #fff; border: 1px solid var(--border); padding: 0.32rem 0.75rem; border-radius: 999px; transition: all 0.15s; }
-.anchor-link:hover { border-color: var(--cobalt); color: var(--cobalt); }
-
 /* GRIDS */
 .cols-2 { display: grid; grid-template-columns: 1fr; gap: 0.85rem; }
 .cols-3 { display: grid; grid-template-columns: 1fr; gap: 1rem; }
@@ -92,6 +91,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 .cta-carbon:hover { background: #1e293b; }
 .pill-btn { font-size: 11px; font-weight: 700; background: #fff; color: var(--text); border: 1px solid var(--border-strong); padding: 0.35rem 0.7rem; border-radius: 0.375rem; transition: all 0.15s; }
 .pill-btn:hover { background: var(--surface-alt); border-color: var(--text); }
+.pill-active { background: var(--carbon) !important; color: #fff !important; border-color: var(--carbon) !important; }
 .pill-dark { font-size: 11px; font-weight: 600; background: rgba(255,255,255,0.08); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.16); padding: 0.3rem 0.65rem; border-radius: 0.375rem; transition: all 0.15s; }
 .pill-dark:hover { background: var(--orange); border-color: var(--orange); color: #fff; }
 
@@ -124,6 +124,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
   .shell, .shell-narrow { padding: 0 1.5rem; }
   .nav-item { display: inline-block; }
   .panel-hdr, .panel-cnt { padding: 1.75rem; }
+  .config-grid { grid-template-columns: 1fr 1.35fr auto; }
   .cols-2 { grid-template-columns: repeat(2, 1fr); }
   .cols-3 { grid-template-columns: repeat(3, 1fr); }
   .cols-4 { grid-template-columns: repeat(2, 1fr); }
@@ -136,7 +137,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
   .dash-grid { grid-template-columns: 1.65fr 1fr; align-items: start; }
   .sticky-side { position: sticky; top: 5.15rem; }
 }
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HowTo", "name": "Sostituzione Batteria e Ricambi Fiat 500 e 500 Hybrid - Procedura Sicura 11/12/2026", "description": "Guida passo-passo per sostituire la batteria (L1 50Ah 450A) e le spazzole tergicristallo su Fiat 500 e 500 Hybrid senza errori alla centralina.", "step": [{"@type": "HowToStep", "name": "Verifica codice DIN, misure e tecnologia", "text": "Controlla sull'etichetta della batteria installata su Fiat 500 e 500 Hybrid la sigla L1 50Ah 450A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."}, {"@type": "HowToStep", "name": "Scollegamento morsetti a quadro spento", "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Fiat 500 e 500 Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."}, {"@type": "HowToStep", "name": "Montaggio nuova batteria e staffa di blocco", "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."}, {"@type": "HowToStep", "name": "Avviamento e calibrazione spie cruscotto", "text": "Avvia Fiat 500 e 500 Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": "https://ricambiautocheck.it/"}, {"@type": "ListItem", "position": 2, "name": "Fiat 500 e 500 Hybrid", "item": "https://ricambiautocheck.it/modello/fiat-500-312/"}, {"@type": "ListItem", "position": 3, "name": "Guida", "item": "https://ricambiautocheck.it/guida/sostituzione-fiat-500-312/"}]}]}</script></head><body><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">DATABASE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. 11/12/2026</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HowTo", "name": "Sostituzione Batteria e Ricambi Fiat 500 e 500 Hybrid - Procedura Sicura 11/12/2026", "description": "Guida passo-passo per sostituire la batteria (L1 50Ah 450A) e le spazzole tergicristallo su Fiat 500 e 500 Hybrid senza errori alla centralina.", "step": [{"@type": "HowToStep", "name": "Verifica codice DIN, misure e tecnologia", "text": "Controlla sull'etichetta della batteria installata su Fiat 500 e 500 Hybrid la sigla L1 50Ah 450A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."}, {"@type": "HowToStep", "name": "Scollegamento morsetti a quadro spento", "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Fiat 500 e 500 Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."}, {"@type": "HowToStep", "name": "Montaggio nuova batteria e staffa di blocco", "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."}, {"@type": "HowToStep", "name": "Avviamento e calibrazione spie cruscotto", "text": "Avvia Fiat 500 e 500 Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": "https://ricambiautocheck.it/"}, {"@type": "ListItem", "position": 2, "name": "Fiat 500 e 500 Hybrid", "item": "https://ricambiautocheck.it/modello/fiat-500-312/"}, {"@type": "ListItem", "position": 3, "name": "Guida", "item": "https://ricambiautocheck.it/guida/sostituzione-fiat-500-312/"}]}]}</script></head><body><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">CONFIGURATORE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. 11/12/2026</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>
     <section class="sub-hero"><div class="shell"><nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.65rem"><a href="/">Catalogo</a> / <a href="/marca/fiat/">Fiat</a> / <a href="/modello/fiat-500-312/">Fiat 500 e 500 Hybrid</a> / <strong style="color:var(--text)">Guida Montaggio</strong></nav><span class="tag tag-cobalt">PROCEDURA OFFICINA</span><h1 class="font-display" style="font-size:1.85rem;font-weight:800;margin-top:0.6rem">Sostituzione Batteria e Manutenzione Fiat 500 e 500 Hybrid</h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">Avviamento difficoltoso al mattino, messaggio Start&amp;Stop non disponibile sul cruscotto o reset dell&#x27;orologio su Fiat 500 e 500 Hybrid. Batteria di riferimento: <strong class="font-mono" style="color:var(--cobalt)">L1 50Ah 450A</strong>.</p></div></section>
     <main class="shell" style="padding-top:1.75rem;padding-bottom:2rem">
         <div class="dash-grid">
@@ -157,11 +158,12 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
                 <span class="tag tag-cobalt">01. BATTERIA VERIFICATA</span>
                 <span class="font-mono" style="font-weight:800;font-size:0.85rem;color:#16a34a">€70 - €125</span>
             </div>
-            <h2 class="font-display" style="font-size:1.1rem;font-weight:800;margin-bottom:0.25rem">Batteria L1 50Ah 450A</h2>
-            <p class="font-mono" style="font-size:0.75rem;color:var(--muted);margin-bottom:0.9rem">207 x 175 x 190 mm (Polo DX)</p>
+            <h2 id="sideBattTitle" class="font-display" style="font-size:1.1rem;font-weight:800;margin-bottom:0.2rem">Batteria L1 50Ah 450A</h2>
+            <p id="sideBattSub" class="font-mono" style="font-size:0.75rem;color:var(--muted);margin-bottom:0.85rem">207 x 175 x 190 mm (Polo DX)</p>
             <div style="display:flex;flex-direction:column;gap:0.55rem">
-                <a href="https://www.amazon.it/s?k=batteria+Fiat+500+e+500+Hybrid+L1+50Ah+450A&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-amz">Verifica Prezzo su Amazon.it &rarr;</a>
-                <a href="https://www.ebay.it/sch/i.html?_nkw=batteria+Fiat+500+e+500+Hybrid+L1+50Ah+450A&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid=5339253914&customid=fiat-500-312-bat-guida&toolid=10001&mkevt=1" target="_blank" rel="nofollow sponsored noopener" class="cta-eby">Confronta su eBay.it &rarr;</a>
+                <a id="sideAmzBattTop" href="https://www.amazon.it/s?k=batteria+varta+bosch+L1+50Ah+450A&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-amz">Scelta Varta / Bosch su Amazon &rarr;</a>
+                <a id="sideAmzBattAll" href="https://www.amazon.it/s?k=batteria+Fiat+500+e+500+Hybrid+L1+50Ah+450A&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="pill-btn" style="text-align:center;padding:0.65rem;font-size:0.78rem">Tutte le Marche (L1 50Ah 450A) su Amazon &rarr;</a>
+                <a id="sideEbyBatt" href="https://www.ebay.it/sch/i.html?_nkw=batteria+Fiat+500+e+500+Hybrid+L1+50Ah+450A&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid=5339253914&customid=fiat-500-312-bat-guida&toolid=10001&mkevt=1" target="_blank" rel="nofollow sponsored noopener" class="cta-eby" style="padding:0.72rem 1rem;font-size:0.82rem">Confronta Prezzi su eBay.it &rarr;</a>
             </div>
         </div>
 
@@ -170,7 +172,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
                 <span class="tag">02. MANUTENZIONE</span>
                 <span class="font-mono" style="font-weight:700;font-size:0.8rem;color:var(--muted)">€19 - €29</span>
             </div>
-            <h3 style="font-size:0.95rem;font-weight:800;margin-bottom:0.85rem">Spazzole Tergicristallo (600 mm Lato Guida + 350 mm Passeggero)</h3>
+            <h3 style="font-size:0.95rem;font-weight:800;margin-bottom:0.85rem">Spazzole Bosch Aerotwin (600 mm Lato Guida + 350 mm Passeggero)</h3>
             <div style="display:flex;flex-direction:column;gap:0.5rem">
                 <a href="https://www.amazon.it/s?k=spazzole+tergicristallo+bosch+aerotwin+Fiat+500+e+500+Hybrid&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="cta-orange" style="padding:0.7rem 1rem;font-size:0.8rem">Vedi su Amazon.it &rarr;</a>
                 <a href="https://www.ebay.it/sch/i.html?_nkw=spazzole+tergicristallo+bosch+aerotwin+Fiat+500+e+500+Hybrid&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid=5339253914&customid=fiat-500-312-sec-guida&toolid=10001&mkevt=1" target="_blank" rel="nofollow sponsored noopener" class="cta-carbon" style="padding:0.7rem 1rem;font-size:0.8rem">Vedi su eBay.it &rarr;</a>
@@ -180,8 +182,8 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
         <div class="panel" style="padding:1.15rem">
             <span class="tag" style="margin-bottom:0.65rem">03. DOTAZIONE &amp; SICUREZZA</span>
             <div style="display:flex;flex-direction:column;gap:0.65rem;margin-top:0.4rem">
-                <a href="https://www.amazon.it/s?k=catene+neve+7mm+calze+omologate+185%2F55+R15&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span>Catene 7 mm e Calze Omologate (185/55 R15)</span><span style="color:var(--orange-dark)">Amazon &rarr;</span></a>
-                <a href="https://www.amazon.it/s?k=lampadine+auto+H7+Anabbagliante+%2B+H1+Abbagliante+omologate&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span>Lampadine Fari Omologate (H7 Anabbagliante + H1 Abbagliante)</span><span style="color:var(--orange-dark)">Amazon &rarr;</span></a>
+                <a id="sideAmzTire" href="https://www.amazon.it/s?k=catene+neve+7mm+konig+calze+omologate+185%2F55+R15&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span id="sideAmzTireLbl">Catene 7 mm / Calze Omologate (185/55 R15)</span><span style="color:var(--orange-dark);white-space:nowrap">Amazon &rarr;</span></a>
+                <a href="https://www.amazon.it/s?k=lampadine+auto+osram+philips+H7+Anabbagliante+%2B+H1+Abbagliante+omologate&tag=ricambirobot-21" target="_blank" rel="nofollow sponsored noopener" class="tile-soft" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:700"><span>Lampadine Osram / Philips (H7 Anabbagliante + H1 Abbagliante)</span><span style="color:var(--orange-dark);white-space:nowrap">Amazon &rarr;</span></a>
             </div>
         </div>
 
