@@ -15,7 +15,7 @@ import requests
 NOME_PORTALE = "RicambiAuto Check"
 DOMINIO_SITO = "https" + "://ricambiautocheck.it"
 INDEXNOW_ENDPOINT = "https" + "://api.indexnow.org/indexnow"
-AMAZON_TAG = "ricambirobot-21"
+AMAZON_TAG = "ricambiauto-21"
 EBAY_CAMPID = "5339253914"
 INDEXNOW_KEY = os.environ.get("INDEXNOW_KEY", "8f4e2a9c1b7d40369e5a1c8b2d7f4e90")
 CONTACT_EMAIL = "redazione@ricambiautocheck.it"
