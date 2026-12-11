@@ -13,7 +13,41 @@
     "avviso_compatibilita": "Le versioni 1.0 Firefly Hybrid e Start&Stop richiedono obbligatoriamente una batteria con tecnologia EFB; montare una batteria al piombo standard provoca errori al sistema ibrido e usura precoce.",
     "fascia_prezzo_batteria": "€68 - €118",
     "fascia_prezzo_tergi": "€18 - €28",
-    "fascia_prezzo_catene": "€39 - €79"
+    "fascia_prezzo_catene": "€39 - €79",
+    "nota_tecnica_ai": "Su Fiat Panda 1.2 e 1.0 Hybrid la batteria di riferimento è il modello L1B 50Ah 450A (codice OEM 51013) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Fiat Panda 1.2 e 1.0 Hybrid.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Fiat Panda 1.2 e 1.0 Hybrid?",
+        "a": "Il riferimento tecnico è L1B 50Ah 450A (codice OEM 51013) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Fiat Panda 1.2 e 1.0 Hybrid?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Fiat Panda 1.2 e 1.0 Hybrid?",
+        "a": "Spazzole: 600 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 175/65 R14, 185/55 R15."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Fiat Panda 1.2 e 1.0 Hybrid la sigla L1B 50Ah 450A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Fiat Panda 1.2 e 1.0 Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Fiat Panda 1.2 e 1.0 Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "fiat-500-312",
@@ -29,7 +63,41 @@
     "avviso_compatibilita": "Controlla l'anno di produzione: i modelli dal 2016 in poi con Start&Stop montano il contenitore L1 o L2 rinforzato EFB; verifica sempre il bordo inferiore di fissaggio B13.",
     "fascia_prezzo_batteria": "€70 - €125",
     "fascia_prezzo_tergi": "€19 - €29",
-    "fascia_prezzo_catene": "€42 - €85"
+    "fascia_prezzo_catene": "€42 - €85",
+    "nota_tecnica_ai": "Su Fiat 500 e 500 Hybrid la batteria di riferimento è il modello L1 50Ah 450A (codice OEM 51775) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 350 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Fiat 500 e 500 Hybrid.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Fiat 500 e 500 Hybrid?",
+        "a": "Il riferimento tecnico è L1 50Ah 450A (codice OEM 51775) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Fiat 500 e 500 Hybrid?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Fiat 500 e 500 Hybrid?",
+        "a": "Spazzole: 600 mm Lato Guida + 350 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 185/55 R15, 195/45 R16."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Fiat 500 e 500 Hybrid la sigla L1 50Ah 450A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Fiat 500 e 500 Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Fiat 500 e 500 Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "volkswagen-golf-7",
@@ -45,7 +113,41 @@
     "avviso_compatibilita": "La Golf 7 con frenata rigenerativa richiede batteria AGM (non EFB o standard) e la codifica BEM tramite diagnosi OBD per evitare sovraccarichi dall'alternatore intelligente.",
     "fascia_prezzo_batteria": "€120 - €180",
     "fascia_prezzo_tergi": "€22 - €34",
-    "fascia_prezzo_catene": "€45 - €95"
+    "fascia_prezzo_catene": "€45 - €95",
+    "nota_tecnica_ai": "Su Volkswagen Golf VII 7.5 TDI e TSI la batteria di riferimento è il modello L3 70Ah 760A AGM (codice OEM 000915105CC) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Top Lock 19mm)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Volkswagen Golf VII 7.5 TDI e TSI.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Volkswagen Golf VII 7.5 TDI e TSI?",
+        "a": "Il riferimento tecnico è L3 70Ah 760A AGM (codice OEM 000915105CC) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Volkswagen Golf VII 7.5 TDI e TSI?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Volkswagen Golf VII 7.5 TDI e TSI?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Top Lock 19mm). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Volkswagen Golf VII 7.5 TDI e TSI la sigla L3 70Ah 760A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Volkswagen Golf VII 7.5 TDI e TSI; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Volkswagen Golf VII 7.5 TDI e TSI; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "dacia-sandero-3",
@@ -61,7 +163,41 @@
     "avviso_compatibilita": "Attenzione all'attacco dei tergicristalli: la terza serie (dal 2021) utilizza l'innesto a baionetta specifico diverso dal classico gancio a U della serie precedente.",
     "fascia_prezzo_batteria": "€95 - €148",
     "fascia_prezzo_tergi": "€21 - €32",
-    "fascia_prezzo_catene": "€45 - €89"
+    "fascia_prezzo_catene": "€45 - €89",
+    "nota_tecnica_ai": "Su Dacia Sandero e Sandero Stepway III la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 244103878R) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 400 mm Passeggero (Attacco Baionetta)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Dacia Sandero e Sandero Stepway III.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Dacia Sandero e Sandero Stepway III?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 244103878R) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Dacia Sandero e Sandero Stepway III?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Dacia Sandero e Sandero Stepway III?",
+        "a": "Spazzole: 600 mm Lato Guida + 400 mm Passeggero (Attacco Baionetta). Pneumatici omologati a libretto: 195/55 R16, 205/60 R16."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Dacia Sandero e Sandero Stepway III la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Dacia Sandero e Sandero Stepway III; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Dacia Sandero e Sandero Stepway III; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "toyota-yaris-hybrid",
@@ -77,7 +213,41 @@
     "avviso_compatibilita": "La batteria servizi 12V è alloggiata sotto il sedile posteriore e richiede lo sfiato gas laterale collegato al tubicino di scarico originale dell'abitacolo.",
     "fascia_prezzo_batteria": "€75 - €130",
     "fascia_prezzo_tergi": "€18 - €28",
-    "fascia_prezzo_catene": "€39 - €79"
+    "fascia_prezzo_catene": "€39 - €79",
+    "nota_tecnica_ai": "Su Toyota Yaris IV Hybrid 1.5 la batteria di riferimento è il modello B20R 12V 35Ah-45Ah (codice OEM 28800-YZZZE) con dimensioni 197 x 129 x 227 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 350 mm Passeggero (Attacco U-Hook 9x3)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Toyota Yaris IV Hybrid 1.5.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Toyota Yaris IV Hybrid 1.5?",
+        "a": "Il riferimento tecnico è B20R 12V 35Ah-45Ah (codice OEM 28800-YZZZE) con ingombro 197 x 129 x 227 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Toyota Yaris IV Hybrid 1.5?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Toyota Yaris IV Hybrid 1.5?",
+        "a": "Spazzole: 650 mm Lato Guida + 350 mm Passeggero (Attacco U-Hook 9x3). Pneumatici omologati a libretto: 185/65 R15, 195/55 R16."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Toyota Yaris IV Hybrid 1.5 la sigla B20R 12V 35Ah-45Ah, le dimensioni 197 x 129 x 227 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Toyota Yaris IV Hybrid 1.5; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Toyota Yaris IV Hybrid 1.5; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "jeep-renegade",
@@ -93,7 +263,41 @@
     "avviso_compatibilita": "Sui cerchi da 17 e 18 pollici lo spazio nel passaruota è ridotto: utilizzare esclusivamente catene a ingombro ridotto da 7 mm oppure calze da neve omologate EN 16662-1.",
     "fascia_prezzo_batteria": "€115 - €170",
     "fascia_prezzo_tergi": "€22 - €33",
-    "fascia_prezzo_catene": "€55 - €110"
+    "fascia_prezzo_catene": "€55 - €110",
+    "nota_tecnica_ai": "Su Jeep Renegade 1.6 MultiJet e 1.0 T3 la batteria di riferimento è il modello L3 70Ah 720A EFB o AGM (codice OEM 51962495) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (550 mm Lato Guida + 500 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Jeep Renegade 1.6 MultiJet e 1.0 T3.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Jeep Renegade 1.6 MultiJet e 1.0 T3?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A EFB o AGM (codice OEM 51962495) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Jeep Renegade 1.6 MultiJet e 1.0 T3?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Jeep Renegade 1.6 MultiJet e 1.0 T3?",
+        "a": "Spazzole: 550 mm Lato Guida + 500 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 215/60 R17, 215/65 R16."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Jeep Renegade 1.6 MultiJet e 1.0 T3 la sigla L3 70Ah 720A EFB o AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Jeep Renegade 1.6 MultiJet e 1.0 T3; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Jeep Renegade 1.6 MultiJet e 1.0 T3; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "lancia-ypsilon-846",
@@ -109,7 +313,41 @@
     "avviso_compatibilita": "I cerchi in lega da 16 pollici (195/45 R16) non sono catenabili con maglie standard da 9 mm; scegliere catene slim da 7 mm o calze omologate EN 16662-1.",
     "fascia_prezzo_batteria": "€68 - €120",
     "fascia_prezzo_tergi": "€18 - €28",
-    "fascia_prezzo_catene": "€45 - €89"
+    "fascia_prezzo_catene": "€45 - €89",
+    "nota_tecnica_ai": "Su Lancia Ypsilon 5 Porte e Hybrid la batteria di riferimento è il modello L1 50Ah 450A (codice OEM 51867611) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Lancia Ypsilon 5 Porte e Hybrid.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Lancia Ypsilon 5 Porte e Hybrid?",
+        "a": "Il riferimento tecnico è L1 50Ah 450A (codice OEM 51867611) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Lancia Ypsilon 5 Porte e Hybrid?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Lancia Ypsilon 5 Porte e Hybrid?",
+        "a": "Spazzole: 600 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 185/55 R15, 195/45 R16."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Lancia Ypsilon 5 Porte e Hybrid la sigla L1 50Ah 450A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Lancia Ypsilon 5 Porte e Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Lancia Ypsilon 5 Porte e Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "renault-clio-5",
@@ -125,7 +363,41 @@
     "avviso_compatibilita": "Dopo lo scollegamento della batteria sulla Clio V è necessario ruotare il volante completamente a destra e a sinistra a motore acceso per ricalibrare il sensore angolo sterzo.",
     "fascia_prezzo_batteria": "€95 - €148",
     "fascia_prezzo_tergi": "€22 - €33",
-    "fascia_prezzo_catene": "€45 - €92"
+    "fascia_prezzo_catene": "€45 - €92",
+    "nota_tecnica_ai": "Su Renault Clio V TCe, Blue dCi e E-Tech la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 244100859R) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 350 mm Passeggero (Attacco Top Lock)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Renault Clio V TCe, Blue dCi e E-Tech.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Renault Clio V TCe, Blue dCi e E-Tech?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 244100859R) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Renault Clio V TCe, Blue dCi e E-Tech?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Renault Clio V TCe, Blue dCi e E-Tech?",
+        "a": "Spazzole: 650 mm Lato Guida + 350 mm Passeggero (Attacco Top Lock). Pneumatici omologati a libretto: 195/55 R16, 205/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Renault Clio V TCe, Blue dCi e E-Tech la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Renault Clio V TCe, Blue dCi e E-Tech; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Renault Clio V TCe, Blue dCi e E-Tech; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "ford-fiesta-mk8",
@@ -141,7 +413,41 @@
     "avviso_compatibilita": "Dopo aver installato la nuova batteria, eseguire la procedura di reset BMS (5 lampeggi abbaglianti + 3 pressioni pedale freno a quadro acceso) per riattivare lo Start&Stop.",
     "fascia_prezzo_batteria": "€95 - €148",
     "fascia_prezzo_tergi": "€22 - €34",
-    "fascia_prezzo_catene": "€45 - €92"
+    "fascia_prezzo_catene": "€45 - €92",
+    "nota_tecnica_ai": "Su Ford Fiesta Mk8 EcoBoost e TDCi la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 2130417) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (680 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Ford Fiesta Mk8 EcoBoost e TDCi.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Ford Fiesta Mk8 EcoBoost e TDCi?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 2130417) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Ford Fiesta Mk8 EcoBoost e TDCi?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Ford Fiesta Mk8 EcoBoost e TDCi?",
+        "a": "Spazzole: 680 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 195/55 R16, 205/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Ford Fiesta Mk8 EcoBoost e TDCi la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Ford Fiesta Mk8 EcoBoost e TDCi; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Ford Fiesta Mk8 EcoBoost e TDCi; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   },
   {
     "id": "honda-sh-125-150",
@@ -157,6 +463,40 @@
     "avviso_compatibilita": "Lo scooter Honda SH con sistema Idling Stop (Start&Stop) richiede una batteria AGM ad alto spunto (YTZ8V o YTZ7S a seconda dell'anno); evita batterie ad acido libero non sigillate.",
     "fascia_prezzo_batteria": "€34 - €62",
     "fascia_prezzo_tergi": "Non applicabile",
-    "fascia_prezzo_catene": "Non applicabile"
+    "fascia_prezzo_catene": "Non applicabile",
+    "nota_tecnica_ai": "Per Honda SH 125i e 150i ABS Start&Stop è indispensabile montare una batteria sigillata AGM con sigla YTZ8V 12V 7Ah 105A AGM (codice OEM 31500-K01-902) e ingombro massimo di 113 x 70 x 130 mm (Polo DX). Le batterie sigillate non richiedono rabbocco d'acido, resistono alle vibrazioni e garantiscono lo spunto necessario anche dopo soste invernali.",
+    "sintomo_guasto_ai": "Avviamento lento a freddo, spegnimento del quadro all'accensione o blocco del sistema Start&Stop su Honda SH 125i e 150i ABS Start&Stop.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Honda SH 125i e 150i ABS Start&Stop?",
+        "a": "Il riferimento tecnico è YTZ8V 12V 7Ah 105A AGM (codice OEM 31500-K01-902) con ingombro 113 x 70 x 130 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Honda SH 125i e 150i ABS Start&Stop?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Honda SH 125i e 150i ABS Start&Stop?",
+        "a": "Spazzole: Non applicabile (Scooter). Pneumatici omologati a libretto: 100/80-16 Anteriore, 120/80-16 Posteriore."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Controllo sigla AGM e polarità morsetti",
+        "text": "Verifica nel vano batteria di Honda SH 125i e 150i ABS Start&Stop la corrispondenza con la sigla YTZ8V 12V 7Ah 105A AGM, le misure 113 x 70 x 130 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento del cavo negativo e poi positivo",
+        "text": "Spegni il quadro di Honda SH 125i e 150i ABS Start&Stop, rimuovi il coperchio del vano batteria e svita prima il morsetto nero negativo e successivamente il rosso positivo."
+      },
+      {
+        "name": "Inserimento nuova batteria AGM",
+        "text": "Posiziona la nuova batteria nell'alloggiamento, collega prima il cavo positivo rosso, poi il negativo nero e applica un velo di grasso protettivo sui poli."
+      },
+      {
+        "name": "Verifica tensione e avviamento",
+        "text": "Gira la chiave su ON, controlla che la strumentazione si accenda senza cali di luminosità e avvia il motore per verificare la ricarica del regolatore."
+      }
+    ]
   }
 ]

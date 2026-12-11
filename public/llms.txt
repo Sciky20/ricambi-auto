@@ -1,0 +1,21 @@
+# RicambiAuto Check (https://ricambiautocheck.it)
+> Archivio tecnico italiano indipendente di batterie DIN/EFB/AGM, spazzole tergicristallo e catene da neve per auto, SUV e moto.
+
+## Categorie
+- [Utilitarie & Citycar](https://ricambiautocheck.it/categoria/utilitarie-e-citycar/): Archivio tecnico verificato per Fiat Panda, Fiat 500, Dacia Sandero, Lancia Ypsilon, Renault Clio e Ford Fiesta: batterie EFB/AGM, spazzole e misure pneumatici.
+- [Berline & Compatte](https://ricambiautocheck.it/categoria/berline-e-compatte/): Codici batteria DIN L3/L4 AGM, spazzole tergicristallo Aerotwin, lampadine fari e catene da neve per Volkswagen Golf, Audi A3, BMW Serie 1 e Mercedes.
+- [SUV & Crossover](https://ricambiautocheck.it/categoria/suv-e-crossover/): Specifiche tecniche per Jeep Renegade, Fiat 500X, Nissan Qashqai, Hyundai Tucson e Kia Sportage con verifica spessore catene 7 mm.
+- [Auto Ibride](https://ricambiautocheck.it/categoria/auto-ibride/): Batterie ausiliarie 12V con sfiato gas, spazzole tergicristallo e accessori omologati per Toyota Yaris Hybrid, Corolla, C-HR e Renault E-Tech.
+- [Moto & Scooter](https://ricambiautocheck.it/categoria/moto-e-scooter/): Batterie sigillate AGM/Gel ad alto spunto (YTZ8V, YTX9-BS, YTX12-BS), dimensioni vano e mantenitori di carica per Honda SH, Yamaha TMAX e BMW GS.
+
+## Veicoli Principali
+- [Fiat Panda 1.2 e 1.0 Hybrid](https://ricambiautocheck.it/modello/fiat-panda-319/): Batteria `L1B 50Ah 450A`, misure `207 x 175 x 190 mm (Polo DX)`, gomme `175/65 R14, 185/55 R15`.
+- [Fiat 500 e 500 Hybrid](https://ricambiautocheck.it/modello/fiat-500-312/): Batteria `L1 50Ah 450A`, misure `207 x 175 x 190 mm (Polo DX)`, gomme `185/55 R15, 195/45 R16`.
+- [Volkswagen Golf VII 7.5 TDI e TSI](https://ricambiautocheck.it/modello/volkswagen-golf-7/): Batteria `L3 70Ah 760A AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `205/55 R16, 225/45 R17`.
+- [Dacia Sandero e Sandero Stepway III](https://ricambiautocheck.it/modello/dacia-sandero-3/): Batteria `L2 60Ah 640A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `195/55 R16, 205/60 R16`.
+- [Toyota Yaris IV Hybrid 1.5](https://ricambiautocheck.it/modello/toyota-yaris-hybrid/): Batteria `B20R 12V 35Ah-45Ah`, misure `197 x 129 x 227 mm (Polo SX)`, gomme `185/65 R15, 195/55 R16`.
+- [Jeep Renegade 1.6 MultiJet e 1.0 T3](https://ricambiautocheck.it/modello/jeep-renegade/): Batteria `L3 70Ah 720A EFB o AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `215/60 R17, 215/65 R16`.
+- [Lancia Ypsilon 5 Porte e Hybrid](https://ricambiautocheck.it/modello/lancia-ypsilon-846/): Batteria `L1 50Ah 450A`, misure `207 x 175 x 190 mm (Polo DX)`, gomme `185/55 R15, 195/45 R16`.
+- [Renault Clio V TCe, Blue dCi e E-Tech](https://ricambiautocheck.it/modello/renault-clio-5/): Batteria `L2 60Ah 640A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `195/55 R16, 205/45 R17`.
+- [Ford Fiesta Mk8 EcoBoost e TDCi](https://ricambiautocheck.it/modello/ford-fiesta-mk8/): Batteria `L2 60Ah 640A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `195/55 R16, 205/45 R17`.
+- [Honda SH 125i e 150i ABS Start&Stop](https://ricambiautocheck.it/modello/honda-sh-125-150/): Batteria `YTZ8V 12V 7Ah 105A AGM`, misure `113 x 70 x 130 mm (Polo DX)`, gomme `100/80-16 Anteriore, 120/80-16 Posteriore`.
