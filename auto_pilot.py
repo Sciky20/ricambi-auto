@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import time
 import requests
 
 DB_FILE = "database.json"
@@ -26,18 +27,18 @@ def discover_models():
         return preferred
 
 
-def fetch_new_vehicles(existing_names, candidate_models):
+def fetch_batch(existing_names, candidate_models, focus_hint):
     if not GEMINI_API_KEY or not candidate_models:
         return []
     prompt = f"""
     Sei un ingegnere automobilistico e ricambista italiano.
-    Genera esattamente 8 NUOVI veicoli (auto, SUV, ibride, moto o scooter molto diffusi in Italia) NON presenti in questo elenco:
-    {', '.join(existing_names[-90:])}
+    Genera esattamente 6 NUOVI veicoli ({focus_hint}) molto diffusi in Italia NON presenti in questo elenco:
+    {', '.join(existing_names[-120:])}
 
     REGOLE TASSATIVE:
-    - Inserisci dati tecnici reali e verificati (sigla DIN batteria L1/L2/L3/B20R/YTZ/YTX, Ah, spunto A, tecnologia EFB o AGM per Start&Stop, misure in mm, polo DX o SX, misure spazzole tergicristallo in mm e attacco, misure pneumatici comuni).
+    - Inserisci dati tecnici reali e verificati (sigla DIN batteria L1/L2/L3/L4/B20R/YTZ/YTX, Ah, spunto A, tecnologia EFB o AGM per Start&Stop, misure in mm, polo DX o SX, misure spazzole tergicristallo in mm e attacco, misure pneumatici comuni).
     - Nelle categorie usa solo una di queste: "Auto Utilitarie e Citycar", "Auto Berline e Compatte", "SUV e Crossover", "Auto Ibride e Citycar", "Moto e Scooter".
-    - Restituisci SOLO un array JSON valido di 8 oggetti con queste chiavi esatte:
+    - Restituisci SOLO un array JSON valido di 6 oggetti con queste chiavi esatte:
     [
       {{
         "id": "slug-marca-modello",
@@ -83,7 +84,6 @@ def main():
     existing_ids = {x["id"] for x in db}
     existing_names = [f"{x['marca']} {x['modello']}" for x in db]
     models = discover_models()
-    new_items = fetch_new_vehicles(existing_names, models)
 
     required_keys = {
         "marca", "modello", "categoria", "codice_batteria_din", "codice_oem",
@@ -93,16 +93,23 @@ def main():
     }
 
     added = 0
-    for item in new_items:
-        if not isinstance(item, dict) or not required_keys.issubset(item.keys()):
-            continue
-        vid = slugify(item.get("id") or f"{item['marca']}-{item['modello']}")
-        if not vid or vid in existing_ids:
-            continue
-        item["id"] = vid
-        db.append(item)
-        existing_ids.add(vid)
-        added += 1
+    for hint in [
+        "auto utilitarie, berline e SUV venduti in Italia tra il 2012 e il 2026",
+        "auto ibride, crossover, station wagon e moto o scooter molto diffusi in Italia"
+    ]:
+        batch = fetch_batch(existing_names, models, hint)
+        for item in batch:
+            if not isinstance(item, dict) or not required_keys.issubset(item.keys()):
+                continue
+            vid = slugify(item.get("id") or f"{item['marca']}-{item['modello']}")
+            if not vid or vid in existing_ids:
+                continue
+            item["id"] = vid
+            db.append(item)
+            existing_ids.add(vid)
+            existing_names.append(f"{item['marca']} {item['modello']}")
+            added += 1
+        time.sleep(3.5)
 
     if added > 0:
         with open(DB_FILE, "w", encoding="utf-8") as f:
