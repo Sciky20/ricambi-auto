@@ -15,6 +15,7 @@ import requests
 NOME_PORTALE = "RicambiAuto Check"
 DOMINIO_SITO = "https" + "://ricambiautocheck.it"
 INDEXNOW_ENDPOINT = "https" + "://api.indexnow.org/indexnow"
+INDEXNOW_FALLBACK_ENDPOINT = "https" + "://yandex.com/indexnow"
 AMAZON_TAG = "ricambiauto-21"
 EBAY_CAMPID = "5339253914"
 
@@ -36,7 +37,7 @@ AWIN_VIN_MID = ""          # Es. ID numerico carVertical IT
 AWIN_VIN_NAME = "carVertical"
 AWIN_VIN_URL = "https" + "://www.carvertical.com/it"
 
-INDEXNOW_KEY = os.environ.get("INDEXNOW_KEY", "8f4e2a9c1b7d40369e5a1c8b2d7f4e90")
+INDEXNOW_KEY = os.environ.get("INDEXNOW_KEY") or "8f4e2a9c1b7d40369e5a1c8b2d7f4e90"
 CONTACT_EMAIL = "redazione@ricambiautocheck.it"
 MAX_AI_CALLS_PER_RUN = 18
 MAX_AI_SECONDS = 85
@@ -1633,11 +1634,17 @@ def generate_pinterest_cover_png(filepath):
 def ping_indexnow(url_list):
     host = DOMINIO_SITO.replace("https" + "://", "").replace("http" + "://", "").strip("/")
     payload = {"host": host, "key": INDEXNOW_KEY, "keyLocation": f"{DOMINIO_SITO}/{INDEXNOW_KEY}.txt", "urlList": url_list[:10000]}
-    try:
-        res = requests.post(INDEXNOW_ENDPOINT, json=payload, timeout=15)
-        print(f"[IndexNow] Ping inviato per {len(url_list)} URL -> HTTP {res.status_code}")
-    except Exception as e:
-        print(f"[IndexNow] Avviso: {e}")
+    # api.indexnow.org inoltra a Bing: se risponde 403 (sito non ancora verificato lato Bing)
+    # si ripiega su Yandex, che accetta la stessa chiave.
+    for endpoint in (INDEXNOW_ENDPOINT, INDEXNOW_FALLBACK_ENDPOINT):
+        try:
+            res = requests.post(endpoint, json=payload, timeout=15)
+            print(f"[IndexNow] {endpoint} per {len(url_list)} URL -> HTTP {res.status_code}")
+            if res.status_code in (200, 202):
+                return
+            print(f"[IndexNow] Risposta: {res.text[:200]}")
+        except Exception as e:
+            print(f"[IndexNow] Avviso ({endpoint}): {e}")
 
 
 def write_dir_html(rel_dir, html_content):
