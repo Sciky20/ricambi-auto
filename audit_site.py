@@ -40,6 +40,12 @@ for f in files:
     else: descs[d].append(f)
     if not re.search(r'<meta[^>]+name=["\']viewport["\']', s, re.I): err("viewport-mancante", f)
     if not re.search(r"<h1[\s>]", s): err("h1-mancante", f)
+    if "Affiliato Amazon, eBay e Awin" not in s: err("disclaimer-affiliati-mancante", f)
+    mc = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', s, re.I)
+    if not mc: err("canonical-mancante", f)
+    elif base != "404.html":
+        exp = "/" + base.replace("index.html", "").replace(os.sep, "/")
+        if urlparse(mc.group(1)).path != exp: err("canonical-incoerente", f, f"{mc.group(1)} != {exp}")
     for h in re.findall(r'<(?:a|link)\b[^>]*?href=["\']([^"\']+)["\']', re.sub(r'<script\b.*?</script>', '', s, flags=re.S)):
         if h.startswith(("mailto:", "tel:", "javascript:", "#", "data:")): continue
         u = urlparse(h)
@@ -52,6 +58,13 @@ for f in files:
             if h.startswith("//"): continue
             target = h if h.startswith("/") else "/" + os.path.relpath(os.path.join(os.path.dirname(f), h), ROOT)
             if not resolve(target): err("link-rotto", f, h)
+# robots.txt e 404.html obbligatori
+_rp = os.path.join(ROOT, "robots.txt")
+if not os.path.isfile(_rp): err("robots-mancante", _rp)
+else:
+    _r = open(_rp, encoding="utf-8").read()
+    if "Allow: /" not in _r or "Sitemap:" not in _r: err("robots-incompleto", _rp)
+if not os.path.isfile(os.path.join(ROOT, "404.html")): err("404-mancante", os.path.join(ROOT, "404.html"))
 for t, fl in titles.items():
     if len(fl) > 1: err("title-duplicato", fl[0], f"{len(fl)} pagine: {t[:70]}")
 for d, fl in descs.items():

@@ -304,6 +304,41 @@ img, svg { max-width: 100%; height: auto; }
 """
 CORE_CSS += EXTRA_CSS
 
+AFFILIATE_DISCLAIMER = "In qualità di Affiliato Amazon, eBay e Awin, questo sito riceve un guadagno dagli acquisti idonei senza costi aggiuntivi per l'utente."
+MESI_IT = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"]
+
+CRO_CSS = """
+html { scroll-behavior: smooth; }
+.aff-note { font-size: 0.72rem; color: var(--muted); line-height: 1.5; margin-top: 0.7rem; }
+.cmp-bar { display: none; }
+@media (max-width: 767px) {
+  .cmp-bar { display: flex; align-items: center; gap: 0.5rem; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; padding: 0.6rem 0.75rem calc(0.6rem + env(safe-area-inset-bottom)); background: #0f172a; border-top: 3px solid #facc15; box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.3); }
+  .cmp-bar.closed { display: none; }
+  .cmp-go { flex: 1; text-align: center; background: #facc15; color: #0f172a !important; font-weight: 800; font-size: 0.98rem; padding: 0.8rem 0.75rem; border-radius: 10px; text-decoration: none; }
+  .cmp-x { flex: none; width: 2.75rem; height: 2.75rem; border: 1px solid #475569; border-radius: 10px; background: transparent; color: #f8fafc; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+  body.has-cmp { padding-bottom: 4.6rem; }
+}
+@media print { .cmp-bar { display: none !important; } }
+"""
+CORE_CSS += CRO_CSS
+
+
+def verified_label():
+    d = datetime.now()
+    return f"{MESI_IT[d.month - 1]} {d.year}"
+
+
+def clean_query(text):
+    """Query store pulita: niente parentesi (e relativo contenuto) né caratteri speciali; '/' solo nelle misure gomme (205/55)."""
+    s = re.sub(r"\([^)]*\)", " ", str(text))
+    s = re.sub(r"(?<!\d)/|/(?!\d)", " ", s)
+    s = re.sub(r"[^\w\s/.+-]", " ", s)
+    return re.sub(r"\s{2,}", " ", s).strip()
+
+
+def qp(query):
+    return urllib.parse.quote_plus(clean_query(query))
+
 
 def clean_aff_url(u):
     """Restituisce solo URL https:// puliti (niente parentesi Markdown, spazi o schemi diversi)."""
@@ -315,11 +350,11 @@ def clean_aff_url(u):
 
 
 def amazon_search_url(query):
-    return "https" + f"://www.amazon.it/s?k={urllib.parse.quote_plus(query)}&tag={AMAZON_TAG}"
+    return "https" + f"://www.amazon.it/s?k={qp(query)}&tag={AMAZON_TAG}"
 
 
 def ebay_search_url(query, customid):
-    return ("https" + f"://www.ebay.it/sch/i.html?_nkw={urllib.parse.quote_plus(query)}"
+    return ("https" + f"://www.ebay.it/sch/i.html?_nkw={qp(query)}"
             f"&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid={EBAY_CAMPID}&customid={customid}&toolid=10001&mkevt=1")
 
 
@@ -351,8 +386,8 @@ def get_store_table(item_id, title, amz_url, eby_url, queries_by_cat, suffix="")
     if not rows:
         return ""
     body = "".join(f'<tr><td data-lbl="Negozio" style="font-weight:800">{n}</td><td data-lbl="Vantaggio">{b}</td><td style="text-align:right">{btn}</td></tr>' for n, b, btn in rows)
-    return f'''<div class="store-box no-print"><div class="store-hdr"><strong class="font-display" style="font-size:1rem">Dove acquistare al miglior prezzo</strong><span style="font-size:0.78rem;color:var(--muted)">{html.escape(title)}</span></div>
-    <table class="store-tbl"><thead><tr><th>Negozio</th><th>Vantaggio</th><th></th></tr></thead><tbody>{body}</tbody></table></div>'''
+    return f'''<div id="tabella-store" class="store-box"><div class="store-hdr"><strong class="font-display" style="font-size:1rem">Dove acquistare al miglior prezzo</strong><span style="font-size:0.78rem;color:var(--muted)">{html.escape(title)}</span></div>
+    <table class="store-tbl"><thead><tr><th>Negozio</th><th>Vantaggio</th><th></th></tr></thead><tbody>{body}</tbody></table><p class="aff-note">{AFFILIATE_DISCLAIMER}</p></div>'''
 
 
 def get_kit_box(item_id, v_name, kit_query, components, suffix=""):
@@ -425,6 +460,18 @@ function togglePreCheck(el) {
     el.setAttribute('data-checked', on ? '0' : '1');
     el.classList.toggle('box-checked', !on);
     if (badge) badge.textContent = on ? 'Tocca per confermare' : 'Verificato OK';
+}
+function goCompare(e) {
+    var t = document.getElementById('tabella-store');
+    if (!t) return true;
+    if (e && e.preventDefault) e.preventDefault();
+    t.scrollIntoView({behavior: 'smooth', block: 'start'});
+    return false;
+}
+function closeCmpBar() {
+    var b = document.getElementById('cmpBar');
+    if (b) b.classList.add('closed');
+    document.body.classList.remove('has-cmp');
 }
 function dismissCookieBar() {
     var bar = document.getElementById('gdprBanner');
@@ -552,7 +599,7 @@ def build_awin_deeplink(mid, dest_url, clickref):
 def build_awin_search(mid, search_template, query_str, clickref):
     if not (mid and search_template):
         return ""
-    dest = search_template.format(query=urllib.parse.quote_plus(query_str))
+    dest = search_template.format(query=qp(query_str))
     return build_awin_deeplink(mid, dest, clickref)
 
 
@@ -843,15 +890,15 @@ def build_affiliate_links(item, suffix=""):
     awin_vin = build_awin_deeplink(AWIN_VIN_MID, AWIN_VIN_URL, f"{item['id']}-vin{tag_s}")
 
     return (
-        f"{amz_base}?k={urllib.parse.quote_plus(raw_batt)}&tag={AMAZON_TAG}",
-        f"{amz_base}?k={urllib.parse.quote_plus(raw_batt_top)}&tag={AMAZON_TAG}",
-        f"{eby_base}?_nkw={urllib.parse.quote_plus(raw_batt)}&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid={EBAY_CAMPID}&customid={item['id']}-bat{tag_s}&toolid=10001&mkevt=1",
-        f"{amz_base}?k={urllib.parse.quote_plus(raw_sec)}&tag={AMAZON_TAG}",
-        f"{eby_base}?_nkw={urllib.parse.quote_plus(raw_sec)}&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid={EBAY_CAMPID}&customid={item['id']}-sec{tag_s}&toolid=10001&mkevt=1",
+        f"{amz_base}?k={qp(raw_batt)}&tag={AMAZON_TAG}",
+        f"{amz_base}?k={qp(raw_batt_top)}&tag={AMAZON_TAG}",
+        f"{eby_base}?_nkw={qp(raw_batt)}&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid={EBAY_CAMPID}&customid={item['id']}-bat{tag_s}&toolid=10001&mkevt=1",
+        f"{amz_base}?k={qp(raw_sec)}&tag={AMAZON_TAG}",
+        f"{eby_base}?_nkw={qp(raw_sec)}&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid={EBAY_CAMPID}&customid={item['id']}-sec{tag_s}&toolid=10001&mkevt=1",
         sec_title,
-        f"{amz_base}?k={urllib.parse.quote_plus(raw_ter)}&tag={AMAZON_TAG}",
+        f"{amz_base}?k={qp(raw_ter)}&tag={AMAZON_TAG}",
         ter_title,
-        f"{amz_base}?k={urllib.parse.quote_plus(raw_acc)}&tag={AMAZON_TAG}",
+        f"{amz_base}?k={qp(raw_acc)}&tag={AMAZON_TAG}",
         acc_title,
         awin_bat,
         awin_sec,
@@ -881,7 +928,8 @@ def get_footer(brands_list, din_list, tires_list):
     tire_links = " &middot; ".join([f'<a href="/gomme/{t["slug"]}/" class="font-mono">{html.escape(t["label"])}</a>' for t in tires_list[:15]])
     cat_links = " &middot; ".join([f'<a href="/categoria/{s}/">{m["short"]}</a>' for s, m in CATEGORIES_META.items()])
     prob_links = " &middot; ".join([f'<a href="/problema/{s}/">{m["short"]}</a>' for s, m in PROBLEM_HUBS.items()])
-    return f"""<footer class="site-footer"><div class="shell"><div style="border-bottom:1px solid #1e293b;padding-bottom:1.35rem;margin-bottom:1.35rem;font-size:0.75rem;line-height:1.8"><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Segmenti:</strong> {cat_links} &middot; <a href="/mappa-completa/" style="color:#fdba74;font-weight:700">Indice Completo Sito</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Guide Tecniche:</strong> {prob_links}</p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Costruttori:</strong> {brand_links}</p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Sigle Batteria DIN:</strong> {din_links}</p><p><strong style="color:#f8fafc">Misure Pneumatici:</strong> {tire_links}</p></div><div class="cols-3" style="font-size:0.75rem;line-height:1.65;padding-bottom:1.35rem;border-bottom:1px solid #1e293b"><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">{NOME_PORTALE} Italia</strong>Archivio tecnico indipendente. I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono usati al solo scopo descrittivo di compatibilità (Art. 21 CPI).</div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Verifica Specifiche</strong>Dati incrociati con tabelle DIN, libretti d'uso e cataloghi ufficiali. <a href="/metodo-di-verifica/" style="color:#fdba74;font-weight:700">Protocollo &rarr;</a></div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Trasparenza Affiliazione</strong>In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei. Il portale partecipa inoltre a eBay Partner Network e Awin senza sovrapprezzo per l'utente.</div></div><div style="padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;font-size:0.75rem"><span>&copy; {datetime.now().year} {NOME_PORTALE} &mdash; ricambiautocheck.it</span><div style="display:flex;gap:1rem"><a href="/metodo-di-verifica/">Metodo</a><a href="/privacy-e-note-legali/">Privacy &amp; Note Legali</a><a href="/mappa-completa/">Mappa Sito</a><a href="/" style="color:#fdba74;font-weight:700">Torna su &uarr;</a></div></div></div></footer><div id="gdprBanner" class="cookie-bar"><span>Questo sito non utilizza cookie di profilazione proprietari; i link verso gli store partner utilizzano parametri tecnici di attribuzione affiliata. <a href="/privacy-e-note-legali/" style="color:#fdba74;text-decoration:underline">Informativa</a></span><button type="button" onclick="dismissCookieBar()" class="cta-orange" style="padding:0.4rem 0.85rem;font-size:0.74rem;white-space:nowrap">Ho capito</button></div>"""
+    hub_links = " &middot; ".join([f'<a href="/ricambi/{s}/">{m["short"]}</a>' for s, m in RICAMBI_HUBS.items()])
+    return f"""<footer class="site-footer"><div class="shell"><div style="border-bottom:1px solid #1e293b;padding-bottom:1.35rem;margin-bottom:1.35rem;font-size:0.75rem;line-height:1.8"><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Segmenti:</strong> {cat_links} &middot; <a href="/mappa-completa/" style="color:#fdba74;font-weight:700">Indice Completo Sito</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Ricambi:</strong> {hub_links}</p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Guide Tecniche:</strong> {prob_links}</p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Costruttori:</strong> {brand_links}</p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Sigle Batteria DIN:</strong> {din_links}</p><p><strong style="color:#f8fafc">Misure Pneumatici:</strong> {tire_links}</p></div><div class="cols-3" style="font-size:0.75rem;line-height:1.65;padding-bottom:1.35rem;border-bottom:1px solid #1e293b"><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">{NOME_PORTALE} Italia</strong>Archivio tecnico indipendente. I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono usati al solo scopo descrittivo di compatibilità (Art. 21 CPI).</div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Verifica Specifiche</strong>Dati incrociati con tabelle DIN, libretti d'uso e cataloghi ufficiali. <a href="/metodo-di-verifica/" style="color:#fdba74;font-weight:700">Protocollo &rarr;</a></div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Trasparenza Affiliazione</strong>{AFFILIATE_DISCLAIMER}</div></div><div style="padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;font-size:0.75rem"><span>&copy; {datetime.now().year} {NOME_PORTALE} &mdash; ricambiautocheck.it</span><div style="display:flex;gap:1rem"><a href="/metodo-di-verifica/">Metodo</a><a href="/privacy-e-note-legali/">Privacy &amp; Note Legali</a><a href="/mappa-completa/">Mappa Sito</a><a href="/" style="color:#fdba74;font-weight:700">Torna su &uarr;</a></div></div></div></footer><div id="gdprBanner" class="cookie-bar"><span>Questo sito non utilizza cookie di profilazione proprietari; i link verso gli store partner utilizzano parametri tecnici di attribuzione affiliata. <a href="/privacy-e-note-legali/" style="color:#fdba74;text-decoration:underline">Informativa</a></span><button type="button" onclick="dismissCookieBar()" class="cta-orange" style="padding:0.4rem 0.85rem;font-size:0.74rem;white-space:nowrap">Ho capito</button></div>"""
 
 
 def get_buy_sidebar(item, amz_bat, amz_bat_top, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, page_url, suffix="side", awin_bat="", awin_sec="", awin_ter="", awin_vin=""):
@@ -896,7 +944,7 @@ def get_buy_sidebar(item, amz_bat, amz_bat_top, eby_bat, amz_sec, eby_sec, sec_t
     wa_text = urllib.parse.quote(f"Scheda {v_name} - Batteria {din_s} (OEM {oem_s}): {page_url}")
     wa_url = f"{wa_base}{wa_text}"
     amz_s = "https" + "://www.amazon.it/s?k="
-    amz_tools = f"{amz_s}{urllib.parse.quote_plus('chiave a T snodata 10 13 mm grasso poli batteria')}&tag={AMAZON_TAG}"
+    amz_tools = f"{amz_s}{qp('chiave a T snodata 10 13 mm grasso poli batteria')}&tag={AMAZON_TAG}"
 
     parts_lbl = html.escape(AWIN_PARTS_NAME) if AWIN_PARTS_NAME else "Ricambista Partner"
     tires_lbl = html.escape(AWIN_TIRES_NAME) if AWIN_TIRES_NAME else "Store Pneumatici"
@@ -1128,11 +1176,11 @@ def generate_model_page(item, db, brands_list, din_list, tires_list, din_map, to
     head_html = get_head_assets(html.escape(title), html.escape(desc), canonical_url, f'<script type="application/ld+json">{schemas_graph}</script>')
     sidebar_html = get_buy_sidebar(item, amz_bat, amz_bat_top, eby_bat, amz_sec, eby_sec, sec_title, amz_ter, ter_title, amz_acc, acc_title, canonical_url, suffix="model", awin_bat=awin_bat, awin_sec=awin_sec, awin_ter=awin_ter, awin_vin=awin_vin)
 
-    return f"""<!DOCTYPE html><html lang="it"><head>{head_html}</head><body>{get_navbar(today_str)}
+    return f"""<!DOCTYPE html><html lang="it"><head>{head_html}</head><body class="has-cmp">{get_navbar(today_str)}
     <section class="sub-hero"><div class="shell">
         <nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;overflow-x:auto;white-space:nowrap"><a href="/">Catalogo</a> / <a href="/categoria/{cat_slug}/">{CATEGORIES_META[cat_slug]['short']}</a> / <a href="/marca/{brand_slug}/">{html.escape(item['marca'])}</a> / <strong style="color:var(--text)">{html.escape(v_name)}</strong></nav>
         <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.75rem">
-            <span class="tag tag-green">VERIFICATO {today_str}</span>
+            <span class="tag tag-green">Verificato {verified_label()}</span>
             <a href="/categoria/{cat_slug}/" class="tag">{html.escape(item['categoria'])}</a>
             <a href="/problema/{prob_slug}/" class="tag tag-red-light">{html.escape(prob_meta['short'])}</a>
         </div>
@@ -1216,7 +1264,7 @@ def generate_model_page(item, db, brands_list, din_list, tires_list, din_map, to
     </main>
 
     {get_footer(brands_list, din_list, tires_list)}
-    <div class="mob-dock"><div class="cols-2" style="gap:0.5rem"><a href="{amz_bat_top}" target="_blank" rel="nofollow sponsored noopener" class="cta-amz" style="padding:0.62rem;font-size:0.78rem">Batteria Amazon &rarr;</a><a href="{amz_sec}" target="_blank" rel="nofollow sponsored noopener" class="cta-orange" style="padding:0.62rem;font-size:0.78rem">Tergi &amp; Ricambi &rarr;</a></div></div>
+    <div id="cmpBar" class="cmp-bar no-print"><a href="#tabella-store" class="cmp-go" onclick="return goCompare(event)">Confronta Prezzi &darr;</a><button type="button" class="cmp-x" aria-label="Chiudi barra" onclick="closeCmpBar()">&times;</button></div>
     {COMMON_JS}
 </body></html>"""
 
@@ -1319,8 +1367,8 @@ def generate_chains_page(item, db, brands_list, din_list, tires_list, today_str)
     for t in tire_objs:
         is_large = bool(re.search(r"R1[6789]|R20", t["label"]))
         spec_txt = "Cerchio grande / passaruota stretto: consigliate catene slim da 7 mm oppure calze omologate EN 16662-1." if is_large else "Misura compatibile con catene standard da 9 mm, slim da 7 mm o calze omologate EN 16662-1."
-        q_7 = urllib.parse.quote_plus(f"catene da neve 7mm konig {t['label']} omologate")
-        q_c = urllib.parse.quote_plus(f"calze da neve omologate EN 16662-1 {t['label']}")
+        q_7 = qp(f"catene da neve 7mm konig {t['label']} omologate")
+        q_c = qp(f"calze da neve omologate EN 16662-1 {t['label']}")
         u_7 = f"{amz_s}{q_7}&tag={AMAZON_TAG}"
         u_c = f"{amz_s}{q_c}&tag={AMAZON_TAG}"
         tire_cards += f"""<div class="panel" style="padding:1.25rem;margin-bottom:1rem;border-left:4px solid {'var(--orange)' if is_large else 'var(--emerald)'}">
@@ -1466,8 +1514,8 @@ def generate_tire_hub_page(tire_entry, brands_list, din_list, tires_list, today_
     schema_ctx = "https" + "://schema.org"
     bc_schema = json.dumps({"@context": schema_ctx, "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": f"{DOMINIO_SITO}/"}, {"@type": "ListItem", "position": 2, "name": "Catene & Calze Neve", "item": f"{DOMINIO_SITO}/problema/catene-da-neve-auto-non-catenabili/"}, {"@type": "ListItem", "position": 3, "name": t_lbl, "item": canonical_url}]}, ensure_ascii=False)
     amz_s = "https" + "://www.amazon.it/s?k="
-    q_7mm = urllib.parse.quote_plus(f"catene da neve 7mm konig {t_lbl} omologate")
-    q_calze = urllib.parse.quote_plus(f"calze da neve omologate EN 16662-1 {t_lbl}")
+    q_7mm = qp(f"catene da neve 7mm konig {t_lbl} omologate")
+    q_calze = qp(f"calze da neve omologate EN 16662-1 {t_lbl}")
     amz_7 = f"{amz_s}{q_7mm}&tag={AMAZON_TAG}"
     amz_c = f"{amz_s}{q_calze}&tag={AMAZON_TAG}"
     rows = "".join([f'<tr><td data-lbl="Veicolo" style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:var(--cobalt)">{html.escape(format_vehicle_name(it))}</a></td><td data-lbl="Segmento">{html.escape(it["categoria"])}</td><td data-lbl="Nota">{html.escape(it["avviso_compatibilita"][:95])}...</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="pill-btn">Scheda &rarr;</a></td></tr>' for it in items])
@@ -1487,7 +1535,7 @@ def generate_din_hub_page(din_entry, brands_list, din_list, tires_list, today_st
     bc_schema = json.dumps({"@context": schema_ctx, "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": f"{DOMINIO_SITO}/"}, {"@type": "ListItem", "position": 2, "name": "Batterie EFB & AGM", "item": f"{DOMINIO_SITO}/problema/batteria-scarica-start-stop/"}, {"@type": "ListItem", "position": 3, "name": d_lbl, "item": canonical_url}]}, ensure_ascii=False)
     amz_s = "https" + "://www.amazon.it/s?k="
     eby_s = "https" + "://www.ebay.it/sch/i.html?_nkw="
-    q_din = urllib.parse.quote_plus(f"batteria varta bosch {d_lbl} EFB AGM")
+    q_din = qp(f"batteria varta bosch {d_lbl} EFB AGM")
     amz_u = f"{amz_s}{q_din}&tag={AMAZON_TAG}"
     eby_u = f"{eby_s}{q_din}&mkcid=1&mkrid=724-53478-19255-0&siteid=101&campid={EBAY_CAMPID}&customid=din-{d_slug}&toolid=10001&mkevt=1"
     rows = "".join([f'<tr><td data-lbl="Veicolo" style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:var(--cobalt)">{html.escape(format_vehicle_name(it))}</a></td><td data-lbl="OEM" class="font-mono">{html.escape(it["codice_oem"])}</td><td data-lbl="Vano" class="font-mono">{html.escape(it["dimensioni_batteria_mm"])}</td><td style="text-align:right"><a href="/modello/{it["id"]}/" class="pill-btn">Scheda &rarr;</a></td></tr>' for it in items])
@@ -1519,11 +1567,46 @@ def generate_problem_hub_page(prob_slug, prob_meta, db, brands_list, din_list, t
     <main class="shell" style="padding-top:1.75rem"><div class="data-box"><div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">Veicoli Verificati ({len(db)})</strong></div><table class="data-tbl mob-stack"><thead><tr><th>Veicolo</th><th>Batteria</th><th>Pneumatici</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""
 
 
+RICAMBI_HUBS = {
+    "batterie": {"short": "Batterie", "h1": "Batterie Auto e Moto: Sigla DIN Corretta per Ogni Modello", "desc": "Hub batterie auto e moto: sigla DIN, capacità e misure vano per ogni modello verificato, con confronto prezzi su Amazon, eBay e partner.", "intro": "Per ogni veicolo trovi la sigla DIN corretta (L1, L2, L3, EFB, AGM) e il confronto prezzi sugli store. Le auto con Start&Stop richiedono una batteria EFB o AGM.", "part": "batteria", "generic": "batteria auto 12v", "moto_ok": True},
+    "filtri": {"short": "Filtri", "h1": "Filtri Auto e Moto: Olio, Aria e Abitacolo per Modello", "desc": "Hub filtri olio, aria e abitacolo per i modelli verificati: link diretti agli store con ricerca mirata Marca Modello.", "intro": "Filtro olio, aria motore e abitacolo sono i ricambi del tagliando. Scegli il veicolo e apri la ricerca già mirata sullo store.", "part": "filtri tagliando", "generic": "kit filtri tagliando auto", "moto_ok": True},
+    "tergicristalli": {"short": "Tergicristalli", "h1": "Spazzole Tergicristallo: Misure e Attacchi per Modello", "desc": "Hub spazzole tergicristallo: misure lato guida e passeggero e attacco per ogni auto verificata, con confronto prezzi.", "intro": "Misure lato guida e passeggero e tipo di attacco per ogni auto. Le moto e gli scooter non sono inclusi.", "part": "spazzole tergicristallo", "generic": "spazzole tergicristallo bosch aerotwin", "moto_ok": False},
+    "freni": {"short": "Freni", "h1": "Pastiglie e Dischi Freno: Ricambi per Modello", "desc": "Hub freni: pastiglie e dischi per i modelli verificati, con ricerca mirata Marca Modello sugli store partner.", "intro": "Pastiglie e dischi vanno sempre sostituiti per asse. Apri la ricerca mirata per il tuo modello e verifica il codice sul libretto.", "part": "pastiglie freno", "generic": "pastiglie freno auto", "moto_ok": True},
+}
+
+
+def generate_ricambi_hub_page(slug, meta, db, brands_list, din_list, tires_list, today_str):
+    canonical_url = f"{DOMINIO_SITO}/ricambi/{slug}/"
+    title = f"{meta['h1']} ({verified_label()})"
+    schema_ctx = "https" + "://schema.org"
+    bc_schema = json.dumps({"@context": schema_ctx, "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": f"{DOMINIO_SITO}/"}, {"@type": "ListItem", "position": 2, "name": meta["short"], "item": canonical_url}]}, ensure_ascii=False)
+    rows = ""
+    for it in db:
+        if is_moto_or_scooter(it) and not meta["moto_ok"]:
+            continue
+        v_name = format_vehicle_name(it)
+        q = f"{v_name} {meta['part']}"
+        amz = clean_aff_url(amazon_search_url(q)) if AMAZON_ENABLED else ""
+        eby = clean_aff_url(ebay_search_url(q, f"{it['id']}-hub-{slug}")) if EBAY_ENABLED else ""
+        spec = {"batterie": it["codice_batteria_din"], "tergicristalli": it["spazzole_tergicristallo"]}.get(slug, it["categoria"])
+        btns = (_aff_btn(amz, "cta-amz", "Amazon") if amz else "") + (_aff_btn(eby, "cta-eby", "eBay") if eby else "")
+        rows += f'<tr><td data-lbl="Veicolo" style="font-weight:700"><a href="/modello/{it["id"]}/" style="color:var(--cobalt)">{html.escape(v_name)}</a></td><td data-lbl="Dato">{html.escape(spec)}</td><td style="text-align:right"><div style="display:flex;gap:0.4rem;justify-content:flex-end;flex-wrap:wrap">{btns}</div></td></tr>'
+    others = " &middot; ".join(f'<a href="/ricambi/{s}/">{m["short"]}</a>' for s, m in RICAMBI_HUBS.items() if s != slug)
+    g_amz = clean_aff_url(amazon_search_url(meta["generic"])) if AMAZON_ENABLED else ""
+    g_eby = clean_aff_url(ebay_search_url(meta["generic"], f"hub-{slug}")) if EBAY_ENABLED else ""
+    g_btns = (_aff_btn(g_amz, "cta-amz", "Cerca su Amazon") if g_amz else "") + (_aff_btn(g_eby, "cta-eby", "Cerca su eBay") if g_eby else "")
+    return f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(html.escape(title), html.escape(meta['desc']), canonical_url, f'<script type="application/ld+json">{bc_schema}</script>')}</head><body>{get_navbar(today_str)}
+    <section class="sub-hero"><div class="shell"><nav style="font-size:0.75rem;color:var(--muted);margin-bottom:0.5rem"><a href="/">Catalogo</a> / <strong style="color:var(--cobalt)">{meta['short']}</strong></nav><h1 class="font-display" style="font-size:2rem;font-weight:800">{html.escape(meta['h1'])}</h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem;max-width:52rem">{html.escape(meta['intro'])}</p><p style="font-size:0.75rem;color:var(--muted);margin-top:0.4rem">Verificato {verified_label()}</p></div></section>
+    <main class="shell" style="padding-top:1.75rem;padding-bottom:2rem"><div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:1.25rem">{g_btns}</div>
+    <div class="data-box"><div class="data-hdr"><strong style="font-size:0.78rem;text-transform:uppercase">{meta['short']} per modello</strong></div><table class="data-tbl mob-stack"><thead><tr><th>Veicolo</th><th>Dato tecnico</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>
+    <p class="aff-note">{AFFILIATE_DISCLAIMER}</p><p style="font-size:0.82rem;margin-top:1rem"><strong>Altri ricambi:</strong> {others}</p></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""
+
+
 def generate_static_pages(brands_map, brands_list, din_list, tires_list, total_models, today_str):
     for folder, fname, content in [
         ("metodo-di-verifica", "index.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Protocollo di Verifica Tecnica - {NOME_PORTALE}", "Come verifichiamo sigle DIN, polarità, attacchi tergicristallo e misure pneumatici.", f"{DOMINIO_SITO}/metodo-di-verifica/")}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2rem"><div class="panel panel-accent panel-cnt" style="font-size:0.9rem;color:var(--muted);line-height:1.7"><h1 class="font-display" style="font-size:1.9rem;color:var(--text);margin-bottom:0.6rem">Protocollo di Verifica Tecnica {NOME_PORTALE}</h1><p style="margin-bottom:1rem">Archivio attivo: <strong>{total_models} veicoli verificati</strong> (aggiornato al {today_str}). Ogni scheda incrocia norme dimensionali europee DIN/EN, posizione dei poli, tecnologie EFB/AGM per Start&amp;Stop e ingombri passaruota.</p><p style="margin-bottom:1rem">Le dimensioni dei vani batteria sono espresse in millimetri (Lunghezza &times; Larghezza &times; Altezza) e confrontate con i codici di primo impianto OEM dei costruttori europei e asiatici.</p><div class="tile-green"><strong style="color:#166534">Segnalazioni tecniche:</strong> <a href="mailto:{CONTACT_EMAIL}" class="font-mono" style="text-decoration:underline">{CONTACT_EMAIL}</a></div></div></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""),
-        ("privacy-e-note-legali", "index.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Privacy Policy e Note Legali - {NOME_PORTALE}", "Informativa privacy, uso descrittivo marchi e trasparenza affiliazione.", f"{DOMINIO_SITO}/privacy-e-note-legali/")}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2rem"><div class="panel panel-accent panel-cnt" style="font-size:0.9rem;color:var(--muted);line-height:1.7"><h1 class="font-display" style="font-size:1.9rem;color:var(--text);margin-bottom:0.75rem">Privacy Policy e Note Legali</h1><div class="tile-warn" style="margin-bottom:1rem"><strong style="color:#92400e">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</strong> Il portale partecipa inoltre ai programmi di affiliazione eBay Partner Network e Awin senza alcun sovrapprezzo per l'utente finale.</div><p style="margin-bottom:0.75rem">I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono utilizzati esclusivamente a scopo descrittivo per identificare la compatibilità dei ricambi ai sensi dell'Art. 21 del Codice della Proprietà Industriale.</p><p style="margin-bottom:0.75rem"><strong>Cookie e Tracciamento:</strong> il portale è generato in modo statico e non installa cookie di profilazione proprietari. Cliccando sui pulsanti verso gli store partner (Amazon, eBay, Awin), i rispettivi siti possono impostare cookie tecnici di attribuzione affiliazione secondo le loro informative.</p><p>Per richieste o segnalazioni: <a href="mailto:{CONTACT_EMAIL}" class="font-mono" style="text-decoration:underline">{CONTACT_EMAIL}</a></p></div></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""),
-        ("", "404.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Pagina Non Trovata (404) - {NOME_PORTALE}", "Cerca il veicolo nel catalogo aggiornato.", f"{DOMINIO_SITO}/404.html", '<meta name="robots" content="noindex">')}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2.5rem"><div class="panel panel-danger panel-cnt" style="text-align:center"><span class="tag-red" style="padding:3px 9px;border-radius:999px;font-size:11px;font-weight:800">ERRORE 404</span><h1 class="font-display" style="font-size:1.85rem;margin:0.75rem 0 0.4rem">Scheda Veicolo Non Trovata</h1><p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.25rem">Torna all'indice generale per cercare marca, modello o misura pneumatico.</p><a href="/" class="cta-orange" style="display:inline-flex">Vai alla Ricerca Catalogo &rarr;</a></div></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>""")
+        ("privacy-e-note-legali", "index.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Privacy Policy e Note Legali - {NOME_PORTALE}", "Informativa privacy, uso descrittivo marchi e trasparenza affiliazione.", f"{DOMINIO_SITO}/privacy-e-note-legali/")}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2rem"><div class="panel panel-accent panel-cnt" style="font-size:0.9rem;color:var(--muted);line-height:1.7"><h1 class="font-display" style="font-size:1.9rem;color:var(--text);margin-bottom:0.75rem">Privacy Policy e Note Legali</h1><div class="tile-warn" style="margin-bottom:1rem"><strong style="color:#92400e">{AFFILIATE_DISCLAIMER}</strong></div><p style="margin-bottom:0.75rem">I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono utilizzati esclusivamente a scopo descrittivo per identificare la compatibilità dei ricambi ai sensi dell'Art. 21 del Codice della Proprietà Industriale.</p><p style="margin-bottom:0.75rem"><strong>Cookie e Tracciamento:</strong> il portale è generato in modo statico e non installa cookie di profilazione proprietari. Cliccando sui pulsanti verso gli store partner (Amazon, eBay, Awin), i rispettivi siti possono impostare cookie tecnici di attribuzione affiliazione secondo le loro informative.</p><p>Per richieste o segnalazioni: <a href="mailto:{CONTACT_EMAIL}" class="font-mono" style="text-decoration:underline">{CONTACT_EMAIL}</a></p></div></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""),
+        ("", "404.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Pagina Non Trovata (404) - {NOME_PORTALE}", "Cerca il veicolo nel catalogo aggiornato.", f"{DOMINIO_SITO}/404.html", '<meta name="robots" content="noindex">')}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2.5rem"><div class="panel panel-danger panel-cnt" style="text-align:center"><span class="tag-red" style="padding:3px 9px;border-radius:999px;font-size:11px;font-weight:800">ERRORE 404</span><h1 class="font-display" style="font-size:1.85rem;margin:0.75rem 0 0.4rem">Scheda Veicolo Non Trovata</h1><p style="color:var(--muted);font-size:0.9rem;margin-bottom:1.25rem">Torna all'indice generale per cercare marca, modello o misura pneumatico.</p><a href="/" class="cta-orange" style="display:inline-flex">Torna alla Homepage &rarr;</a></div></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>""")
     ]:
         out_dir = os.path.join(OUTPUT_DIR, folder) if folder else OUTPUT_DIR
         os.makedirs(out_dir, exist_ok=True)
@@ -1658,6 +1741,11 @@ def generate_index_page(db, brands_map, brands_list, din_list, tires_list, today
                 <a href="/problema/catene-da-neve-auto-non-catenabili/" class="cat-tile"><div class="cat-ico" style="background:#f0fdf4;color:var(--emerald);border-color:#bbf7d0"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div><div><strong style="font-size:0.88rem;display:block">Catene 7 mm &amp; Calze</strong><span style="font-size:0.75rem;color:var(--muted)">Per misura gomma a libretto</span></div></a>
                 <a href="/categoria/moto-e-scooter/" class="cat-tile"><div class="cat-ico" style="background:#f1f5f9;color:var(--text);border-color:#cbd5e1"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 16l4-7h4l4 7M10 9l-2-3"/></svg></div><div><strong style="font-size:0.88rem;display:block">Moto &amp; Scooter</strong><span style="font-size:0.75rem;color:var(--muted)">Batterie sigillate YTZ / YTX</span></div></a>
             </div>
+        </section>
+
+        <section id="hubRicambi" style="margin-bottom:2.25rem">
+            <h2 class="font-display" style="font-size:1.25rem;font-weight:800;margin-bottom:0.7rem">Ricambi per Categoria</h2>
+            <div class="cols-4">{"".join(f'<a href="/ricambi/{s}/" class="cat-tile"><div><strong style="font-size:0.9rem;display:block">{m["short"]}</strong><span style="font-size:0.75rem;color:var(--muted)">Tutti i modelli &rarr;</span></div></a>' for s, m in RICAMBI_HUBS.items())}</div>
         </section>
 
         <section id="bestsellerSection" style="margin-bottom:2.25rem">
@@ -1971,6 +2059,9 @@ def main():
     for t_slug, t_data in tires_map.items():
         write_dir_html(f"gomme/{t_slug}", generate_tire_hub_page(t_data, brands_list, din_list, tires_list, today_str))
 
+    for r_slug, r_meta in RICAMBI_HUBS.items():
+        write_dir_html(f"ricambi/{r_slug}", generate_ricambi_hub_page(r_slug, r_meta, db, brands_list, din_list, tires_list, today_str))
+
     generate_static_pages(brands_map, brands_list, din_list, tires_list, len(db), today_str)
     write_dir_html("", generate_index_page(db, brands_map, brands_list, din_list, tires_list, today_str))
 
@@ -1980,6 +2071,10 @@ def main():
 
     for c_slug in CATEGORIES_META:
         u = f"{DOMINIO_SITO}/categoria/{c_slug}/"
+        all_urls.append(u)
+        xml_pagine.append(f"<url><loc>{u}</loc><lastmod>{today_iso}</lastmod><priority>0.9</priority></url>")
+    for r_slug in RICAMBI_HUBS:
+        u = f"{DOMINIO_SITO}/ricambi/{r_slug}/"
         all_urls.append(u)
         xml_pagine.append(f"<url><loc>{u}</loc><lastmod>{today_iso}</lastmod><priority>0.9</priority></url>")
     for p_slug in PROBLEM_HUBS:
