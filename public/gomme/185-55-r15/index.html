@@ -188,6 +188,36 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
   .store-tbl td { border: none; padding: 0.25rem 0; }
   .store-btn { width: 100%; }
 }
+
+/* UX MODERNA: ricerca istantanea, griglia marche, tabelle mobile senza scroll orizzontale */
+body { font-size: 16px; line-height: 1.6; }
+input, select, textarea { font-size: 16px; }
+img, svg { max-width: 100%; height: auto; }
+.panel, .v-card, .data-box, .store-box, .cat-tile { box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04); }
+.panel, .v-card, .data-box, .store-box, .kit-box { border-radius: 1rem; }
+.data-tbl th, .data-tbl td, .store-tbl td, .store-tbl th { overflow-wrap: anywhere; }
+.kit-box { border-width: 2px; position: relative; }
+.kit-box::before { content: "KIT MANUTENZIONE"; position: absolute; top: -0.65rem; left: 1rem; background: #f59e0b; color: #0f172a; font-size: 10px; font-weight: 800; letter-spacing: 0.06em; padding: 2px 9px; border-radius: 999px; }
+.store-badge { white-space: nowrap; }
+.sg-box { margin-top: 0.5rem; background: #fff; border: 1px solid var(--border); border-radius: 0.75rem; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.22); overflow: hidden; color: var(--text); }
+.sg-item { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.7rem 0.95rem; border-top: 1px solid var(--border); font-size: 0.86rem; }
+.sg-item:first-child { border-top: none; }
+.sg-item:hover, .sg-item:focus { background: var(--surface-alt); }
+.sg-oem { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.72rem; color: var(--muted); text-align: right; }
+.sg-empty { padding: 0.8rem 0.95rem; font-size: 0.84rem; color: var(--muted); }
+.brand-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+.brand-chip { display: flex; justify-content: space-between; align-items: center; gap: 0.4rem; background: #fff; border: 1px solid var(--border); border-radius: 0.75rem; padding: 0.75rem 0.9rem; font-weight: 700; font-size: 0.86rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05); transition: all 0.15s; }
+.brand-chip:hover { border-color: var(--text); transform: translateY(-1px); box-shadow: 0 6px 16px rgba(15, 23, 42, 0.09); }
+.brand-chip span { font-size: 11px; color: var(--muted); font-weight: 600; }
+@media (min-width: 640px) { .brand-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 960px) { .brand-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 639px) {
+  h1.font-display { font-size: 1.6rem !important; }
+  .data-tbl:not(.mob-stack) tr:has(> th + td) { display: block; padding: 0.7rem 1rem; border-top: 1px solid var(--border); }
+  .data-tbl:not(.mob-stack) tr:has(> th + td) > th, .data-tbl:not(.mob-stack) tr:has(> th + td) > td { display: block; width: 100% !important; border: none; padding: 0.15rem 0; background: transparent; }
+  .data-hdr { flex-wrap: wrap; }
+  main.shell, .shell { overflow-x: clip; }
+}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Catalogo", "item": "https://ricambiautocheck.it/"}, {"@type": "ListItem", "position": 2, "name": "Catene & Calze Neve", "item": "https://ricambiautocheck.it/problema/catene-da-neve-auto-non-catenabili/"}, {"@type": "ListItem", "position": 3, "name": "185/55 R15", "item": "https://ricambiautocheck.it/gomme/185-55-r15/"}]}</script></head><body><div class="season-bar"><strong>ALLERTA INVERNO &amp; START&amp;STOP:</strong> Verifica spunto batteria a freddo e dotazioni catene 7 mm / calze EN 16662-1.</div><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">CONFIGURATORE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. 13/12/2026</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>
     <main class="shell-narrow" style="padding-top:1.75rem"><div class="panel panel-accent"><div class="panel-hdr"><span class="tag tag-cobalt">MATRICE PNEUMATICI</span><h1 class="font-display" style="font-size:1.85rem;font-weight:800;margin-top:0.6rem">Catene da Neve e Calze Omologate Misura <span class="font-mono" style="color:var(--cobalt)">185/55 R15</span></h1><p style="color:var(--muted);font-size:0.9rem;margin-top:0.4rem">Sulle vetture con cerchi in lega non catenabili occorrono catene slim da 7 mm oppure calze da neve omologate EN 16662-1.</p></div>
     <div class="panel-cnt"><div class="cols-2" style="margin-bottom:1.5rem"><a href="https://www.amazon.it/s?k=catene+da+neve+7mm+konig+185%2F55+R15+omologate&tag=ricambiauto-21" target="_blank" rel="nofollow sponsored noopener" class="cta-amz">Catene Slim 7 mm (185/55 R15) su Amazon &rarr;</a><a href="https://www.amazon.it/s?k=calze+da+neve+omologate+EN+16662-1+185%2F55+R15&tag=ricambiauto-21" target="_blank" rel="nofollow sponsored noopener" class="cta-eby">Calze Omologate EN 16662-1 su Amazon &rarr;</a></div>

@@ -188,6 +188,36 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
   .store-tbl td { border: none; padding: 0.25rem 0; }
   .store-btn { width: 100%; }
 }
+
+/* UX MODERNA: ricerca istantanea, griglia marche, tabelle mobile senza scroll orizzontale */
+body { font-size: 16px; line-height: 1.6; }
+input, select, textarea { font-size: 16px; }
+img, svg { max-width: 100%; height: auto; }
+.panel, .v-card, .data-box, .store-box, .cat-tile { box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04); }
+.panel, .v-card, .data-box, .store-box, .kit-box { border-radius: 1rem; }
+.data-tbl th, .data-tbl td, .store-tbl td, .store-tbl th { overflow-wrap: anywhere; }
+.kit-box { border-width: 2px; position: relative; }
+.kit-box::before { content: "KIT MANUTENZIONE"; position: absolute; top: -0.65rem; left: 1rem; background: #f59e0b; color: #0f172a; font-size: 10px; font-weight: 800; letter-spacing: 0.06em; padding: 2px 9px; border-radius: 999px; }
+.store-badge { white-space: nowrap; }
+.sg-box { margin-top: 0.5rem; background: #fff; border: 1px solid var(--border); border-radius: 0.75rem; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.22); overflow: hidden; color: var(--text); }
+.sg-item { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.7rem 0.95rem; border-top: 1px solid var(--border); font-size: 0.86rem; }
+.sg-item:first-child { border-top: none; }
+.sg-item:hover, .sg-item:focus { background: var(--surface-alt); }
+.sg-oem { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.72rem; color: var(--muted); text-align: right; }
+.sg-empty { padding: 0.8rem 0.95rem; font-size: 0.84rem; color: var(--muted); }
+.brand-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+.brand-chip { display: flex; justify-content: space-between; align-items: center; gap: 0.4rem; background: #fff; border: 1px solid var(--border); border-radius: 0.75rem; padding: 0.75rem 0.9rem; font-weight: 700; font-size: 0.86rem; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05); transition: all 0.15s; }
+.brand-chip:hover { border-color: var(--text); transform: translateY(-1px); box-shadow: 0 6px 16px rgba(15, 23, 42, 0.09); }
+.brand-chip span { font-size: 11px; color: var(--muted); font-weight: 600; }
+@media (min-width: 640px) { .brand-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 960px) { .brand-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 639px) {
+  h1.font-display { font-size: 1.6rem !important; }
+  .data-tbl:not(.mob-stack) tr:has(> th + td) { display: block; padding: 0.7rem 1rem; border-top: 1px solid var(--border); }
+  .data-tbl:not(.mob-stack) tr:has(> th + td) > th, .data-tbl:not(.mob-stack) tr:has(> th + td) > td { display: block; width: 100% !important; border: none; padding: 0.15rem 0; background: transparent; }
+  .data-hdr { flex-wrap: wrap; }
+  main.shell, .shell { overflow-x: clip; }
+}
 </style><link rel="alternate" type="application/rss+xml" title="RicambiAuto Check RSS" href="https://ricambiautocheck.it/feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "RicambiAuto Check", "url": "https://ricambiautocheck.it/", "inLanguage": "it-IT"}</script></head><body><div class="season-bar"><strong>ALLERTA INVERNO &amp; START&amp;STOP:</strong> Verifica spunto batteria a freddo e dotazioni catene 7 mm / calze EN 16662-1.</div><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">CONFIGURATORE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. 13/12/2026</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>
     <section class="cockpit-hero"><div class="shell">
         <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.9rem">
@@ -210,7 +240,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
                 <button type="button" id="cfgGoBtn" onclick="goCfgVehicle()" class="cta-orange" style="padding:0.85rem 1.35rem;font-size:0.9rem;white-space:nowrap">Vedi Ricambi &rarr;</button>
             </div>
             <div style="margin-top:0.85rem;padding-top:0.85rem;border-top:1px solid rgba(255,255,255,0.12)">
-                <input type="text" id="searchInput" onkeyup="filterModels()" placeholder="Oppure cerca direttamente per sigla batteria, codice OEM o misura gomma (es. L2 60Ah, 205/55 R16, YTZ8V, Golf 7)..." class="search-field">
+                <input type="text" id="searchInput" oninput="filterModels();instantSuggest()" autocomplete="off" aria-label="Cerca modello, marca o codice OEM" placeholder="Oppure cerca direttamente per sigla batteria, codice OEM o misura gomma (es. L2 60Ah, 205/55 R16, YTZ8V, Golf 7)..." class="search-field"><div id="sgBox" class="sg-box hidden" role="listbox"></div>
             </div>
             <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.85rem;align-items:center"><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#94a3b8">Costruttori:</span><a href="/marca/fiat/" class="pill-dark">Fiat (2)</a><a href="/marca/volkswagen/" class="pill-dark">Volkswagen (1)</a><a href="/marca/dacia/" class="pill-dark">Dacia (1)</a><a href="/marca/toyota/" class="pill-dark">Toyota (1)</a><a href="/marca/jeep/" class="pill-dark">Jeep (1)</a><a href="/marca/lancia/" class="pill-dark">Lancia (1)</a><a href="/marca/renault/" class="pill-dark">Renault (1)</a><a href="/marca/ford/" class="pill-dark">Ford (1)</a><a href="/marca/honda/" class="pill-dark">Honda (1)</a></div>
             <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.5rem;align-items:center"><span style="font-size:10px;font-weight:700;text-transform:uppercase;color:#94a3b8">Pneumatici:</span><a href="/gomme/195-55-r16/" class="pill-dark font-mono">195/55 R16</a><a href="/gomme/185-55-r15/" class="pill-dark font-mono">185/55 R15</a><a href="/gomme/195-45-r16/" class="pill-dark font-mono">195/45 R16</a><a href="/gomme/205-45-r17/" class="pill-dark font-mono">205/45 R17</a><a href="/gomme/100-80-16/" class="pill-dark font-mono">100/80-16</a><a href="/gomme/120-80-16/" class="pill-dark font-mono">120/80-16</a><a href="/gomme/175-65-r14/" class="pill-dark font-mono">175/65 R14</a></div>
@@ -234,7 +264,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
 
         <section id="recentSection" style="margin-bottom:2.25rem">
             <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:0.85rem"><div><span class="font-mono" style="font-size:11px;font-weight:700;color:var(--emerald);text-transform:uppercase">Ultime Aggiunte</span><h2 class="font-display" style="font-size:1.4rem;font-weight:800">Nuove Schede Verificate</h2></div><a href="/mappa-completa/" style="font-size:0.78rem;font-weight:700;color:var(--cobalt)">Indice A-Z &rarr;</a></div>
-            <div class="cols-3"><a href="/modello/honda-sh-125-150/" class="v-card" data-cat="moto-e-scooter" data-brand="honda" data-search="honda sh 125i e 150i abs start&amp;stop ytz8v 12v 7ah 105a agm 31500-k01-902 / ytz8v 100/80-16 anteriore, 120/80-16 posteriore moto e scooter">
+            <div class="cols-3"><a href="/modello/honda-sh-125-150/" class="v-card" data-cat="moto-e-scooter" data-brand="honda" data-search="honda honda sh 125i e 150i abs start&amp;stop ytz8v 12v 7ah 105a agm 31500-k01-902 / ytz8v 100/80-16 anteriore, 120/80-16 posteriore moto e scooter">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Honda</span>
@@ -248,7 +278,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">Non applicabile</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">100/80-16 Anteriore</span></div>
         </div>
-    </a><a href="/modello/ford-fiesta-mk8/" class="v-card" data-cat="utilitarie-e-citycar" data-brand="ford" data-search="ford fiesta mk8 ecoboost e tdci l2 60ah 640a efb 2130417 / h1bt-10655-aa 195/55 r16, 205/45 r17 auto utilitarie e citycar">
+    </a><a href="/modello/ford-fiesta-mk8/" class="v-card" data-cat="utilitarie-e-citycar" data-brand="ford" data-search="ford ford fiesta mk8 ecoboost e tdci l2 60ah 640a efb 2130417 / h1bt-10655-aa 195/55 r16, 205/45 r17 auto utilitarie e citycar">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Ford</span>
@@ -262,7 +292,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">680 mm Lato Guida + 450 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">195/55 R16</span></div>
         </div>
-    </a><a href="/modello/renault-clio-5/" class="v-card" data-cat="utilitarie-e-citycar" data-brand="renault" data-search="renault clio v tce, blue dci e e-tech l2 60ah 640a efb 244100859r / 244103878r 195/55 r16, 205/45 r17 auto utilitarie e citycar">
+    </a><a href="/modello/renault-clio-5/" class="v-card" data-cat="utilitarie-e-citycar" data-brand="renault" data-search="renault renault clio v tce, blue dci e e-tech l2 60ah 640a efb 244100859r / 244103878r 195/55 r16, 205/45 r17 auto utilitarie e citycar">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Renault</span>
@@ -279,6 +309,8 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
     </a></div>
         </section>
 
+        <section id="tutteMarche" style="margin-bottom:2.25rem"><h2 class="font-display" style="font-size:1.4rem;font-weight:800;margin-bottom:0.85rem">Tutte le marche</h2><div class="brand-grid"><a href="/marca/dacia/" class="brand-chip">Dacia<span>1 modelli</span></a><a href="/marca/fiat/" class="brand-chip">Fiat<span>2 modelli</span></a><a href="/marca/ford/" class="brand-chip">Ford<span>1 modelli</span></a><a href="/marca/honda/" class="brand-chip">Honda<span>1 modelli</span></a><a href="/marca/jeep/" class="brand-chip">Jeep<span>1 modelli</span></a><a href="/marca/lancia/" class="brand-chip">Lancia<span>1 modelli</span></a><a href="/marca/renault/" class="brand-chip">Renault<span>1 modelli</span></a><a href="/marca/toyota/" class="brand-chip">Toyota<span>1 modelli</span></a><a href="/marca/volkswagen/" class="brand-chip">Volkswagen<span>1 modelli</span></a></div></section>
+
         <section id="catalogoCompleto" style="padding-top:1.5rem;border-top:1px solid var(--border)">
             <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:1rem">
                 <div><h2 class="font-display" style="font-size:1.4rem;font-weight:800">Archivio Completo Veicoli</h2><p id="resultsCounter" class="font-mono" style="font-size:0.75rem;color:var(--muted)">Visualizzati: 10 veicoli</p></div>
@@ -292,7 +324,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
                 <button type="button" onclick="setCategory('auto-ibride',this)" class="cat-btn pill-btn" style="padding:0.48rem 0.85rem">Auto Ibride</button>
                 <button type="button" onclick="setCategory('moto-e-scooter',this)" class="cat-btn pill-btn" style="padding:0.48rem 0.85rem">Moto &amp; Scooter</button>
             </div>
-            <div id="modelsGrid" class="cols-3"><a href="/modello/fiat-panda-319/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="fiat" data-search="fiat panda 1.2 e 1.0 hybrid l1b 50ah 450a 51013 / 51867611 175/65 r14, 185/55 r15 auto utilitarie e citycar">
+            <div id="modelsGrid" class="cols-3"><a href="/modello/fiat-panda-319/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="fiat" data-search="fiat fiat panda 1.2 e 1.0 hybrid l1b 50ah 450a 51013 / 51867611 175/65 r14, 185/55 r15 auto utilitarie e citycar">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Fiat</span>
@@ -306,7 +338,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">600 mm Lato Guida + 380 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">175/65 R14</span></div>
         </div>
-    </a><a href="/modello/fiat-500-312/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="fiat" data-search="fiat 500 e 500 hybrid l1 50ah 450a 51775 / 51867612 185/55 r15, 195/45 r16 auto utilitarie e citycar">
+    </a><a href="/modello/fiat-500-312/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="fiat" data-search="fiat fiat 500 e 500 hybrid l1 50ah 450a 51775 / 51867612 185/55 r15, 195/45 r16 auto utilitarie e citycar">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Fiat</span>
@@ -320,7 +352,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">600 mm Lato Guida + 350 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">185/55 R15</span></div>
         </div>
-    </a><a href="/modello/volkswagen-golf-7/" class="v-card model-card" data-cat="berline-e-compatte" data-brand="volkswagen" data-search="volkswagen golf vii 7.5 tdi e tsi l3 70ah 760a agm 000915105cc / 5k0915105g 205/55 r16, 225/45 r17 auto berline e compatte">
+    </a><a href="/modello/volkswagen-golf-7/" class="v-card model-card" data-cat="berline-e-compatte" data-brand="volkswagen" data-search="volkswagen volkswagen golf vii 7.5 tdi e tsi l3 70ah 760a agm 000915105cc / 5k0915105g 205/55 r16, 225/45 r17 auto berline e compatte">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Volkswagen</span>
@@ -334,7 +366,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">650 mm Lato Guida + 450 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">205/55 R16</span></div>
         </div>
-    </a><a href="/modello/dacia-sandero-3/" class="v-card model-card" data-cat="suv-e-crossover" data-brand="dacia" data-search="dacia sandero e sandero stepway iii l2 60ah 640a efb 244103878r / 244100859r 195/55 r16, 205/60 r16 auto utilitarie e crossover">
+    </a><a href="/modello/dacia-sandero-3/" class="v-card model-card" data-cat="suv-e-crossover" data-brand="dacia" data-search="dacia dacia sandero e sandero stepway iii l2 60ah 640a efb 244103878r / 244100859r 195/55 r16, 205/60 r16 auto utilitarie e crossover">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Dacia</span>
@@ -348,7 +380,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">600 mm Lato Guida + 400 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">195/55 R16</span></div>
         </div>
-    </a><a href="/modello/toyota-yaris-hybrid/" class="v-card model-card" data-cat="auto-ibride" data-brand="toyota" data-search="toyota yaris iv hybrid 1.5 b20r 12v 35ah-45ah 28800-yzzze / s34b20r 185/65 r15, 195/55 r16 auto ibride e citycar">
+    </a><a href="/modello/toyota-yaris-hybrid/" class="v-card model-card" data-cat="auto-ibride" data-brand="toyota" data-search="toyota toyota yaris iv hybrid 1.5 b20r 12v 35ah-45ah 28800-yzzze / s34b20r 185/65 r15, 195/55 r16 auto ibride e citycar">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Toyota</span>
@@ -362,7 +394,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">650 mm Lato Guida + 350 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">185/65 R15</span></div>
         </div>
-    </a><a href="/modello/jeep-renegade/" class="v-card model-card" data-cat="suv-e-crossover" data-brand="jeep" data-search="jeep renegade 1.6 multijet e 1.0 t3 l3 70ah 720a efb o agm 51962495 / 68271676aa 215/60 r17, 215/65 r16 suv e crossover">
+    </a><a href="/modello/jeep-renegade/" class="v-card model-card" data-cat="suv-e-crossover" data-brand="jeep" data-search="jeep jeep renegade 1.6 multijet e 1.0 t3 l3 70ah 720a efb o agm 51962495 / 68271676aa 215/60 r17, 215/65 r16 suv e crossover">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Jeep</span>
@@ -376,7 +408,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">550 mm Lato Guida + 500 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">215/60 R17</span></div>
         </div>
-    </a><a href="/modello/lancia-ypsilon-846/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="lancia" data-search="lancia ypsilon 5 porte e hybrid l1 50ah 450a 51867611 / 51013 185/55 r15, 195/45 r16 auto utilitarie e citycar">
+    </a><a href="/modello/lancia-ypsilon-846/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="lancia" data-search="lancia lancia ypsilon 5 porte e hybrid l1 50ah 450a 51867611 / 51013 185/55 r15, 195/45 r16 auto utilitarie e citycar">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Lancia</span>
@@ -390,7 +422,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">600 mm Lato Guida + 380 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">185/55 R15</span></div>
         </div>
-    </a><a href="/modello/renault-clio-5/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="renault" data-search="renault clio v tce, blue dci e e-tech l2 60ah 640a efb 244100859r / 244103878r 195/55 r16, 205/45 r17 auto utilitarie e citycar">
+    </a><a href="/modello/renault-clio-5/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="renault" data-search="renault renault clio v tce, blue dci e e-tech l2 60ah 640a efb 244100859r / 244103878r 195/55 r16, 205/45 r17 auto utilitarie e citycar">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Renault</span>
@@ -404,7 +436,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">650 mm Lato Guida + 350 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">195/55 R16</span></div>
         </div>
-    </a><a href="/modello/ford-fiesta-mk8/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="ford" data-search="ford fiesta mk8 ecoboost e tdci l2 60ah 640a efb 2130417 / h1bt-10655-aa 195/55 r16, 205/45 r17 auto utilitarie e citycar">
+    </a><a href="/modello/ford-fiesta-mk8/" class="v-card model-card" data-cat="utilitarie-e-citycar" data-brand="ford" data-search="ford ford fiesta mk8 ecoboost e tdci l2 60ah 640a efb 2130417 / h1bt-10655-aa 195/55 r16, 205/45 r17 auto utilitarie e citycar">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Ford</span>
@@ -418,7 +450,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Tergi:</span><span style="font-weight:600;text-align:right">680 mm Lato Guida + 450 mm Passeggero</span></div>
             <div style="display:flex;justify-content:space-between;gap:0.5rem"><span style="color:var(--muted)">Gomme:</span><span class="font-mono" style="font-weight:600">195/55 R16</span></div>
         </div>
-    </a><a href="/modello/honda-sh-125-150/" class="v-card model-card" data-cat="moto-e-scooter" data-brand="honda" data-search="honda sh 125i e 150i abs start&amp;stop ytz8v 12v 7ah 105a agm 31500-k01-902 / ytz8v 100/80-16 anteriore, 120/80-16 posteriore moto e scooter">
+    </a><a href="/modello/honda-sh-125-150/" class="v-card model-card" data-cat="moto-e-scooter" data-brand="honda" data-search="honda honda sh 125i e 150i abs start&amp;stop ytz8v 12v 7ah 105a agm 31500-k01-902 / ytz8v 100/80-16 anteriore, 120/80-16 posteriore moto e scooter">
         <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;margin-bottom:0.55rem">
                 <span class="tag" style="font-size:10px">Honda</span>
@@ -438,6 +470,21 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
     <footer class="site-footer"><div class="shell"><div style="border-bottom:1px solid #1e293b;padding-bottom:1.35rem;margin-bottom:1.35rem;font-size:0.75rem;line-height:1.8"><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Segmenti:</strong> <a href="/categoria/utilitarie-e-citycar/">Utilitarie & Citycar</a> &middot; <a href="/categoria/berline-e-compatte/">Berline & Compatte</a> &middot; <a href="/categoria/suv-e-crossover/">SUV & Crossover</a> &middot; <a href="/categoria/auto-ibride/">Auto Ibride</a> &middot; <a href="/categoria/moto-e-scooter/">Moto & Scooter</a> &middot; <a href="/mappa-completa/" style="color:#fdba74;font-weight:700">Indice Completo Sito</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Guide Tecniche:</strong> <a href="/problema/batteria-scarica-start-stop/">Batteria & Start&Stop</a> &middot; <a href="/problema/spazzole-tergicristallo-misure-attacchi/">Spazzole Tergicristallo</a> &middot; <a href="/problema/catene-da-neve-auto-non-catenabili/">Catene & Calze Neve</a> &middot; <a href="/problema/batteria-moto-scooter-inverno/">Batterie Moto & Scooter</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Costruttori:</strong> <a href="/marca/fiat/">Fiat</a> &middot; <a href="/marca/volkswagen/">Volkswagen</a> &middot; <a href="/marca/dacia/">Dacia</a> &middot; <a href="/marca/toyota/">Toyota</a> &middot; <a href="/marca/jeep/">Jeep</a> &middot; <a href="/marca/lancia/">Lancia</a> &middot; <a href="/marca/renault/">Renault</a> &middot; <a href="/marca/ford/">Ford</a> &middot; <a href="/marca/honda/">Honda</a></p><p style="margin-bottom:0.45rem"><strong style="color:#f8fafc">Sigle Batteria DIN:</strong> <a href="/batteria/l2-60ah/" class="font-mono">L2 60Ah</a> &middot; <a href="/batteria/l1-50ah/" class="font-mono">L1 50Ah</a> &middot; <a href="/batteria/l3-70ah/" class="font-mono">L3 70Ah</a> &middot; <a href="/batteria/b20r-35ah/" class="font-mono">B20R 35Ah</a> &middot; <a href="/batteria/l1b-50ah/" class="font-mono">L1B 50Ah</a> &middot; <a href="/batteria/ytz8v-7ah/" class="font-mono">YTZ8V 7Ah</a></p><p><strong style="color:#f8fafc">Misure Pneumatici:</strong> <a href="/gomme/195-55-r16/" class="font-mono">195/55 R16</a> &middot; <a href="/gomme/185-55-r15/" class="font-mono">185/55 R15</a> &middot; <a href="/gomme/195-45-r16/" class="font-mono">195/45 R16</a> &middot; <a href="/gomme/205-45-r17/" class="font-mono">205/45 R17</a> &middot; <a href="/gomme/100-80-16/" class="font-mono">100/80-16</a> &middot; <a href="/gomme/120-80-16/" class="font-mono">120/80-16</a> &middot; <a href="/gomme/175-65-r14/" class="font-mono">175/65 R14</a> &middot; <a href="/gomme/185-65-r15/" class="font-mono">185/65 R15</a> &middot; <a href="/gomme/205-55-r16/" class="font-mono">205/55 R16</a> &middot; <a href="/gomme/205-60-r16/" class="font-mono">205/60 R16</a> &middot; <a href="/gomme/215-60-r17/" class="font-mono">215/60 R17</a> &middot; <a href="/gomme/215-65-r16/" class="font-mono">215/65 R16</a> &middot; <a href="/gomme/225-45-r17/" class="font-mono">225/45 R17</a></p></div><div class="cols-3" style="font-size:0.75rem;line-height:1.65;padding-bottom:1.35rem;border-bottom:1px solid #1e293b"><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">RicambiAuto Check Italia</strong>Archivio tecnico indipendente. I marchi automobilistici e motociclistici citati appartengono ai rispettivi proprietari e sono usati al solo scopo descrittivo di compatibilità (Art. 21 CPI).</div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Verifica Specifiche</strong>Dati incrociati con tabelle DIN, libretti d'uso e cataloghi ufficiali. <a href="/metodo-di-verifica/" style="color:#fdba74;font-weight:700">Protocollo &rarr;</a></div><div><strong style="color:#f8fafc;display:block;margin-bottom:0.3rem">Trasparenza Affiliazione</strong>In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei. Il portale partecipa inoltre a eBay Partner Network e Awin senza sovrapprezzo per l'utente.</div></div><div style="padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.75rem;font-size:0.75rem"><span>&copy; 2026 RicambiAuto Check &mdash; ricambiautocheck.it</span><div style="display:flex;gap:1rem"><a href="/metodo-di-verifica/">Metodo</a><a href="/privacy-e-note-legali/">Privacy &amp; Note Legali</a><a href="/mappa-completa/">Mappa Sito</a><a href="/" style="color:#fdba74;font-weight:700">Torna su &uarr;</a></div></div></div></footer><div id="gdprBanner" class="cookie-bar"><span>Questo sito non utilizza cookie di profilazione proprietari; i link verso gli store partner utilizzano parametri tecnici di attribuzione affiliata. <a href="/privacy-e-note-legali/" style="color:#fdba74;text-decoration:underline">Informativa</a></span><button type="button" onclick="dismissCookieBar()" class="cta-orange" style="padding:0.4rem 0.85rem;font-size:0.74rem;white-space:nowrap">Ho capito</button></div>
     <script>
     const BRAND_MODELS = {"dacia": [{"id": "dacia-sandero-3", "name": "Dacia Sandero e Sandero Stepway III", "din": "L2 60Ah 640A EFB"}], "fiat": [{"id": "fiat-500-312", "name": "Fiat 500 e 500 Hybrid", "din": "L1 50Ah 450A"}, {"id": "fiat-panda-319", "name": "Fiat Panda 1.2 e 1.0 Hybrid", "din": "L1B 50Ah 450A"}], "ford": [{"id": "ford-fiesta-mk8", "name": "Ford Fiesta Mk8 EcoBoost e TDCi", "din": "L2 60Ah 640A EFB"}], "honda": [{"id": "honda-sh-125-150", "name": "Honda SH 125i e 150i ABS Start&Stop", "din": "YTZ8V 12V 7Ah 105A AGM"}], "jeep": [{"id": "jeep-renegade", "name": "Jeep Renegade 1.6 MultiJet e 1.0 T3", "din": "L3 70Ah 720A EFB o AGM"}], "lancia": [{"id": "lancia-ypsilon-846", "name": "Lancia Ypsilon 5 Porte e Hybrid", "din": "L1 50Ah 450A"}], "renault": [{"id": "renault-clio-5", "name": "Renault Clio V TCe, Blue dCi e E-Tech", "din": "L2 60Ah 640A EFB"}], "toyota": [{"id": "toyota-yaris-hybrid", "name": "Toyota Yaris IV Hybrid 1.5", "din": "B20R 12V 35Ah-45Ah"}], "volkswagen": [{"id": "volkswagen-golf-7", "name": "Volkswagen Golf VII 7.5 TDI e TSI", "din": "L3 70Ah 760A AGM"}]};
+    
+const SEARCH_INDEX = [["fiat-panda-319", "Fiat Panda 1.2 e 1.0 Hybrid", "51013 / 51867611", "Fiat", "fiat", "Fiat Fiat Panda 1.2 e 1.0 Hybrid 51013 / 51867611 L1B 50Ah 450A (EFB per Hybrid) 175/65 R14, 185/55 R15 Auto Utilitarie e Citycar"], ["fiat-500-312", "Fiat 500 e 500 Hybrid", "51775 / 51867612", "Fiat", "fiat", "Fiat Fiat 500 e 500 Hybrid 51775 / 51867612 L1 50Ah 450A (EFB 60Ah Start&Stop) 185/55 R15, 195/45 R16 Auto Utilitarie e Citycar"], ["volkswagen-golf-7", "Volkswagen Golf VII 7.5 TDI e TSI", "000915105CC / 5K0915105G", "Volkswagen", "volkswagen", "Volkswagen Volkswagen Golf VII 7.5 TDI e TSI 000915105CC / 5K0915105G L3 70Ah 760A AGM (Start&Stop) 205/55 R16, 225/45 R17 Auto Berline e Compatte"], ["dacia-sandero-3", "Dacia Sandero e Sandero Stepway III", "244103878R / 244100859R", "Dacia", "dacia", "Dacia Dacia Sandero e Sandero Stepway III 244103878R / 244100859R L2 60Ah 640A EFB (Start&Stop) 195/55 R16, 205/60 R16 Auto Utilitarie e Crossover"], ["toyota-yaris-hybrid", "Toyota Yaris IV Hybrid 1.5", "28800-YZZZE / S34B20R", "Toyota", "toyota", "Toyota Toyota Yaris IV Hybrid 1.5 28800-YZZZE / S34B20R B20R 12V 35Ah-45Ah (Batteria Servizi) 185/65 R15, 195/55 R16 Auto Ibride e Citycar"], ["jeep-renegade", "Jeep Renegade 1.6 MultiJet e 1.0 T3", "51962495 / 68271676AA", "Jeep", "jeep", "Jeep Jeep Renegade 1.6 MultiJet e 1.0 T3 51962495 / 68271676AA L3 70Ah 720A EFB o AGM 215/60 R17, 215/65 R16 SUV e Crossover"], ["lancia-ypsilon-846", "Lancia Ypsilon 5 Porte e Hybrid", "51867611 / 51013", "Lancia", "lancia", "Lancia Lancia Ypsilon 5 Porte e Hybrid 51867611 / 51013 L1 50Ah 450A (EFB 60Ah Hybrid) 185/55 R15, 195/45 R16 Auto Utilitarie e Citycar"], ["renault-clio-5", "Renault Clio V TCe, Blue dCi e E-Tech", "244100859R / 244103878R", "Renault", "renault", "Renault Renault Clio V TCe, Blue dCi e E-Tech 244100859R / 244103878R L2 60Ah 640A EFB (Start&Stop) 195/55 R16, 205/45 R17 Auto Utilitarie e Citycar"], ["ford-fiesta-mk8", "Ford Fiesta Mk8 EcoBoost e TDCi", "2130417 / H1BT-10655-AA", "Ford", "ford", "Ford Ford Fiesta Mk8 EcoBoost e TDCi 2130417 / H1BT-10655-AA L2 60Ah 640A EFB (Start&Stop) 195/55 R16, 205/45 R17 Auto Utilitarie e Citycar"], ["honda-sh-125-150", "Honda SH 125i e 150i ABS Start&Stop", "31500-K01-902 / YTZ8V", "Honda", "honda", "Honda Honda SH 125i e 150i ABS Start&Stop 31500-K01-902 / YTZ8V YTZ8V 12V 7Ah 105A AGM 100/80-16 Anteriore, 120/80-16 Posteriore Moto e Scooter"]];
+function normQ(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9\/.+ ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+function matchQ(hay, q) { var h = normQ(hay), t = normQ(q).split(' '); for (var i = 0; i < t.length; i++) { if (t[i] && h.indexOf(t[i]) < 0) return false; } return true; }
+function escQ(s) { return String(s).replace(/[&<>"]/g, function(c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
+function instantSuggest() {
+    var box = document.getElementById('sgBox'), inp = document.getElementById('searchInput');
+    if (!box || !inp) return;
+    if (normQ(inp.value).length < 2) { box.classList.add('hidden'); box.innerHTML = ''; return; }
+    var out = [];
+    for (var i = 0; i < SEARCH_INDEX.length && out.length < 8; i++) { if (matchQ(SEARCH_INDEX[i][5], inp.value)) out.push(SEARCH_INDEX[i]); }
+    box.innerHTML = out.length ? out.map(function(r) { return '<a class="sg-item" href="/modello/' + r[0] + '/"><strong>' + escQ(r[1]) + '</strong><span class="sg-oem">' + escQ(r[2]) + '</span></a>'; }).join('') : '<div class="sg-empty">Nessun risultato: prova con marca, modello o codice OEM.</div>';
+    box.classList.remove('hidden');
+}
+
     function updateCfgModels() {
         const b = document.getElementById('cfgBrand').value;
         const mSel = document.getElementById('cfgModel');
@@ -473,7 +520,7 @@ input:focus, select:focus { outline: none; border-color: var(--orange); box-shad
     }
     let currentCat='all';
     function setCategory(c,btn){currentCat=c;document.querySelectorAll('.cat-btn').forEach(b=>{b.className='cat-btn pill-btn';b.style.padding='0.48rem 0.85rem';});btn.className='cat-btn cta-carbon';btn.style.padding='0.48rem 0.85rem';btn.style.fontSize='0.75rem';filterModels();}
-    function filterModels(){const q=document.getElementById('searchInput').value.toLowerCase().trim(),bs=document.getElementById('brandSelect').value,ex=(q===''&&currentCat==='all'&&bs==='all')?'block':'none';document.getElementById('bestsellerSection').style.display=ex;document.getElementById('recentSection').style.display=ex;let v=0;document.querySelectorAll('#modelsGrid .model-card').forEach(c=>{const ok=c.getAttribute('data-search').includes(q)&&(currentCat==='all'||c.getAttribute('data-cat')===currentCat)&&(bs==='all'||c.getAttribute('data-brand')===bs);c.style.display=ok?'flex':'none';if(ok)v++;});document.getElementById('resultsCounter').textContent='Visualizzati: '+v+' veicoli';}
+    function filterModels(){const q=document.getElementById('searchInput').value.toLowerCase().trim(),bs=document.getElementById('brandSelect').value,ex=(q===''&&currentCat==='all'&&bs==='all')?'block':'none';document.getElementById('bestsellerSection').style.display=ex;document.getElementById('recentSection').style.display=ex;let v=0;document.querySelectorAll('#modelsGrid .model-card').forEach(c=>{const ok=matchQ(c.getAttribute('data-search'),q)&&(currentCat==='all'||c.getAttribute('data-cat')===currentCat)&&(bs==='all'||c.getAttribute('data-brand')===bs);c.style.display=ok?'flex':'none';if(ok)v++;});document.getElementById('resultsCounter').textContent='Visualizzati: '+v+' veicoli';}
     </script>
 <script>
 function copyCodeText(code, btnId) {
