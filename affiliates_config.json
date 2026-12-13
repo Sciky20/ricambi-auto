@@ -1,0 +1,20 @@
+{
+  "amazon": {
+    "attivo": true,
+    "tag": "ricambiauto-21"
+  },
+  "ebay": {
+    "attivo": true,
+    "campid": "5339253914"
+  },
+  "awin": {
+    "attivo": true,
+    "publisher_id": "3184976",
+    "merchants": [
+      {"id": "autodoc", "nome": "Autodoc", "categoria": "ricambi", "attivo": false, "mid": "", "search_url": "https://www.auto-doc.it/search?keyword={query}", "badge": "Catalogo ricambi dedicato"},
+      {"id": "norauto", "nome": "Norauto", "categoria": "ricambi", "attivo": false, "mid": "", "search_url": "https://www.norauto.it/search?q={query}", "badge": "Ritiro e montaggio in centro"},
+      {"id": "gommadiretto", "nome": "Gommadiretto", "categoria": "pneumatici", "attivo": false, "mid": "", "search_url": "https://www.gommadiretto.it/cgi-bin/rshop.pl?search={query}", "badge": "Specialista pneumatici"},
+      {"id": "carvertical", "nome": "carVertical", "categoria": "storico", "attivo": false, "mid": "", "url": "https://www.carvertical.com/it", "badge": "Storico targa / VIN"}
+    ]
+  }
+}
