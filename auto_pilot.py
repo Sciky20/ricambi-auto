@@ -8,6 +8,11 @@ import requests
 
 DB_FILE = "database.json"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+TARGET_NUOVI_PER_RUN = 10   # nuovi veicoli da aggiungere a ogni esecuzione automatica
+BATCH_SIZE = 5              # veicoli richiesti per singola chiamata
+MAX_TENTATIVI = 8           # limite chiamate per run (evita loop infiniti)
+# Ricambi con codici OEM/aftermarket reali richiesti per ogni nuovo veicolo
+CAMPI_RICAMBI = ("filtro_olio", "filtro_aria", "filtro_abitacolo", "pastiglie_freno")
 
 # Lunghezze standard DIN (in mm) con tolleranza per evitare errori AI
 DIN_LENGTH_RANGES = {
@@ -115,6 +120,11 @@ def validate_technical_specs(item):
         if not isinstance(item[k], str) or len(item[k].strip()) < 2:
             return False, f"Campo vuoto o non valido: {k}"
 
+    for k in CAMPI_RICAMBI:
+        val = item.get(k)
+        if not isinstance(val, str) or len(val.strip()) < 4 or not re.search(r"\d", val):
+            return False, f"Codice ricambio mancante o privo di codice: {k}"
+
     din_str = item["codice_batteria_din"].strip()
     dim_str = item["dimensioni_batteria_mm"].strip()
     tires_str = item["misure_pneumatici"].strip()
@@ -176,15 +186,16 @@ def fetch_batch(existing_names, candidate_models, focus_hint):
         return []
     prompt = f"""
     Sei un ingegnere automobilistico e ricambista italiano.
-    Genera esattamente 6 NUOVI veicoli ({focus_hint}) molto diffusi in Italia NON presenti e NON varianti di questo elenco:
+    Genera esattamente {BATCH_SIZE} NUOVI veicoli ({focus_hint}) molto diffusi in Italia NON presenti e NON varianti di questo elenco:
     {', '.join(existing_names[-150:])}
 
     REGOLE TASSATIVE:
     - Scegli modelli e generazioni chiaramente distinti da quelli già in elenco (evita duplicati con nomi diversi).
     - Rispetta le misure reali DIN: L1 = 207x175x190 mm, L2 = 242x175x190 mm, L3 = 278x175x190 mm, L4 = 315x175x190 mm, L5 = 353x175x190 mm.
+    - Per ogni veicolo indica codici OEM o aftermarket REALI e verificabili (es. Mann-Filter, Bosch, Mahle, Brembo, Ferodo) per filtro olio, filtro aria, filtro abitacolo e pastiglie freno anteriori nei campi dedicati. Se non conosci il codice reale con certezza, scegli un altro modello: non inventare codici.
     - Indica sempre "(Polo DX)" oppure "(Polo SX)" nelle dimensioni batteria.
     - Nelle categorie usa solo una di queste: "Auto Utilitarie e Citycar", "Auto Berline e Compatte", "SUV e Crossover", "Auto Ibride e Citycar", "Moto e Scooter".
-    - Restituisci SOLO un array JSON valido di 6 oggetti con queste chiavi esatte:
+    - Restituisci SOLO un array JSON valido di {BATCH_SIZE} oggetti con queste chiavi esatte:
     [
       {{
         "id": "slug-marca-modello",
@@ -197,6 +208,10 @@ def fetch_batch(existing_names, candidate_models, focus_hint):
         "spazzole_tergicristallo": "600 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab)",
         "misure_pneumatici": "195/55 R16, 205/45 R17",
         "lampadine_fari": "H7 Anabbagliante",
+        "filtro_olio": "Mann-Filter HU 711/51 x / OEM 1109.AY",
+        "filtro_aria": "Mann-Filter C 25 114 / OEM 1444.TV",
+        "filtro_abitacolo": "Mann-Filter CUK 2243 / OEM 6447.XF",
+        "pastiglie_freno": "Brembo P 61 068 anteriori / OEM 77364213",
         "avviso_compatibilita": "Avviso tecnico specifico su Start&Stop, codifica BMS o catene 7 mm.",
         "fascia_prezzo_batteria": "€90 - €145",
         "fascia_prezzo_tergi": "€20 - €32",
@@ -254,12 +269,18 @@ def main():
     skipped_dup = 0
     skipped_invalid = 0
 
-    for hint in [
+    hints = [
         "auto utilitarie, berline e SUV venduti in Italia tra il 2012 e il 2026",
-        "auto ibride, crossover, station wagon e moto o scooter molto diffusi in Italia"
-    ]:
+        "auto ibride, crossover, station wagon e moto o scooter molto diffusi in Italia",
+    ]
+    tentativi = 0
+    while added < TARGET_NUOVI_PER_RUN and tentativi < MAX_TENTATIVI and models:
+        hint = hints[tentativi % len(hints)]
+        tentativi += 1
         batch = fetch_batch(existing_names, models, hint)
         for item in batch:
+            if added >= TARGET_NUOVI_PER_RUN:
+                break
             is_valid, reason_val = validate_technical_specs(item)
             if not is_valid:
                 skipped_invalid += 1
@@ -288,12 +309,17 @@ def main():
             added += 1
         time.sleep(3.5)
 
+    if not GEMINI_API_KEY:
+        print("[AutoPilot] GEMINI_API_KEY assente: nessun nuovo veicolo generato.")
+    elif added < TARGET_NUOVI_PER_RUN:
+        print(f"[AutoPilot] Attenzione: aggiunti {added}/{TARGET_NUOVI_PER_RUN} dopo {tentativi} chiamate.")
+
     if added > 0:
         with open(DB_FILE, "w", encoding="utf-8") as f:
             json.dump(db, f, ensure_ascii=False, indent=2)
 
     print(
-        f"[AutoPilot v3.0] Aggiunti: {added} | Doppioni bloccati: {skipped_dup} | "
+        f"[AutoPilot v3.1] Aggiunti: {added} | Doppioni bloccati: {skipped_dup} | "
         f"Errori tecnici scartati: {skipped_invalid} | Totale catalogo: {len(db)}."
     )
 
