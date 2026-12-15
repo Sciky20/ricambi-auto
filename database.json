@@ -498,5 +498,653 @@
         "text": "Gira la chiave su ON, controlla che la strumentazione si accenda senza cali di luminosità e avvia il motore per verificare la ricarica del regolatore."
       }
     ]
+  },
+  {
+    "id": "citroen-c3-iii-1-2-puretech",
+    "marca": "Citroën",
+    "modello": "C3 III 1.2 PureTech 82 CV (2016-2024)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L2 50Ah 480A",
+    "codice_oem": "9812683980",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 380 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "185/65 R15, 205/55 R16",
+    "lampadine_fari": "H1 Anabbagliante / H7 Abbagliante",
+    "filtro_olio": "Mann-Filter HU 712/8 x / OEM 9818914980",
+    "filtro_aria": "Mann-Filter C 27 029 / OEM 9803140580",
+    "filtro_abitacolo": "Mann-Filter CU 24 005 / OEM 1610715880",
+    "pastiglie_freno": "Brembo P 61 106 anteriori / OEM 1612497680",
+    "avviso_compatibilita": "Verificare lo stato della cinghia di distribuzione a bagno d'olio durante il tagliando periodico.",
+    "fascia_prezzo_batteria": "€80 - €130",
+    "fascia_prezzo_tergi": "€18 - €30",
+    "fascia_prezzo_catene": "€40 - €80",
+    "nota_tecnica_ai": "Su Citroën C3 III 1.2 PureTech 82 CV la batteria di riferimento è il modello L2 50Ah 480A (codice OEM 9812683980) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 380 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Citroën C3 III 1.2 PureTech 82 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Citroën C3 III 1.2 PureTech 82 CV?",
+        "a": "Il riferimento tecnico è L2 50Ah 480A (codice OEM 9812683980) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Citroën C3 III 1.2 PureTech 82 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Citroën C3 III 1.2 PureTech 82 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 380 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 185/65 R15, 205/55 R16."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Citroën C3 III 1.2 PureTech 82 CV la sigla L2 50Ah 480A, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Citroën C3 III 1.2 PureTech 82 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Citroën C3 III 1.2 PureTech 82 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "peugeot-2008-i-1-6-bluehdi",
+    "marca": "Peugeot",
+    "modello": "2008 I 1.6 BlueHDi 100 CV (2015-2019)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A EFB (Start&Stop)",
+    "codice_oem": "9812684280",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "195/60 R16, 205/50 R17",
+    "lampadine_fari": "H7 Anabbagliante / H1 Abbagliante",
+    "filtro_olio": "Mann-Filter HU 711/51 x / OEM 9811898780",
+    "filtro_aria": "Mann-Filter C 15 005 / OEM 9807535480",
+    "filtro_abitacolo": "Mann-Filter CUK 29 003 / OEM 1610716180",
+    "pastiglie_freno": "Brembo P 61 113 anteriori / OEM 1617267180",
+    "avviso_compatibilita": "Richiede rabbocco periodico dell'additivo AdBlue e azzeramento contatore service tramite diagnosi.",
+    "fascia_prezzo_batteria": "€110 - €170",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€45 - €85",
+    "nota_tecnica_ai": "Su Peugeot 2008 I 1.6 BlueHDi 100 CV la batteria di riferimento è il modello L3 70Ah 720A EFB (codice OEM 9812684280) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Peugeot 2008 I 1.6 BlueHDi 100 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Peugeot 2008 I 1.6 BlueHDi 100 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A EFB (codice OEM 9812684280) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Peugeot 2008 I 1.6 BlueHDi 100 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Peugeot 2008 I 1.6 BlueHDi 100 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 195/60 R16, 205/50 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Peugeot 2008 I 1.6 BlueHDi 100 CV la sigla L3 70Ah 720A EFB, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Peugeot 2008 I 1.6 BlueHDi 100 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Peugeot 2008 I 1.6 BlueHDi 100 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-t-roc-1-5-tsi",
+    "marca": "Volkswagen",
+    "modello": "T-Roc 1.5 TSI ACT 150 CV (2017-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 700A EFB (Start&Stop)",
+    "codice_oem": "000915105DB",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Specifico Bayonet)",
+    "misure_pneumatici": "215/60 R16, 215/50 R17, 215/50 R18",
+    "lampadine_fari": "LED integrati (Fari alogeni opzionali H7)",
+    "filtro_olio": "Mann-Filter W 712/95 / OEM 04E115561H",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 04E129620D",
+    "filtro_abitacolo": "Mann-Filter FP 26 010 (HEPA) / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 150 anteriori / OEM 5Q0698151D",
+    "avviso_compatibilita": "Sostituzione batteria richiede codifica BMS (Battery Management System) obbligatoria via OBD.",
+    "fascia_prezzo_batteria": "€120 - €185",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Volkswagen T-Roc 1.5 TSI ACT 150 CV la batteria di riferimento è il modello L3 70Ah 700A EFB (codice OEM 000915105DB) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Specifico Bayonet)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Volkswagen T-Roc 1.5 TSI ACT 150 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Volkswagen T-Roc 1.5 TSI ACT 150 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 700A EFB (codice OEM 000915105DB) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Volkswagen T-Roc 1.5 TSI ACT 150 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Volkswagen T-Roc 1.5 TSI ACT 150 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Specifico Bayonet). Pneumatici omologati a libretto: 215/60 R16, 215/50 R17, 215/50 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Volkswagen T-Roc 1.5 TSI ACT 150 CV la sigla L3 70Ah 700A EFB, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Volkswagen T-Roc 1.5 TSI ACT 150 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Volkswagen T-Roc 1.5 TSI ACT 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "hyundai-tucson-iv-1-6-crdi-hybrid",
+    "marca": "Hyundai",
+    "modello": "Tucson IV 1.6 CRDi Mild Hybrid 48V (2020-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 760A AGM (Start&Stop)",
+    "codice_oem": "37110-C7100",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Aero Clip)",
+    "misure_pneumatici": "215/65 R17, 235/55 R18, 235/50 R19",
+    "lampadine_fari": "Full LED anteriori di serie",
+    "filtro_olio": "Mann-Filter HU 7045 z / OEM 26320-2F000",
+    "filtro_aria": "Mann-Filter C 26 041 / OEM 28113-N9100",
+    "filtro_abitacolo": "Mann-Filter CUK 23 036 / OEM 97133-CW000",
+    "pastiglie_freno": "Brembo P 30 085 anteriori / OEM 58101-N7A10",
+    "avviso_compatibilita": "Impianto elettrico a 48V: non scollegare la batteria ausiliaria senza prima seguire la procedura di sicurezza del manuale officina.",
+    "fascia_prezzo_batteria": "€140 - €220",
+    "fascia_prezzo_tergi": "€25 - €42",
+    "fascia_prezzo_catene": "€55 - €110",
+    "nota_tecnica_ai": "Su Hyundai Tucson IV 1.6 CRDi Mild Hybrid 48V la batteria di riferimento è il modello L3 70Ah 760A AGM (codice OEM 37110-C7100) con dimensioni 278 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Aero Clip)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Hyundai Tucson IV 1.6 CRDi Mild Hybrid 48V.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Hyundai Tucson IV 1.6 CRDi Mild Hybrid 48V?",
+        "a": "Il riferimento tecnico è L3 70Ah 760A AGM (codice OEM 37110-C7100) con ingombro 278 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Hyundai Tucson IV 1.6 CRDi Mild Hybrid 48V?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Hyundai Tucson IV 1.6 CRDi Mild Hybrid 48V?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Aero Clip). Pneumatici omologati a libretto: 215/65 R17, 235/55 R18, 235/50 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Hyundai Tucson IV 1.6 CRDi Mild Hybrid 48V la sigla L3 70Ah 760A AGM, le dimensioni 278 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Hyundai Tucson IV 1.6 CRDi Mild Hybrid 48V; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Hyundai Tucson IV 1.6 CRDi Mild Hybrid 48V; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "jeep-compass-ii-1-6-mjet",
+    "marca": "Jeep",
+    "modello": "Compass II 1.6 MultiJet 120 CV (2017-2024)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "52048474",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "550 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "215/65 R16, 225/60 R17, 235/45 R19",
+    "lampadine_fari": "H7 Anabbagliante / H15 DRL/Abbagliante",
+    "filtro_olio": "Mann-Filter HU 7010 z / OEM 46342127",
+    "filtro_aria": "Mann-Filter C 27 034 / OEM 52043685",
+    "filtro_abitacolo": "Mann-Filter CUK 25 007 / OEM 68295964AA",
+    "pastiglie_freno": "Brembo P 23 162 anteriori / OEM 68285513AA",
+    "avviso_compatibilita": "Perversioni nei cerchi da 19 pollici: verificare la catenabilità a libretto, spesso sono ammesse solo catene da 7 mm o calze omologate.",
+    "fascia_prezzo_batteria": "€130 - €195",
+    "fascia_prezzo_tergi": "€22 - €38",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Jeep Compass II 1.6 MultiJet 120 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 52048474) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (550 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Jeep Compass II 1.6 MultiJet 120 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Jeep Compass II 1.6 MultiJet 120 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 52048474) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Jeep Compass II 1.6 MultiJet 120 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Jeep Compass II 1.6 MultiJet 120 CV?",
+        "a": "Spazzole: 550 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 215/65 R16, 225/60 R17, 235/45 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Jeep Compass II 1.6 MultiJet 120 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Jeep Compass II 1.6 MultiJet 120 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Jeep Compass II 1.6 MultiJet 120 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "toyota-aygo-x-1-0-vvt-i",
+    "marca": "Toyota",
+    "modello": "Aygo X 1.0 VVT-i (2022-2026)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L1 44Ah 440A (Polo DX)",
+    "codice_oem": "28800-0Y060",
+    "dimensioni_batteria_mm": "207 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 350 mm Passeggero",
+    "misure_pneumatici": "175/65 R15, 175/60 R18",
+    "lampadine_fari": "H4 Anabbagliante/Abbagliante (Full LED su versioni superiori)",
+    "filtro_olio": "Mann-Filter W 68/3 / OEM 04152-40060",
+    "filtro_aria": "Mann-Filter C 21 004 / OEM 17801-BZ100",
+    "filtro_abitacolo": "Mann-Filter CU 19 019 / OEM 87139-0Y040",
+    "pastiglie_freno": "Brembo P 83 158 anteriori / OEM 04465-0Y050",
+    "avviso_compatibilita": "Verificare il tipo di terminale delle spazzole tergicristallo anteriori.",
+    "fascia_prezzo_batteria": "€70 - €110",
+    "fascia_prezzo_tergi": "€18 - €28",
+    "fascia_prezzo_catene": "€40 - €75",
+    "nota_tecnica_ai": "Su Toyota Aygo X 1.0 VVT-i la batteria di riferimento è il modello L1 44Ah 440A (codice OEM 28800-0Y060) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 350 mm Passeggero) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Toyota Aygo X 1.0 VVT-i.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Toyota Aygo X 1.0 VVT-i?",
+        "a": "Il riferimento tecnico è L1 44Ah 440A (codice OEM 28800-0Y060) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Toyota Aygo X 1.0 VVT-i?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Toyota Aygo X 1.0 VVT-i?",
+        "a": "Spazzole: 650 mm Lato Guida + 350 mm Passeggero. Pneumatici omologati a libretto: 175/65 R15, 175/60 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Toyota Aygo X 1.0 VVT-i la sigla L1 44Ah 440A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Toyota Aygo X 1.0 VVT-i; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Toyota Aygo X 1.0 VVT-i; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "nissan-qashqai-iii-1-3-dig-t",
+    "marca": "Nissan",
+    "modello": "Qashqai III 1.3 DiG-T Mild Hybrid (2021-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A EFB (Polo DX)",
+    "codice_oem": "KE241-70S00-EF",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 425 mm Passeggero",
+    "misure_pneumatici": "215/65 R17, 235/50 R19, 235/45 R20",
+    "lampadine_fari": "Full LED integrati",
+    "filtro_olio": "Mann-Filter W 610/9 / OEM 15208-9F60A",
+    "filtro_aria": "Mann-Filter C 25 040 / OEM 16546-6RA0A",
+    "filtro_abitacolo": "Mann-Filter FP 25 012 / OEM 27277-6RR0A",
+    "pastiglie_freno": "Brembo P 56 104 anteriori / OEM D1060-6RA0A",
+    "avviso_compatibilita": "Batteria specifica EFB obbligatoria per sistemi Start&Stop e Mild Hybrid.",
+    "fascia_prezzo_batteria": "€110 - €170",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su Nissan Qashqai III 1.3 DiG-T Mild Hybrid la batteria di riferimento è il modello L3 70Ah 720A EFB (codice OEM KE241-70S00-EF) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 425 mm Passeggero) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Nissan Qashqai III 1.3 DiG-T Mild Hybrid.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Nissan Qashqai III 1.3 DiG-T Mild Hybrid?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A EFB (codice OEM KE241-70S00-EF) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Nissan Qashqai III 1.3 DiG-T Mild Hybrid?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Nissan Qashqai III 1.3 DiG-T Mild Hybrid?",
+        "a": "Spazzole: 650 mm Lato Guida + 425 mm Passeggero. Pneumatici omologati a libretto: 215/65 R17, 235/50 R19, 235/45 R20."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Nissan Qashqai III 1.3 DiG-T Mild Hybrid la sigla L3 70Ah 720A EFB, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Nissan Qashqai III 1.3 DiG-T Mild Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Nissan Qashqai III 1.3 DiG-T Mild Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "skoda-octavia-iv-wagon-2-0-tdi",
+    "marca": "Škoda",
+    "modello": "Octavia Wagon IV 2.0 TDI (2020-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 760A AGM (Polo DX)",
+    "codice_oem": "000915105CE",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 480 mm Passeggero",
+    "misure_pneumatici": "205/60 R16, 225/45 R18, 225/40 R19",
+    "lampadine_fari": "H7 (su versioni base) / LED Matrix",
+    "filtro_olio": "Mann-Filter HU 7020 z / OEM 0L9 115 562",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 5Q0 129 620 D",
+    "filtro_abitacolo": "Mann-Filter CUK 26 021 / OEM 5Q0 819 653",
+    "pastiglie_freno": "Brembo P 85 150 anteriori / OEM 5Q0 698 151 AG",
+    "avviso_compatibilita": "Sostituzione batteria richiede codifica centralina Gateway (BMS).",
+    "fascia_prezzo_batteria": "€130 - €210",
+    "fascia_prezzo_tergi": "€22 - €38",
+    "fascia_prezzo_catene": "€65 - €120",
+    "nota_tecnica_ai": "Su Škoda Octavia Wagon IV 2.0 TDI la batteria di riferimento è il modello L3 70Ah 760A AGM (codice OEM 000915105CE) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 480 mm Passeggero) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Škoda Octavia Wagon IV 2.0 TDI.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Škoda Octavia Wagon IV 2.0 TDI?",
+        "a": "Il riferimento tecnico è L3 70Ah 760A AGM (codice OEM 000915105CE) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Škoda Octavia Wagon IV 2.0 TDI?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Škoda Octavia Wagon IV 2.0 TDI?",
+        "a": "Spazzole: 650 mm Lato Guida + 480 mm Passeggero. Pneumatici omologati a libretto: 205/60 R16, 225/45 R18, 225/40 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Škoda Octavia Wagon IV 2.0 TDI la sigla L3 70Ah 760A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Škoda Octavia Wagon IV 2.0 TDI; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Škoda Octavia Wagon IV 2.0 TDI; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "hyundai-i20-iii-1-0-t-gdi-hybrid",
+    "marca": "Hyundai",
+    "modello": "i20 III 1.0 T-GDi 48V Hybrid (2020-2026)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L2 60Ah 540A EFB (Polo DX)",
+    "codice_oem": "37110-C7100",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "550 mm Lato Guida + 400 mm Passeggero",
+    "misure_pneumatici": "185/65 R15, 195/55 R16, 215/45 R17",
+    "lampadine_fari": "H7 Anabbagliante",
+    "filtro_olio": "Mann-Filter HU 711/6 z / OEM 26320-2F100",
+    "filtro_aria": "Mann-Filter C 24 030 / OEM 28113-Q0100",
+    "filtro_abitacolo": "Mann-Filter CU 23 034 / OEM 97133-Q2000",
+    "pastiglie_freno": "Brembo P 30 081 anteriori / OEM 58101-C8A70",
+    "avviso_compatibilita": "Presenza di impianto Mild Hybrid a 48V nel vano bagagli, scollegare la batteria 12V prima di interventi elettrici.",
+    "fascia_prezzo_batteria": "€95 - €150",
+    "fascia_prezzo_tergi": "€20 - €35",
+    "fascia_prezzo_catene": "€45 - €85",
+    "nota_tecnica_ai": "Su Hyundai i20 III 1.0 T-GDi 48V Hybrid la batteria di riferimento è il modello L2 60Ah 540A EFB (codice OEM 37110-C7100) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (550 mm Lato Guida + 400 mm Passeggero) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Hyundai i20 III 1.0 T-GDi 48V Hybrid.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Hyundai i20 III 1.0 T-GDi 48V Hybrid?",
+        "a": "Il riferimento tecnico è L2 60Ah 540A EFB (codice OEM 37110-C7100) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Hyundai i20 III 1.0 T-GDi 48V Hybrid?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Hyundai i20 III 1.0 T-GDi 48V Hybrid?",
+        "a": "Spazzole: 550 mm Lato Guida + 400 mm Passeggero. Pneumatici omologati a libretto: 185/65 R15, 195/55 R16, 215/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Hyundai i20 III 1.0 T-GDi 48V Hybrid la sigla L2 60Ah 540A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Hyundai i20 III 1.0 T-GDi 48V Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Hyundai i20 III 1.0 T-GDi 48V Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "opel-corsa-f-1-2-puretech",
+    "marca": "Opel",
+    "modello": "Corsa F 1.2 PureTech 75 CV (2019-2026)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "9814524180",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "195/55 R16, 205/45 R17",
+    "lampadine_fari": "LED integrati / H7 per versioni base",
+    "filtro_olio": "Mann-Filter HU 711/51 x / OEM 9818914980",
+    "filtro_aria": "Mann-Filter C 14 007 / OEM 9819031180",
+    "filtro_abitacolo": "Mann-Filter FP 24 005 / OEM 9807752180",
+    "pastiglie_freno": "Brembo P 61 114 anteriori / OEM 1619725580",
+    "avviso_compatibilita": "Richiede batteria EFB o AGM per il corretto funzionamento del sistema Start&Stop e reset del BMS.",
+    "fascia_prezzo_batteria": "€95 - €150",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€50 - €90",
+    "nota_tecnica_ai": "Su Opel Corsa F 1.2 PureTech 75 CV la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 9814524180) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Opel Corsa F 1.2 PureTech 75 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Opel Corsa F 1.2 PureTech 75 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 9814524180) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Opel Corsa F 1.2 PureTech 75 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Opel Corsa F 1.2 PureTech 75 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 195/55 R16, 205/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Opel Corsa F 1.2 PureTech 75 CV la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Opel Corsa F 1.2 PureTech 75 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Opel Corsa F 1.2 PureTech 75 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "peugeot-3008-ii-1-5-bluehdi",
+    "marca": "Peugeot",
+    "modello": "3008 II 1.5 BlueHDi 130 CV (2018-2024)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 760A AGM (Start&Stop)",
+    "codice_oem": "9814524280",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "750 mm Lato Guida + 400 mm Passeggero (Attacco Special)",
+    "misure_pneumatici": "215/65 R17, 225/55 R18, 205/55 R19",
+    "lampadine_fari": "Full LED / H7 abbaglianti",
+    "filtro_olio": "Mann-Filter HU 712/11 x / OEM 9810148780",
+    "filtro_aria": "Mann-Filter C 19 036 / OEM 9815049580",
+    "filtro_abitacolo": "Mann-Filter FP 34 004 / OEM 9807752080",
+    "pastiglie_freno": "Brembo P 61 108 anteriori / OEM 1617277880",
+    "avviso_compatibilita": "Sostituzione batteria obbligatoriamente con tecnologia AGM e ricalibrazione sensore IBS.",
+    "fascia_prezzo_batteria": "€130 - €210",
+    "fascia_prezzo_tergi": "€30 - €48",
+    "fascia_prezzo_catene": "€70 - €120",
+    "nota_tecnica_ai": "Su Peugeot 3008 II 1.5 BlueHDi 130 CV la batteria di riferimento è il modello L3 70Ah 760A AGM (codice OEM 9814524280) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (750 mm Lato Guida + 400 mm Passeggero (Attacco Special)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Peugeot 3008 II 1.5 BlueHDi 130 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Peugeot 3008 II 1.5 BlueHDi 130 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 760A AGM (codice OEM 9814524280) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Peugeot 3008 II 1.5 BlueHDi 130 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Peugeot 3008 II 1.5 BlueHDi 130 CV?",
+        "a": "Spazzole: 750 mm Lato Guida + 400 mm Passeggero (Attacco Special). Pneumatici omologati a libretto: 215/65 R17, 225/55 R18, 205/55 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Peugeot 3008 II 1.5 BlueHDi 130 CV la sigla L3 70Ah 760A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Peugeot 3008 II 1.5 BlueHDi 130 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Peugeot 3008 II 1.5 BlueHDi 130 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "audi-a3-sportback-8y-35-tfsi",
+    "marca": "Audi",
+    "modello": "A3 Sportback (8Y) 35 TFSI MHEV 150 CV (2020-2026)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 420A DIN / AGM (Mild Hybrid)",
+    "codice_oem": "000915105CC",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Top Lock)",
+    "misure_pneumatici": "205/55 R16, 225/45 R17, 225/40 R18",
+    "lampadine_fari": "LED / Matrix LED",
+    "filtro_olio": "Mann-Filter W 712/95 / OEM 06L115562B",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 5Q0129620E",
+    "filtro_abitacolo": "Mann-Filter CUK 26 008 / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 150 anteriori / OEM 5WA698151",
+    "avviso_compatibilita": "Sistema Mild Hybrid a 48V con batteria servizi ausiliaria nel vano bagagli. Verificare sempre le specifiche AGM.",
+    "fascia_prezzo_batteria": "€140 - €220",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su Audi A3 Sportback 35 TFSI MHEV 150 CV la batteria di riferimento è il modello L3 70Ah 420A DIN (codice OEM 000915105CC) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Top Lock)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Audi A3 Sportback 35 TFSI MHEV 150 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Audi A3 Sportback 35 TFSI MHEV 150 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 420A DIN (codice OEM 000915105CC) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Audi A3 Sportback 35 TFSI MHEV 150 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Audi A3 Sportback 35 TFSI MHEV 150 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Top Lock). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17, 225/40 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Audi A3 Sportback 35 TFSI MHEV 150 CV la sigla L3 70Ah 420A DIN, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Audi A3 Sportback 35 TFSI MHEV 150 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Audi A3 Sportback 35 TFSI MHEV 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   }
 ]

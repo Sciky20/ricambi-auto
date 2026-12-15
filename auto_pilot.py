@@ -167,7 +167,7 @@ def validate_technical_specs(item):
 
 
 def discover_models():
-    preferred = ["models/gemini-flash-latest", "models/gemini-2.5-flash", "models/gemini-2.0-flash"]
+    preferred = ["models/gemini-flash-lite-latest", "models/gemini-2.5-flash", "models/gemini-2.0-flash"]
     if not GEMINI_API_KEY:
         return []
     url = "https" + "://generativelanguage.googleapis.com/v1beta/models"
