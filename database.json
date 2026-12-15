@@ -1146,5 +1146,653 @@
         "text": "Avvia Audi A3 Sportback 35 TFSI MHEV 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
       }
     ]
+  },
+  {
+    "id": "opel-mokka-b-1-2-turbo-2020-2026",
+    "marca": "Opel",
+    "modello": "Mokka B 1.2 Turbo 130 CV (2020-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "9812971280",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "215/60 R17, 215/55 R18",
+    "lampadine_fari": "LED Integrati",
+    "filtro_olio": "Mann-Filter HU 712/11 x / OEM 9818914980",
+    "filtro_aria": "Mann-Filter C 27 034 / OEM 9813897180",
+    "filtro_abitacolo": "Mann-Filter FP 29 005 / OEM 9820546980",
+    "pastiglie_freno": "Brembo P 61 123 anteriori / OEM 1638210380",
+    "avviso_compatibilita": "Richiede batteria AGM per sistemi Start&Stop evoluti e codifica BMS tramite diagnosi.",
+    "fascia_prezzo_batteria": "€120 - €190",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su Opel Mokka B 1.2 Turbo 130 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 9812971280) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Opel Mokka B 1.2 Turbo 130 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Opel Mokka B 1.2 Turbo 130 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 9812971280) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Opel Mokka B 1.2 Turbo 130 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Opel Mokka B 1.2 Turbo 130 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 215/60 R17, 215/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Opel Mokka B 1.2 Turbo 130 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Opel Mokka B 1.2 Turbo 130 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Opel Mokka B 1.2 Turbo 130 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "fiat-tipo-station-wagon-1-6-mjet-2016-2024",
+    "marca": "Fiat",
+    "modello": "Tipo Station Wagon 1.6 MultiJet 120 CV (2016-2024)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "52054252",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "205/55 R16, 225/45 R17",
+    "lampadine_fari": "H7 Anabbagliante / H7 Abbagliante",
+    "filtro_olio": "Mann-Filter HU 7010 z / OEM 55263625",
+    "filtro_aria": "Mann-Filter C 28 014 / OEM 51954311",
+    "filtro_abitacolo": "Mann-Filter CUK 25003 / OEM 77366607",
+    "pastiglie_freno": "Brembo P 23 154 anteriori / OEM 77367316",
+    "avviso_compatibilita": "Verificare la presenza del sensore IBS sul polo negativo della batteria per la gestione Start&Stop.",
+    "fascia_prezzo_batteria": "€115 - €180",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Fiat Tipo Station Wagon 1.6 MultiJet 120 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 52054252) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Fiat Tipo Station Wagon 1.6 MultiJet 120 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Fiat Tipo Station Wagon 1.6 MultiJet 120 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 52054252) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Fiat Tipo Station Wagon 1.6 MultiJet 120 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Fiat Tipo Station Wagon 1.6 MultiJet 120 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 380 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Fiat Tipo Station Wagon 1.6 MultiJet 120 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Fiat Tipo Station Wagon 1.6 MultiJet 120 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Fiat Tipo Station Wagon 1.6 MultiJet 120 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "alfa-romeo-tonale-1-5-hybrid-2022-2026",
+    "marca": "Alfa Romeo",
+    "modello": "Tonale 1.5 VGT Hybrid 160 CV (2022-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "50554670",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco Specifico)",
+    "misure_pneumatici": "215/60 R17, 235/50 R19, 235/40 R20",
+    "lampadine_fari": "Full LED Matrix",
+    "filtro_olio": "Mann-Filter HU 6013 z / OEM 55283256",
+    "filtro_aria": "Mann-Filter C 27 042 / OEM 52062410",
+    "filtro_abitacolo": "Mann-Filter FP 25 012 / OEM 50554215",
+    "pastiglie_freno": "Brembo P 23 189 anteriori / OEM 77368301",
+    "avviso_compatibilita": "Sistema mild hybrid a 48V con convertitore dedicato; disconnettere la batteria ausiliaria prima di interventi elettrici.",
+    "fascia_prezzo_batteria": "€130 - €210",
+    "fascia_prezzo_tergi": "€28 - €45",
+    "fascia_prezzo_catene": "€70 - €130",
+    "nota_tecnica_ai": "Su Alfa Romeo Tonale 1.5 VGT Hybrid 160 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 50554670) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco Specifico)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Alfa Romeo Tonale 1.5 VGT Hybrid 160 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Alfa Romeo Tonale 1.5 VGT Hybrid 160 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 50554670) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Alfa Romeo Tonale 1.5 VGT Hybrid 160 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Alfa Romeo Tonale 1.5 VGT Hybrid 160 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco Specifico). Pneumatici omologati a libretto: 215/60 R17, 235/50 R19, 235/40 R20."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Alfa Romeo Tonale 1.5 VGT Hybrid 160 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Alfa Romeo Tonale 1.5 VGT Hybrid 160 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Alfa Romeo Tonale 1.5 VGT Hybrid 160 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "renault-captur-ii-1-0-tce-2019-2026",
+    "marca": "Renault",
+    "modello": "Captur II 1.0 TCe 100 CV (2019-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "244109865R",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 380 mm Passeggero (Attacco Speciale Renault)",
+    "misure_pneumatici": "215/60 R17, 215/55 R18",
+    "lampadine_fari": "LED Pure Vision",
+    "filtro_olio": "Mann-Filter W 610/6 / OEM 152089599R",
+    "filtro_aria": "Mann-Filter C 27 030 / OEM 165464191R",
+    "filtro_abitacolo": "Mann-Filter CUK 23014 / OEM 272773539R",
+    "pastiglie_freno": "Brembo P 68 064 anteriori / OEM 410604818R",
+    "avviso_compatibilita": "Compatibile con catene da neve da 9 mm sui cerchi da 17 pollici.",
+    "fascia_prezzo_batteria": "€95 - €150",
+    "fascia_prezzo_tergi": "€24 - €38",
+    "fascia_prezzo_catene": "€45 - €90",
+    "nota_tecnica_ai": "Su Renault Captur II 1.0 TCe 100 CV la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 244109865R) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 380 mm Passeggero (Attacco Speciale Renault)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Renault Captur II 1.0 TCe 100 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Renault Captur II 1.0 TCe 100 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 244109865R) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Renault Captur II 1.0 TCe 100 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Renault Captur II 1.0 TCe 100 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 380 mm Passeggero (Attacco Speciale Renault). Pneumatici omologati a libretto: 215/60 R17, 215/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Renault Captur II 1.0 TCe 100 CV la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Renault Captur II 1.0 TCe 100 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Renault Captur II 1.0 TCe 100 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "ford-puma-mk2-1-0-ecoboost-hybrid-2019-2026",
+    "marca": "Ford",
+    "modello": "Puma Mk2 1.0 EcoBoost Hybrid 125 CV (2019-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "JU5Z10655A",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Bayonet)",
+    "misure_pneumatici": "215/55 R17, 215/50 R18",
+    "lampadine_fari": "Proiettori alogeni H7 / LED a seconda dell'allestimento",
+    "filtro_olio": "Mann-Filter W 7015 / OEM 2011956",
+    "filtro_aria": "Mann-Filter C 16 014 / OEM JX6Z9601A",
+    "filtro_abitacolo": "Mann-Filter FP 24 016 / OEM 2026040",
+    "pastiglie_freno": "Brembo P 24 219 anteriori / OEM 2331568",
+    "avviso_compatibilita": "Tecnologia Mild Hybrid EcoBoost Hybrid 48V; la sostituzione della batteria richiede il reset del modulo BMS tramite strumento diagnostico.",
+    "fascia_prezzo_batteria": "€125 - €195",
+    "fascia_prezzo_tergi": "€22 - €36",
+    "fascia_prezzo_catene": "€55 - €100",
+    "nota_tecnica_ai": "Su Ford Puma Mk2 1.0 EcoBoost Hybrid 125 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM JU5Z10655A) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Bayonet)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Ford Puma Mk2 1.0 EcoBoost Hybrid 125 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Ford Puma Mk2 1.0 EcoBoost Hybrid 125 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM JU5Z10655A) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Ford Puma Mk2 1.0 EcoBoost Hybrid 125 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Ford Puma Mk2 1.0 EcoBoost Hybrid 125 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Bayonet). Pneumatici omologati a libretto: 215/55 R17, 215/50 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Ford Puma Mk2 1.0 EcoBoost Hybrid 125 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Ford Puma Mk2 1.0 EcoBoost Hybrid 125 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Ford Puma Mk2 1.0 EcoBoost Hybrid 125 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "kia-sportage-crdi-hybrid",
+    "marca": "Kia",
+    "modello": "Sportage V 1.6 CRDi MHEV 136 CV (2021-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "37110-C5680",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Speciale)",
+    "misure_pneumatici": "235/55 R18, 235/50 R19",
+    "lampadine_fari": "LED Integrati",
+    "filtro_olio": "Mann-Filter HU 7020 z / OEM 26350-2U000",
+    "filtro_aria": "Mann-Filter C 26 045 / OEM 28113-R2100",
+    "filtro_abitacolo": "Mann-Filter FP 24 012 / OEM 97133-CW000",
+    "pastiglie_freno": "Brembo P 30 090 anteriori / OEM 58101-P3A70",
+    "avviso_compatibilita": "Richiede batteria AGM per sistema Mild Hybrid 48V e gestione IBS integrata.",
+    "fascia_prezzo_batteria": "€140 - €220",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€70 - €120",
+    "nota_tecnica_ai": "Su Kia Sportage V 1.6 CRDi MHEV 136 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 37110-C5680) con dimensioni 278 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Speciale)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Kia Sportage V 1.6 CRDi MHEV 136 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Kia Sportage V 1.6 CRDi MHEV 136 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 37110-C5680) con ingombro 278 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Kia Sportage V 1.6 CRDi MHEV 136 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Kia Sportage V 1.6 CRDi MHEV 136 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Speciale). Pneumatici omologati a libretto: 235/55 R18, 235/50 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Kia Sportage V 1.6 CRDi MHEV 136 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Kia Sportage V 1.6 CRDi MHEV 136 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Kia Sportage V 1.6 CRDi MHEV 136 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-tiguan-2-0-tdi",
+    "marca": "Volkswagen",
+    "modello": "Tiguan II 2.0 TDI 150 CV (2016-2024)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L4 70Ah 760A AGM (Start&Stop)",
+    "codice_oem": "000915105CC",
+    "dimensioni_batteria_mm": "315 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 550 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "215/65 R17, 235/55 R18",
+    "lampadine_fari": "H7 o Full LED",
+    "filtro_olio": "Mann-Filter HU 7025 z / OEM 03N115562",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 5Q0129620B",
+    "filtro_abitacolo": "Mann-Filter CUK 26 021 / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 137 anteriori / OEM 5Q0698151D",
+    "avviso_compatibilita": "Sostituzione batteria richiede codifica centralina Gateway con strumento diagnostico.",
+    "fascia_prezzo_batteria": "€150 - €240",
+    "fascia_prezzo_tergi": "€25 - €45",
+    "fascia_prezzo_catene": "€80 - €140",
+    "nota_tecnica_ai": "Su Volkswagen Tiguan II 2.0 TDI 150 CV la batteria di riferimento è il modello L4 70Ah 760A AGM (codice OEM 000915105CC) con dimensioni 315 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 550 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Volkswagen Tiguan II 2.0 TDI 150 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Volkswagen Tiguan II 2.0 TDI 150 CV?",
+        "a": "Il riferimento tecnico è L4 70Ah 760A AGM (codice OEM 000915105CC) con ingombro 315 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Volkswagen Tiguan II 2.0 TDI 150 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Volkswagen Tiguan II 2.0 TDI 150 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 550 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 215/65 R17, 235/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Volkswagen Tiguan II 2.0 TDI 150 CV la sigla L4 70Ah 760A AGM, le dimensioni 315 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Volkswagen Tiguan II 2.0 TDI 150 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Volkswagen Tiguan II 2.0 TDI 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "hyundai-tucson-full-hybrid",
+    "marca": "Hyundai",
+    "modello": "Tucson IV 1.6 T-GDI HEV 230 CV (2021-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 540A AGM",
+    "codice_oem": "37110-M4200",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero",
+    "misure_pneumatici": "215/65 R17, 235/50 R19",
+    "lampadine_fari": "LED",
+    "filtro_olio": "Mann-Filter HU 711/6 x / OEM 26320-2F010",
+    "filtro_aria": "Mann-Filter C 26 045 / OEM 28113-R2100",
+    "filtro_abitacolo": "Mann-Filter FP 24 012 / OEM 97133-CW000",
+    "pastiglie_freno": "Brembo P 30 090 anteriori / OEM 58101-P3A70",
+    "avviso_compatibilita": "La batteria servizi a 12V è integrata nel sistema ibrido bagagliaio/vano motore a seconda della produzione.",
+    "fascia_prezzo_batteria": "€120 - €190",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€70 - €120",
+    "nota_tecnica_ai": "Su Hyundai Tucson IV 1.6 T-GDI HEV 230 CV la batteria di riferimento è il modello L2 60Ah 540A AGM (codice OEM 37110-M4200) con dimensioni 242 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Hyundai Tucson IV 1.6 T-GDI HEV 230 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Hyundai Tucson IV 1.6 T-GDI HEV 230 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 540A AGM (codice OEM 37110-M4200) con ingombro 242 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Hyundai Tucson IV 1.6 T-GDI HEV 230 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Hyundai Tucson IV 1.6 T-GDI HEV 230 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero. Pneumatici omologati a libretto: 215/65 R17, 235/50 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Hyundai Tucson IV 1.6 T-GDI HEV 230 CV la sigla L2 60Ah 540A AGM, le dimensioni 242 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Hyundai Tucson IV 1.6 T-GDI HEV 230 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Hyundai Tucson IV 1.6 T-GDI HEV 230 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "citroen-c4-cactus-1-6-bluehdi-100",
+    "marca": "Citroën",
+    "modello": "C4 Cactus 1.6 BlueHDi 100 CV (2014-2018)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "9812959880",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Speciale)",
+    "misure_pneumatici": "205/55 R16, 205/50 R17",
+    "lampadine_fari": "H7 Anabbagliante",
+    "filtro_olio": "Mann-Filter HU 711/51 x / OEM 1109.CK",
+    "filtro_aria": "Mann-Filter C 27 024 / OEM 9801426480",
+    "filtro_abitacolo": "Mann-Filter FP 2440 / OEM 6479.75",
+    "pastiglie_freno": "Brembo P 61 103 anteriori / OEM 1612497680",
+    "avviso_compatibilita": "Richiede inizializzazione del sistema di carica e reset BMS in centralina dopo la sostituzione della batteria EFB.",
+    "fascia_prezzo_batteria": "€95 - €150",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€50 - €90",
+    "nota_tecnica_ai": "Su Citroën C4 Cactus 1.6 BlueHDi 100 CV la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 9812959880) con dimensioni 242 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Speciale)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Citroën C4 Cactus 1.6 BlueHDi 100 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Citroën C4 Cactus 1.6 BlueHDi 100 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 9812959880) con ingombro 242 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Citroën C4 Cactus 1.6 BlueHDi 100 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Citroën C4 Cactus 1.6 BlueHDi 100 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Speciale). Pneumatici omologati a libretto: 205/55 R16, 205/50 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Citroën C4 Cactus 1.6 BlueHDi 100 CV la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Citroën C4 Cactus 1.6 BlueHDi 100 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Citroën C4 Cactus 1.6 BlueHDi 100 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "alfa-romeo-giulietta-1-6-jtdm-120",
+    "marca": "Alfa Romeo",
+    "modello": "Giulietta 1.6 JTDm-2 120 CV (2010-2020)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 720A EFB (Start&Stop)",
+    "codice_oem": "51832155",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Bajonet)",
+    "misure_pneumatici": "205/55 R16, 225/45 R17, 225/40 R18",
+    "lampadine_fari": "H7 Anabbagliante",
+    "filtro_olio": "Mann-Filter HU 932/2 x / OEM 71773193",
+    "filtro_aria": "Mann-Filter C 28 012 / OEM 51806307",
+    "filtro_abitacolo": "Mann-Filter CUK 2235 / OEM 77366065",
+    "pastiglie_freno": "Brembo P 23 118 anteriori / OEM 77362339",
+    "avviso_compatibilita": "Verificare lo spazio sul duomo ammortizzatore anteriore: montare esclusivamente catene da neve a ingombro ridotto di 7 mm.",
+    "fascia_prezzo_batteria": "€110 - €170",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€55 - €95",
+    "nota_tecnica_ai": "Su Alfa Romeo Giulietta 1.6 JTDm-2 120 CV la batteria di riferimento è il modello L3 70Ah 720A EFB (codice OEM 51832155) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Bajonet)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Alfa Romeo Giulietta 1.6 JTDm-2 120 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Alfa Romeo Giulietta 1.6 JTDm-2 120 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A EFB (codice OEM 51832155) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Alfa Romeo Giulietta 1.6 JTDm-2 120 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Alfa Romeo Giulietta 1.6 JTDm-2 120 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Bajonet). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17, 225/40 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Alfa Romeo Giulietta 1.6 JTDm-2 120 CV la sigla L3 70Ah 720A EFB, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Alfa Romeo Giulietta 1.6 JTDm-2 120 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Alfa Romeo Giulietta 1.6 JTDm-2 120 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "nissan-micra-k14-0-9-ig-t",
+    "marca": "Nissan",
+    "modello": "Micra (K14) 0.9 IG-T 90 CV (2017-2020)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L1 50Ah 480A",
+    "codice_oem": "KE241-55S00-NY",
+    "dimensioni_batteria_mm": "207 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "550 mm Lato Guida + 350 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "195/55 R16, 205/45 R17",
+    "lampadine_fari": "H4 Bi-alogeno",
+    "filtro_olio": "Mann-Filter W 610/6 / OEM 15208-95F0A",
+    "filtro_aria": "Mann-Filter C 16 014 / OEM 16546-5RB0A",
+    "filtro_abitacolo": "Mann-Filter CU 21 004 / OEM 27277-5RB0A",
+    "pastiglie_freno": "Brembo P 56 096 anteriori / OEM D1060-5RB0A",
+    "avviso_compatibilita": "Predisposta con sistema di disinserimento automatico luci; controllare la corretta polarità dei morsetti batteria.",
+    "fascia_prezzo_batteria": "€75 - €120",
+    "fascia_prezzo_tergi": "€18 - €30",
+    "fascia_prezzo_catene": "€45 - €85",
+    "nota_tecnica_ai": "Su Nissan Micra 0.9 IG-T 90 CV la batteria di riferimento è il modello L1 50Ah 480A (codice OEM KE241-55S00-NY) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (550 mm Lato Guida + 350 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Nissan Micra 0.9 IG-T 90 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Nissan Micra 0.9 IG-T 90 CV?",
+        "a": "Il riferimento tecnico è L1 50Ah 480A (codice OEM KE241-55S00-NY) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Nissan Micra 0.9 IG-T 90 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Nissan Micra 0.9 IG-T 90 CV?",
+        "a": "Spazzole: 550 mm Lato Guida + 350 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 195/55 R16, 205/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Nissan Micra 0.9 IG-T 90 CV la sigla L1 50Ah 480A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Nissan Micra 0.9 IG-T 90 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Nissan Micra 0.9 IG-T 90 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "suzuki-vitara-1-4-boosterjet-hybrid",
+    "marca": "Suzuki",
+    "modello": "Vitara 1.4 BoosterJet Hybrid 129 CV (2020-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "33610-61M10",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "215/60 R16, 215/55 R17",
+    "lampadine_fari": "LED integrati / H7 per versioni base",
+    "filtro_olio": "Mann-Filter HU 6005 z / OEM 16510-82703",
+    "filtro_aria": "Mann-Filter C 22 030 / OEM 13780-61M00",
+    "filtro_abitacolo": "Mann-Filter FP 1919 / OEM 95861-68P00",
+    "pastiglie_freno": "Brembo P 79 036 anteriori / OEM 55810-61M00",
+    "avviso_compatibilita": "Presenza di impianto mild-hybrid a 48V: non scollegare la batteria principale senza prima aver disattivato l'interruttore di sicurezza dell'inverter.",
+    "fascia_prezzo_batteria": "€100 - €160",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€50 - €90",
+    "nota_tecnica_ai": "Su Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 33610-61M10) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 33610-61M10) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 215/60 R16, 215/55 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   }
 ]
