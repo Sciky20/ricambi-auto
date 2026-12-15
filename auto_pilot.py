@@ -11,10 +11,10 @@ import requests
 
 DB_FILE = "database.json"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
-TARGET_NUOVI_PER_RUN = 10   # nuovi veicoli da aggiungere a ogni esecuzione automatica
+TARGET_NUOVI_PER_RUN = 12   # nuovi veicoli da aggiungere a ogni esecuzione automatica
 BATCH_SIZE = 5              # veicoli richiesti per singola chiamata
 NET_RETRIES = 3             # tentativi per modello in caso di errore di rete/JSON
-MAX_TENTATIVI = 8           # limite chiamate per run (evita loop infiniti)
+MAX_TENTATIVI = 8           # limite chiamate per run (evita loop infiniti; ~1 chiamata ogni 3.5s, ben sotto il limite free)
 # Ricambi con codici OEM/aftermarket reali richiesti per ogni nuovo veicolo
 CAMPI_RICAMBI = ("filtro_olio", "filtro_aria", "filtro_abitacolo", "pastiglie_freno")
 
@@ -232,7 +232,7 @@ def fetch_batch(existing_names, candidate_models, focus_hint):
                     url,
                     headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
                     json=payload,
-                    timeout=25
+                    timeout=90
                 )
                 if res.status_code == 404:
                     break  # modello non disponibile: passa al successivo
@@ -383,7 +383,7 @@ def main():
             })
             existing_names.append(f"{item['marca']} {item['modello']}")
             added += 1
-        time.sleep(3.5)
+        time.sleep(15)
 
     if not GEMINI_API_KEY:
         print("[AutoPilot] GEMINI_API_KEY assente: nessun nuovo veicolo generato.")
