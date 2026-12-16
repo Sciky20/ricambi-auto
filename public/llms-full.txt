@@ -43,3 +43,15 @@
 - [Alfa Romeo Giulietta 1.6 JTDm-2 120 CV](https://ricambiautocheck.it/modello/alfa-romeo-giulietta-1-6-jtdm-120/): Batteria `L3 70Ah 720A EFB`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `205/55 R16, 225/45 R17, 225/40 R18`.
 - [Nissan Micra 0.9 IG-T 90 CV](https://ricambiautocheck.it/modello/nissan-micra-k14-0-9-ig-t/): Batteria `L1 50Ah 480A`, misure `207 x 175 x 190 mm (Polo DX)`, gomme `195/55 R16, 205/45 R17`.
 - [Suzuki Vitara 1.4 BoosterJet Hybrid 129 CV](https://ricambiautocheck.it/modello/suzuki-vitara-1-4-boosterjet-hybrid/): Batteria `L2 60Ah 640A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `215/60 R16, 215/55 R17`.
+- [Fiat 500X 1.6 MultiJet 120 CV](https://ricambiautocheck.it/modello/fiat-500x-16-multijet/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `215/60 R16, 215/55 R17, 225/45 R18`.
+- [Volkswagen Polo 1.0 TSI 95 CV](https://ricambiautocheck.it/modello/volkswagen-polo-vi-10-tsi/): Batteria `L2 60Ah 640A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `185/65 R15, 195/55 R16, 215/45 R17`.
+- [Audi Q3 2.0 35 TDI 150 CV](https://ricambiautocheck.it/modello/audi-q3-f3-35-tdi/): Batteria `L4 75Ah 800A AGM`, misure `315 x 175 x 190 mm (Polo DX)`, gomme `215/65 R17, 235/55 R18, 235/50 R19`.
+- [Renault Megane IV 1.5 BluedCi 115 CV](https://ricambiautocheck.it/modello/renault-megane-iv-15-bluedci/): Batteria `L3 70Ah 720A EFB`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `205/55 R16, 205/50 R17, 225/40 R18`.
+- [Kia Picanto 1.0 MPI 67 CV](https://ricambiautocheck.it/modello/kia-picanto-ia-10-mpi/): Batteria `L1 44Ah 420A`, misure `207 x 175 x 190 mm (Polo DX)`, gomme `175/65 R14, 185/55 R15`.
+- [Suzuki Swift IV 1.2 Dualjet Hybrid 83 CV](https://ricambiautocheck.it/modello/suzuki-swift-iv-hybrid/): Batteria `L1 50Ah 480A EFB`, misure `207 x 175 x 190 mm (Polo DX)`, gomme `185/55 R16`.
+- [Volkswagen Passat Variant 2.0 TDI 150 CV](https://ricambiautocheck.it/modello/volkswagen-passat-variant-b8/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `215/55 R17, 235/45 R18`.
+- [Škoda Kamiq 1.0 TSI 95 CV](https://ricambiautocheck.it/modello/skoda-kamiq-10-tsi/): Batteria `L2 60Ah 640A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `205/60 R16, 205/55 R17`.
+- [Citroën C3 Aircross II 1.5 BlueHDi 110 CV](https://ricambiautocheck.it/modello/citroen-c3-aircross-ii-15-bluehdi-110/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo SX)`, gomme `205/60 R16, 215/50 R17`.
+- [Renault Captur II E-Tech Hybrid 145 CV](https://ricambiautocheck.it/modello/renault-captur-e-tech-hybrid-145/): Batteria `L2 60Ah 640A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `215/60 R17, 215/55 R18`.
+- [Fiat Tipo Cross 1.3 MultiJet 95 CV](https://ricambiautocheck.it/modello/fiat-tipo-cross-13-multijet/): Batteria `L2 60Ah 600A AGM`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `215/55 R17`.
+- [Peugeot 308 III 1.2 PureTech 130 CV](https://ricambiautocheck.it/modello/peugeot-308-iii-12-puretech-130/): Batteria `L3 70Ah 760A AGM`, misure `278 x 175 x 190 mm (Polo SX)`, gomme `225/45 R17, 225/40 R18`.
