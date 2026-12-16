@@ -919,7 +919,7 @@ def get_navbar(today_str):
         season_msg = "<strong>ALLERTA INVERNO &amp; START&amp;STOP:</strong> Verifica spunto batteria a freddo e dotazioni catene 7 mm / calze EN 16662-1."
     else:
         season_msg = "<strong>MANUTENZIONE STAGIONALE:</strong> Controlla l'efficienza delle batterie Start&amp;Stop e la mescola delle spazzole tergicristallo."
-    return f"""<div class="season-bar">{season_msg}</div><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">CONFIGURATORE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. {today_str}</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>"""
+    return f"""<div class="season-bar">{season_msg}</div><header class="nav-bar"><div class="nav-in"><a href="/" class="logo-link"><div class="logo-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div><div><div style="display:flex;align-items:center;gap:0.4rem"><span class="font-display" style="font-weight:800;font-size:1.15rem;line-height:1;letter-spacing:-0.03em">RicambiAuto</span><span class="tag-orange" style="font-size:10px;padding:1px 6px;border-radius:4px;font-weight:800">CHECK</span></div><span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:#94a3b8;display:block;margin-top:2px">CONFIGURATORE RICAMBI AUTO &amp; MOTO</span></div></a><div class="nav-menu"><span class="nav-date">Agg. {today_str}</span><a href="/categoria/utilitarie-e-citycar/" class="nav-item">Citycar</a><a href="/categoria/berline-e-compatte/" class="nav-item">Berline</a><a href="/categoria/suv-e-crossover/" class="nav-item">SUV</a><a href="/categoria/auto-ibride/" class="nav-item">Ibride</a><a href="/categoria/moto-e-scooter/" class="nav-item">Moto</a><a href="https://preventivogiusto.vercel.app/?utm_source=ricambiautocheck&amp;utm_medium=navbar" target="_blank" rel="noopener noreferrer" class="nav-item" style="color:#fb923c;font-weight:700">Verifica Preventivo AI</a><a href="/mappa-completa/" class="nav-cta">Catalogo A-Z</a></div></div></header>"""
 
 
 def get_footer(brands_list, din_list, tires_list):
@@ -1964,6 +1964,31 @@ def ensure_unique_head(rel_dir, content):
 
 
 def write_dir_html(rel_dir, html_content):
+    if rel_dir and rel_dir != "mappa-completa" and "</main>" in html_content and "utm_medium=box_articolo" not in html_content:
+        _cta_box = (
+            '<section aria-label="Verifica Preventivo AI" style="max-width:1120px;margin:2.25rem auto 0.5rem;padding:1.5rem;'
+            'background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);border:1px solid rgba(249,115,22,0.4);'
+            'border-radius:14px;box-shadow:0 10px 25px -5px rgba(0,0,0,0.35)">'
+            '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem">'
+            '<div style="flex:1 1 320px">'
+            '<span style="display:inline-block;font-size:11px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;'
+            'color:#fb923c;background:rgba(249,115,22,0.14);border:1px solid rgba(249,115,22,0.3);padding:3px 9px;'
+            'border-radius:6px;margin-bottom:0.65rem">STRUMENTO GRATUITO PER AUTOMOBILISTI</span>'
+            '<h2 style="margin:0 0 0.5rem;font-size:1.25rem;line-height:1.3;font-weight:800;color:#f8fafc">'
+            'Hai gi&agrave; un preventivo del meccanico? Controlla subito se il prezzo &egrave; onesto</h2>'
+            '<p style="margin:0;font-size:0.95rem;line-height:1.55;color:#cbd5e1">'
+            'Carica la foto o il PDF del preventivo su PreventivoGiusto AI: in 5 secondi confronta ogni ricambio '
+            'con i prezzi medi online e ti mostra eventuali alternative compatibili.</p>'
+            '</div>'
+            '<div style="flex:0 0 auto">'
+            '<a href="https://preventivogiusto.vercel.app/?utm_source=ricambiautocheck&amp;utm_medium=box_articolo" '
+            'target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:0.4rem;'
+            'background:#f97316;color:#ffffff;font-weight:800;font-size:0.95rem;padding:0.85rem 1.35rem;'
+            'border-radius:10px;text-decoration:none;box-shadow:0 4px 14px rgba(249,115,22,0.35)">'
+            'Analizza il tuo preventivo gratis &rarr;</a>'
+            '</div></div></section>'
+        )
+        html_content = html_content.replace("</main>", _cta_box + "</main>", 1)
     html_content = ensure_unique_head(rel_dir, html_content)
     target_dir = os.path.join(OUTPUT_DIR, rel_dir) if rel_dir else OUTPUT_DIR
     os.makedirs(target_dir, exist_ok=True)
