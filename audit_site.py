@@ -29,6 +29,7 @@ for f in files:
     base = os.path.relpath(f, ROOT)
     if base.startswith("google") or base == "404.html":
         continue
+    if "preventivogiusto.vercel.app" not in s: err("preventivogiusto-link-mancante", f)
     m = re.search(r"<title>(.*?)</title>", s, re.S)
     t = html.unescape(m.group(1)).strip() if m else ""
     if not t: err("title-vuoto", f)
