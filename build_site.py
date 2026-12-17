@@ -1602,6 +1602,64 @@ def generate_ricambi_hub_page(slug, meta, db, brands_list, din_list, tires_list,
     <p class="aff-note">{AFFILIATE_DISCLAIMER}</p><p style="font-size:0.82rem;margin-top:1rem"><strong>Altri ricambi:</strong> {others}</p></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""
 
 
+def _write_marca_index_page(brands_list, site_domain, site_name, unit_label, disclaimer_text=""):
+    import html as _h
+    sorted_brands = sorted(brands_list, key=lambda b: b["name"].lower())
+    cards = "".join(
+        f'<a href="/marca/{_h.escape(b["slug"], quote=True)}/" '
+        'style="display:flex;justify-content:space-between;align-items:center;padding:14px 16px;'
+        'background:#1e293b;border:1px solid #334155;border-radius:10px;color:#f8fafc;'
+        'text-decoration:none;font-weight:600;gap:10px;">'
+        f'<span>{_h.escape(b["name"])}</span>'
+        '<span style="font-size:12px;color:#cbd5e1;background:#0f172a;padding:3px 8px;'
+        f'border-radius:999px;white-space:nowrap;">{b["count"]} {unit_label}</span></a>'
+        for b in sorted_brands
+    )
+    disc_block = (
+        '<footer style="max-width:1120px;margin:0 auto;padding:18px 18px 36px;'
+        'border-top:1px solid #334155;font-size:12px;color:#94a3b8;line-height:1.6;">'
+        f'<p style="margin:0;">{_h.escape(disclaimer_text)}</p></footer>'
+        if disclaimer_text else ""
+    )
+    page_title = f"Tutte le Marche | {site_name}"
+    page_desc = (
+        f"Elenco completo delle {len(sorted_brands)} marche disponibili su {site_name} "
+        "con accesso diretto a guide, codici e ricambi compatibili."
+    )
+    canonical = f"{site_domain}/marca/"
+    doc = (
+        '<!DOCTYPE html><html lang="it"><head>'
+        '<meta charset="UTF-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
+        f'<title>{_h.escape(page_title)}</title>'
+        f'<meta name="description" content="{_h.escape(page_desc, quote=True)}">'
+        f'<link rel="canonical" href="{_h.escape(canonical, quote=True)}">'
+        '</head><body style="margin:0;background:#0f172a;color:#f8fafc;'
+        'font-family:system-ui,-apple-system,sans-serif;line-height:1.5;">'
+        '<main style="max-width:1120px;margin:0 auto;padding:28px 18px 32px;">'
+        '<nav style="font-size:13px;color:#94a3b8;margin-bottom:14px;">'
+        '<a href="/" style="color:#fb923c;text-decoration:none;">Catalogo</a> / Marche</nav>'
+        '<h1 style="margin:0 0 8px;font-size:28px;">Tutte le marche</h1>'
+        f'<p style="margin:0 0 22px;color:#cbd5e1;font-size:15px;">{_h.escape(page_desc)}</p>'
+        f'<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;">{cards}</div>'
+        f'</main>{disc_block}</body></html>'
+    )
+    write_dir_html("marca", doc)
+
+
+def _ensure_marca_in_sitemap(site_domain, out_dir):
+    import os as _os
+    sm = _os.path.join(out_dir, "sitemap.xml")
+    if not _os.path.isfile(sm):
+        return
+    txt = open(sm, encoding="utf-8").read()
+    loc = f"{site_domain}/marca/"
+    if "<urlset" in txt and f"<loc>{loc}</loc>" not in txt and "</urlset>" in txt:
+        txt = txt.replace("</urlset>", f"<url><loc>{loc}</loc></url>\n</urlset>", 1)
+        with open(sm, "w", encoding="utf-8") as f:
+            f.write(txt)
+
+
 def generate_static_pages(brands_map, brands_list, din_list, tires_list, total_models, today_str):
     for folder, fname, content in [
         ("metodo-di-verifica", "index.html", f"""<!DOCTYPE html><html lang="it"><head>{get_head_assets(f"Protocollo di Verifica Tecnica - {NOME_PORTALE}", "Come verifichiamo sigle DIN, polarità, attacchi tergicristallo e misure pneumatici.", f"{DOMINIO_SITO}/metodo-di-verifica/")}</head><body>{get_navbar(today_str)}<main class="shell-narrow" style="padding-top:2rem"><div class="panel panel-accent panel-cnt" style="font-size:0.9rem;color:var(--muted);line-height:1.7"><h1 class="font-display" style="font-size:1.9rem;color:var(--text);margin-bottom:0.6rem">Protocollo di Verifica Tecnica {NOME_PORTALE}</h1><p style="margin-bottom:1rem">Archivio attivo: <strong>{total_models} veicoli verificati</strong> (aggiornato al {today_str}). Ogni scheda incrocia norme dimensionali europee DIN/EN, posizione dei poli, tecnologie EFB/AGM per Start&amp;Stop e ingombri passaruota.</p><p style="margin-bottom:1rem">Le dimensioni dei vani batteria sono espresse in millimetri (Lunghezza &times; Larghezza &times; Altezza) e confrontate con i codici di primo impianto OEM dei costruttori europei e asiatici.</p><div class="tile-green"><strong style="color:#166534">Segnalazioni tecniche:</strong> <a href="mailto:{CONTACT_EMAIL}" class="font-mono" style="text-decoration:underline">{CONTACT_EMAIL}</a></div></div></main>{get_footer(brands_list, din_list, tires_list)}{COMMON_JS}</body></html>"""),
@@ -2088,6 +2146,7 @@ def main():
         write_dir_html(f"ricambi/{r_slug}", generate_ricambi_hub_page(r_slug, r_meta, db, brands_list, din_list, tires_list, today_str))
 
     generate_static_pages(brands_map, brands_list, din_list, tires_list, len(db), today_str)
+    _write_marca_index_page(brands_list, DOMINIO_SITO, "RicambiAutoCheck", "modelli", "Trasparenza Affiliazione In qualità di Affiliato Amazon, eBay e Awin, questo sito riceve un guadagno dagli acquisti idonei senza costi aggiuntivi per l'utente.")
     write_dir_html("", generate_index_page(db, brands_map, brands_list, din_list, tires_list, today_str))
 
     all_urls = [f"{DOMINIO_SITO}/", f"{DOMINIO_SITO}/mappa-completa/", f"{DOMINIO_SITO}/metodo-di-verifica/", f"{DOMINIO_SITO}/privacy-e-note-legali/"]
@@ -2189,3 +2248,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    _ensure_marca_in_sitemap(DOMINIO_SITO, os.path.join(os.path.dirname(os.path.abspath(__file__)), "public"))
