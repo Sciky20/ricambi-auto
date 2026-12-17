@@ -2232,7 +2232,7 @@ def main():
         out.write(llms_intro + "\n\n## Catalogo Completo Verificato\n" + "\n".join(llms_lines))
 
     with open(os.path.join(OUTPUT_DIR, "robots.txt"), "w", encoding="utf-8") as out:
-        out.write(f"User-agent: *\nAllow: /\nSitemap: {DOMINIO_SITO}/sitemap.xml\n")
+        out.write(f"User-agent: *\nAllow: /\nDisallow: /cdn-cgi/\nSitemap: {DOMINIO_SITO}/sitemap.xml\n")
     with open(os.path.join(OUTPUT_DIR, f"{INDEXNOW_KEY}.txt"), "w", encoding="utf-8") as out:
         out.write(INDEXNOW_KEY)
     pages_dev_src = "https" + "://ricambi-auto.pages.dev/*"
