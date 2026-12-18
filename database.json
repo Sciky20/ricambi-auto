@@ -3091,5 +3091,653 @@
         "text": "Avvia Citroën C3 Aircross II 1.2 PureTech 110 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
       }
     ]
+  },
+  {
+    "id": "audi-a1-gb-10-tfsi-2018-2026",
+    "marca": "Audi",
+    "modello": "A1 Sportback (GB) 1.0 30 TFSI 116 CV (2018-2026)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L2 60Ah 640A AGM (Start&Stop)",
+    "codice_oem": "000915105CC",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "195/55 R16, 215/45 R17",
+    "lampadine_fari": "LED integrato (Fari Full LED OEM) / H7 per versioni base alogene",
+    "filtro_olio": "Mann-Filter W 712/95 / OEM 04E115561H",
+    "filtro_aria": "Mann-Filter C 14 007 / OEM 2R0129620",
+    "filtro_abitacolo": "Mann-Filter FP 26 010 (FreciousPlus) / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 150 anteriori / OEM 2Q0698151",
+    "avviso_compatibilita": "Richiede codifica via diagnosi (VCDS/OBDeleven) in caso di sostituzione batteria con tecnologia AGM.",
+    "fascia_prezzo_batteria": "€110 - €170",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Audi A1 Sportback 1.0 30 TFSI 116 CV la batteria di riferimento è il modello L2 60Ah 640A AGM (codice OEM 000915105CC) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Audi A1 Sportback 1.0 30 TFSI 116 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Audi A1 Sportback 1.0 30 TFSI 116 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A AGM (codice OEM 000915105CC) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Audi A1 Sportback 1.0 30 TFSI 116 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Audi A1 Sportback 1.0 30 TFSI 116 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 195/55 R16, 215/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Audi A1 Sportback 1.0 30 TFSI 116 CV la sigla L2 60Ah 640A AGM, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Audi A1 Sportback 1.0 30 TFSI 116 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Audi A1 Sportback 1.0 30 TFSI 116 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "bmw-serie-1-f40-116d-2019-2024",
+    "marca": "BMW",
+    "modello": "Serie 1 (F40) 116d 116 CV (2019-2024)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "61216805462",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 475 mm Passeggero (Attacco specifico BMW)",
+    "misure_pneumatici": "205/55 R16, 225/45 R17, 225/40 R18",
+    "lampadine_fari": "LED integrato / Bi-LED",
+    "filtro_olio": "Mann-Filter HU 6014 z / OEM 11428575211",
+    "filtro_aria": "Mann-Filter C 27 030 / OEM 13718576856",
+    "filtro_abitacolo": "Mann-Filter CUK 29 005 / OEM 64119382885",
+    "pastiglie_freno": "Brembo P 06 093 anteriori / OEM 34106888457",
+    "avviso_compatibilita": "Necessario azzeramento contatore sostituzione batteria e registrazione IBS tramite centralina.",
+    "fascia_prezzo_batteria": "€140 - €220",
+    "fascia_prezzo_tergi": "€30 - €50",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su BMW Serie 1 116d 116 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 61216805462) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 475 mm Passeggero (Attacco specifico BMW)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su BMW Serie 1 116d 116 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta BMW Serie 1 116d 116 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 61216805462) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su BMW Serie 1 116d 116 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa BMW Serie 1 116d 116 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 475 mm Passeggero (Attacco specifico BMW). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17, 225/40 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su BMW Serie 1 116d 116 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di BMW Serie 1 116d 116 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia BMW Serie 1 116d 116 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-tiguan-allspace-20-tdi-2017-2024",
+    "marca": "Volkswagen",
+    "modello": "Tiguan Allspace 2.0 TDI 150 CV 4Motion (2017-2024)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L4 70Ah 760A AGM (Start&Stop)",
+    "codice_oem": "000915105CE",
+    "dimensioni_batteria_mm": "315 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 530 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "215/65 R17, 235/55 R18, 235/50 R19",
+    "lampadine_fari": "LED / Matrix LED",
+    "filtro_olio": "Mann-Filter HU 7020 z / OEM 03N115562B",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 5Q0129620B",
+    "filtro_abitacolo": "Mann-Filter FP 26 010 / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 126 anteriori / OEM 5WA698151",
+    "avviso_compatibilita": "Compatibile con catene da neve 9 mm su cerchi da 17 pollici. Sistema Start&Stop gestito da sensore IBS.",
+    "fascia_prezzo_batteria": "€150 - €240",
+    "fascia_prezzo_tergi": "€35 - €55",
+    "fascia_prezzo_catene": "€70 - €130",
+    "nota_tecnica_ai": "Su Volkswagen Tiguan Allspace 2.0 TDI 150 CV 4Motion la batteria di riferimento è il modello L4 70Ah 760A AGM (codice OEM 000915105CE) con dimensioni 315 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 530 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Volkswagen Tiguan Allspace 2.0 TDI 150 CV 4Motion.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Volkswagen Tiguan Allspace 2.0 TDI 150 CV 4Motion?",
+        "a": "Il riferimento tecnico è L4 70Ah 760A AGM (codice OEM 000915105CE) con ingombro 315 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Volkswagen Tiguan Allspace 2.0 TDI 150 CV 4Motion?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Volkswagen Tiguan Allspace 2.0 TDI 150 CV 4Motion?",
+        "a": "Spazzole: 650 mm Lato Guida + 530 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 215/65 R17, 235/55 R18, 235/50 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Volkswagen Tiguan Allspace 2.0 TDI 150 CV 4Motion la sigla L4 70Ah 760A AGM, le dimensioni 315 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Volkswagen Tiguan Allspace 2.0 TDI 150 CV 4Motion; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Volkswagen Tiguan Allspace 2.0 TDI 150 CV 4Motion; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "mercedes-benz-classe-a-w177-a180d-2018-2025",
+    "marca": "Mercedes-Benz",
+    "modello": "Classe A (W177) A 180 d 116 CV (2018-2025)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "A0019828208",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 550 mm Passeggero (Attacco Mercedes Specifico)",
+    "misure_pneumatici": "205/60 R16, 205/55 R17, 225/45 R18",
+    "lampadine_fari": "High Performance LED integrati",
+    "filtro_olio": "Mann-Filter HU 711/6 z / OEM 6541801100",
+    "filtro_aria": "Mann-Filter C 27 045 / OEM 6540940000",
+    "filtro_abitacolo": "Mann-Filter CUK 25 007 / OEM 1778302601",
+    "pastiglie_freno": "Brembo P 50 135 anteriori / OEM 0004205504",
+    "avviso_compatibilita": "Presenza di batteria ausiliaria di supporto (Backup battery) nel vano piedi passeggero da verificare durante il tagliando.",
+    "fascia_prezzo_batteria": "€135 - €210",
+    "fascia_prezzo_tergi": "€30 - €50",
+    "fascia_prezzo_catene": "€60 - €120",
+    "nota_tecnica_ai": "Su Mercedes-Benz Classe A A 180 d 116 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM A0019828208) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 550 mm Passeggero (Attacco Mercedes Specifico)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Mercedes-Benz Classe A A 180 d 116 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Mercedes-Benz Classe A A 180 d 116 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM A0019828208) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Mercedes-Benz Classe A A 180 d 116 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Mercedes-Benz Classe A A 180 d 116 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 550 mm Passeggero (Attacco Mercedes Specifico). Pneumatici omologati a libretto: 205/60 R16, 205/55 R17, 225/45 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Mercedes-Benz Classe A A 180 d 116 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Mercedes-Benz Classe A A 180 d 116 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Mercedes-Benz Classe A A 180 d 116 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "audi-q5-fy-40-tdi-2017-2024",
+    "marca": "Audi",
+    "modello": "Q5 (FY) 40 TDI mHEV quattro 204 CV (2020-2024)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L5 92Ah 850A AGM (Start&Stop)",
+    "codice_oem": "000915105CF",
+    "dimensioni_batteria_mm": "353 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 500 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "235/65 R17, 235/60 R18, 235/55 R19",
+    "lampadine_fari": "Matrix LED integrati",
+    "filtro_olio": "Mann-Filter HU 7020 z / OEM 03N115562B",
+    "filtro_aria": "Mann-Filter C 32 002 / OEM 8W0129620",
+    "filtro_abitacolo": "Mann-Filter FP 31 003 / OEM 4M0819439",
+    "pastiglie_freno": "Brembo P 85 156 anteriori / OEM 4M0698151AB",
+    "avviso_compatibilita": "Sistema Mild Hybrid 12V con alternatore-starter a cinghia. Sostituzione batteria principale nel vano bagagli con registrazione obbligatoria via OBD.",
+    "fascia_prezzo_batteria": "€190 - €290",
+    "fascia_prezzo_tergi": "€35 - €60",
+    "fascia_prezzo_catene": "€80 - €150",
+    "nota_tecnica_ai": "Su Audi Q5 40 TDI mHEV quattro 204 CV la batteria di riferimento è il modello L5 92Ah 850A AGM (codice OEM 000915105CF) con dimensioni 353 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 500 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Audi Q5 40 TDI mHEV quattro 204 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Audi Q5 40 TDI mHEV quattro 204 CV?",
+        "a": "Il riferimento tecnico è L5 92Ah 850A AGM (codice OEM 000915105CF) con ingombro 353 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Audi Q5 40 TDI mHEV quattro 204 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Audi Q5 40 TDI mHEV quattro 204 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 500 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 235/65 R17, 235/60 R18, 235/55 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Audi Q5 40 TDI mHEV quattro 204 CV la sigla L5 92Ah 850A AGM, le dimensioni 353 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Audi Q5 40 TDI mHEV quattro 204 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Audi Q5 40 TDI mHEV quattro 204 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "suzuki-vitara-1-5-hybrid-ags",
+    "marca": "Suzuki",
+    "modello": "Vitara 1.5 DualJet Hybrid 115 CV AGS (2022-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 560A AGM (Start&Stop)",
+    "codice_oem": "33610-61M00",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "215/55 R17",
+    "lampadine_fari": "LED integrati / H7 Anabbagliante per versioni base",
+    "filtro_olio": "Mann-Filter W 610/6 / OEM 16510-81403",
+    "filtro_aria": "Mann-Filter C 26 014 / OEM 13780-61M00",
+    "filtro_abitacolo": "Mann-Filter FP 22 011 / OEM 95861-61M00",
+    "pastiglie_freno": "Brembo P 79 036 anteriori / OEM 55810-61M00",
+    "avviso_compatibilita": "Richiede batteria con tecnologia AGM per il corretto funzionamento del sistema ibrido e Start&Stop. Per le catene da neve verificare lo spazio ridotto sul passaruota con cerchi da 17 pollici.",
+    "fascia_prezzo_batteria": "€110 - €160",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Suzuki Vitara 1.5 DualJet Hybrid 115 CV AGS la batteria di riferimento è il modello L2 60Ah 560A AGM (codice OEM 33610-61M00) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Suzuki Vitara 1.5 DualJet Hybrid 115 CV AGS.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Suzuki Vitara 1.5 DualJet Hybrid 115 CV AGS?",
+        "a": "Il riferimento tecnico è L2 60Ah 560A AGM (codice OEM 33610-61M00) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Suzuki Vitara 1.5 DualJet Hybrid 115 CV AGS?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Suzuki Vitara 1.5 DualJet Hybrid 115 CV AGS?",
+        "a": "Spazzole: 650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 215/55 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Suzuki Vitara 1.5 DualJet Hybrid 115 CV AGS la sigla L2 60Ah 560A AGM, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Suzuki Vitara 1.5 DualJet Hybrid 115 CV AGS; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Suzuki Vitara 1.5 DualJet Hybrid 115 CV AGS; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "jeep-avenger-1-2-turbo-mhev",
+    "marca": "Jeep",
+    "modello": "Avenger 1.2 e-Hybrid 100 CV DCT (2023-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "52054326",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "215/60 R16, 215/55 R18",
+    "lampadine_fari": "Full LED",
+    "filtro_olio": "Mann-Filter HU 7010 z / OEM 9855589180",
+    "filtro_aria": "Mann-Filter C 27 034 / OEM 9832786380",
+    "filtro_abitacolo": "Mann-Filter CUK 26 012 / OEM 6479.F6",
+    "pastiglie_freno": "Brembo P 23 186 anteriori / OEM 1682772580",
+    "avviso_compatibilita": "Sistema mild hybrid a 48V con inverter integrato nel cambio a doppia frizione. Sostituzione batteria servizi nel vano motore richiede reset dei parametri BMS tramite diagnosi.",
+    "fascia_prezzo_batteria": "€100 - €150",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€55 - €100",
+    "nota_tecnica_ai": "Su Jeep Avenger 1.2 e-Hybrid 100 CV DCT la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 52054326) con dimensioni 242 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Jeep Avenger 1.2 e-Hybrid 100 CV DCT.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Jeep Avenger 1.2 e-Hybrid 100 CV DCT?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 52054326) con ingombro 242 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Jeep Avenger 1.2 e-Hybrid 100 CV DCT?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Jeep Avenger 1.2 e-Hybrid 100 CV DCT?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 215/60 R16, 215/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Jeep Avenger 1.2 e-Hybrid 100 CV DCT la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Jeep Avenger 1.2 e-Hybrid 100 CV DCT; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Jeep Avenger 1.2 e-Hybrid 100 CV DCT; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "mg-zs-1-5-vti-tech",
+    "marca": "MG",
+    "modello": "ZS 1.5 VTi-tech 106 CV (2017-2024)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L1 50Ah 480A",
+    "codice_oem": "10328905",
+    "dimensioni_batteria_mm": "207 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "205/60 R16, 215/50 R17",
+    "lampadine_fari": "H7 Anabbagliante / HB3 Abbagliante",
+    "filtro_olio": "Mann-Filter W 712/73 / OEM 10173679",
+    "filtro_aria": "Mann-Filter C 24 022 / OEM 10254921",
+    "filtro_abitacolo": "Mann-Filter CU 24 009 / OEM 10291448",
+    "pastiglie_freno": "Ferodo FDB4970 anteriori / OEM 10312455",
+    "avviso_compatibilita": "Verificare attentamente la polarità della batteria (Polo DX) e il posizionamento dei morsetti durante la sostituzione. Per le catene da neve su cerchio da 17 pollici utilizzare modelli con ingombro massimo di 9 mm.",
+    "fascia_prezzo_batteria": "€75 - €120",
+    "fascia_prezzo_tergi": "€18 - €30",
+    "fascia_prezzo_catene": "€45 - €85",
+    "nota_tecnica_ai": "Su MG ZS 1.5 VTi-tech 106 CV la batteria di riferimento è il modello L1 50Ah 480A (codice OEM 10328905) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su MG ZS 1.5 VTi-tech 106 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta MG ZS 1.5 VTi-tech 106 CV?",
+        "a": "Il riferimento tecnico è L1 50Ah 480A (codice OEM 10328905) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su MG ZS 1.5 VTi-tech 106 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa MG ZS 1.5 VTi-tech 106 CV?",
+        "a": "Spazzole: 550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 205/60 R16, 215/50 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su MG ZS 1.5 VTi-tech 106 CV la sigla L1 50Ah 480A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di MG ZS 1.5 VTi-tech 106 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia MG ZS 1.5 VTi-tech 106 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "bmw-serie-3-g20-320d",
+    "marca": "BMW",
+    "modello": "Serie 3 (G20) 320d 190 CV (2018-2026)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L5 95Ah 850A AGM (Start&Stop)",
+    "codice_oem": "61217604803",
+    "dimensioni_batteria_mm": "353 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Speciale BMW)",
+    "misure_pneumatici": "225/50 R17, 225/45 R18",
+    "lampadine_fari": "Full LED OEM Integrato",
+    "filtro_olio": "Mann-Filter HU 6014 z / OEM 11428583898",
+    "filtro_aria": "Mann-Filter C 28 030 / OEM 13718576880",
+    "filtro_abitacolo": "Mann-Filter FP 35 004 / OEM 64119382885",
+    "pastiglie_freno": "Brembo P 06 094 anteriori / OEM 34106888457",
+    "avviso_compatibilita": "Richiesta registrazione batteria (BMS) tramite diagnostica OBD alla sostituzione.",
+    "fascia_prezzo_batteria": "€160 - €260",
+    "fascia_prezzo_tergi": "€30 - €55",
+    "fascia_prezzo_catene": "€70 - €130",
+    "nota_tecnica_ai": "Su BMW Serie 3 320d 190 CV la batteria di riferimento è il modello L5 95Ah 850A AGM (codice OEM 61217604803) con dimensioni 353 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Speciale BMW)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su BMW Serie 3 320d 190 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta BMW Serie 3 320d 190 CV?",
+        "a": "Il riferimento tecnico è L5 95Ah 850A AGM (codice OEM 61217604803) con ingombro 353 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su BMW Serie 3 320d 190 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa BMW Serie 3 320d 190 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Speciale BMW). Pneumatici omologati a libretto: 225/50 R17, 225/45 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su BMW Serie 3 320d 190 CV la sigla L5 95Ah 850A AGM, le dimensioni 353 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di BMW Serie 3 320d 190 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia BMW Serie 3 320d 190 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "audi-a4-b9-35-tfsi",
+    "marca": "Audi",
+    "modello": "A4 Avant (B9) 35 TFSI MHEV 150 CV (2019-2024)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L4 75Ah 800A AGM (Start&Stop)",
+    "codice_oem": "000915105CD",
+    "dimensioni_batteria_mm": "315 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 500 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "225/50 R17, 245/40 R18",
+    "lampadine_fari": "LED Matrix / LED Standard OEM",
+    "filtro_olio": "Mann-Filter HU 6002 z / OEM 06L115562B",
+    "filtro_aria": "Mann-Filter C 29 036 / OEM 8W0133843C",
+    "filtro_abitacolo": "Mann-Filter CUK 26 037 / OEM 4M0819439B",
+    "pastiglie_freno": "Brembo P 85 159 anteriori / OEM 8W0698151AN",
+    "avviso_compatibilita": "Sistema mild-hybrid 12V con batteria ausiliaria di supporto. Richiede reset BMS.",
+    "fascia_prezzo_batteria": "€130 - €210",
+    "fascia_prezzo_tergi": "€25 - €45",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su Audi A4 Avant 35 TFSI MHEV 150 CV la batteria di riferimento è il modello L4 75Ah 800A AGM (codice OEM 000915105CD) con dimensioni 315 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 500 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Audi A4 Avant 35 TFSI MHEV 150 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Audi A4 Avant 35 TFSI MHEV 150 CV?",
+        "a": "Il riferimento tecnico è L4 75Ah 800A AGM (codice OEM 000915105CD) con ingombro 315 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Audi A4 Avant 35 TFSI MHEV 150 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Audi A4 Avant 35 TFSI MHEV 150 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 500 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 225/50 R17, 245/40 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Audi A4 Avant 35 TFSI MHEV 150 CV la sigla L4 75Ah 800A AGM, le dimensioni 315 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Audi A4 Avant 35 TFSI MHEV 150 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Audi A4 Avant 35 TFSI MHEV 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-tiguan-ii-1-5-tsi",
+    "marca": "Volkswagen",
+    "modello": "Tiguan II 1.5 TSI ACT 150 CV (2018-2024)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A EFB (Start&Stop)",
+    "codice_oem": "000915105DB",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 530 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "215/65 R17, 235/55 R18",
+    "lampadine_fari": "H7 / LED OEM",
+    "filtro_olio": "Mann-Filter W 712/95 / OEM 04E115561H",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 5Q0129620B",
+    "filtro_abitacolo": "Mann-Filter FP 26 010 / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 150 anteriori / OEM 5Q0698151D",
+    "avviso_compatibilita": "Verificare presenza sistema disattivazione cilindri ACT. Omologato per catene 9 mm.",
+    "fascia_prezzo_batteria": "€110 - €180",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€65 - €120",
+    "nota_tecnica_ai": "Su Volkswagen Tiguan II 1.5 TSI ACT 150 CV la batteria di riferimento è il modello L3 70Ah 720A EFB (codice OEM 000915105DB) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 530 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Volkswagen Tiguan II 1.5 TSI ACT 150 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Volkswagen Tiguan II 1.5 TSI ACT 150 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A EFB (codice OEM 000915105DB) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Volkswagen Tiguan II 1.5 TSI ACT 150 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Volkswagen Tiguan II 1.5 TSI ACT 150 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 530 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 215/65 R17, 235/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Volkswagen Tiguan II 1.5 TSI ACT 150 CV la sigla L3 70Ah 720A EFB, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Volkswagen Tiguan II 1.5 TSI ACT 150 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Volkswagen Tiguan II 1.5 TSI ACT 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "mercedes-benz-classe-a-w177-a200",
+    "marca": "Mercedes-Benz",
+    "modello": "Classe A (W177) A 200 163 CV (2018-2025)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 760A AGM (Start&Stop)",
+    "codice_oem": "A0019828208",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 480 mm Passeggero (Attacco Bayonet)",
+    "misure_pneumatici": "205/60 R16, 205/55 R17",
+    "lampadine_fari": "LED High Performance OEM",
+    "filtro_olio": "Mann-Filter HU 6013 z / OEM 2821800100",
+    "filtro_aria": "Mann-Filter C 27 051 / OEM 2820940000",
+    "filtro_abitacolo": "Mann-Filter CUK 25 015 / OEM A1778302401",
+    "pastiglie_freno": "Brembo P 50 135 anteriori / OEM 0004205503",
+    "avviso_compatibilita": "Motore co-sviluppato Renault-Nissan (HR13). Freni posteriori con attuatore elettrico EPB.",
+    "fascia_prezzo_batteria": "€125 - €195",
+    "fascia_prezzo_tergi": "€28 - €48",
+    "fascia_prezzo_catene": "€60 - €115",
+    "nota_tecnica_ai": "Su Mercedes-Benz Classe A A 200 163 CV la batteria di riferimento è il modello L3 70Ah 760A AGM (codice OEM A0019828208) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 480 mm Passeggero (Attacco Bayonet)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Mercedes-Benz Classe A A 200 163 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Mercedes-Benz Classe A A 200 163 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 760A AGM (codice OEM A0019828208) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Mercedes-Benz Classe A A 200 163 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Mercedes-Benz Classe A A 200 163 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 480 mm Passeggero (Attacco Bayonet). Pneumatici omologati a libretto: 205/60 R16, 205/55 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Mercedes-Benz Classe A A 200 163 CV la sigla L3 70Ah 760A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Mercedes-Benz Classe A A 200 163 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Mercedes-Benz Classe A A 200 163 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   }
 ]

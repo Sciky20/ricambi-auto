@@ -67,3 +67,5 @@
 - [Audi A4 Avant 2.0 TDI 150 CV](https://ricambiautocheck.it/modello/audi-a4-b9-2-0-tdi-2015-2023/): Batteria `L5 95Ah 850A AGM`, misure `353 x 175 x 190 mm (Polo DX)`, gomme `225/50 R17, 245/40 R18`.
 - [Volkswagen Tiguan II 2.0 TSI 4Motion 190 CV](https://ricambiautocheck.it/modello/volkswagen-tiguan-ad1-2-0-tsi-2016-2024/): Batteria `L4 70Ah 760A AGM`, misure `315 x 175 x 190 mm (Polo DX)`, gomme `215/65 R17, 235/55 R18, 235/50 R19`.
 - [Citroën C3 Aircross II 1.2 PureTech 110 CV](https://ricambiautocheck.it/modello/citroen-c3-aircross-1-2-puretech-2017-2024/): Batteria `L2 60Ah 640A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `195/60 R16, 215/50 R17`.
+- [Audi A1 Sportback 1.0 30 TFSI 116 CV](https://ricambiautocheck.it/modello/audi-a1-gb-10-tfsi-2018-2026/): Batteria `L2 60Ah 640A AGM`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `195/55 R16, 215/45 R17`.
+- [BMW Serie 1 116d 116 CV](https://ricambiautocheck.it/modello/bmw-serie-1-f40-116d-2019-2024/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `205/55 R16, 225/45 R17, 225/40 R18`.
