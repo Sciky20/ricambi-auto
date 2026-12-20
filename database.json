@@ -4387,5 +4387,653 @@
         "text": "Avvia Kia Stonic 1.4 MPI 100 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
       }
     ]
+  },
+  {
+    "id": "seat-leon-iv-20-tdi",
+    "marca": "Seat",
+    "modello": "Leon IV (KL1) 2.0 TDI 150 CV (2020-2026)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "000915105CC",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "225/45 R17, 225/40 R18",
+    "lampadine_fari": "Full LED Integrato",
+    "filtro_olio": "Mann-Filter HU 7020 z / OEM 03N115562",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 5WA129620",
+    "filtro_abitacolo": "Mann-Filter FP 26 010 (Carbonio Attivo) / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 150 anteriori / OEM 5Q0698151D",
+    "avviso_compatibilita": "Richiede registrazione del codice seriale della nuova batteria AGM tramite centralina Gateway (BMS).",
+    "fascia_prezzo_batteria": "€130 - €195",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€55 - €99",
+    "nota_tecnica_ai": "Su Seat Leon IV 2.0 TDI 150 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 000915105CC) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Seat Leon IV 2.0 TDI 150 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Seat Leon IV 2.0 TDI 150 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 000915105CC) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Seat Leon IV 2.0 TDI 150 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Seat Leon IV 2.0 TDI 150 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 225/45 R17, 225/40 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Seat Leon IV 2.0 TDI 150 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Seat Leon IV 2.0 TDI 150 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Seat Leon IV 2.0 TDI 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "mazda-cx-30-20-skyactiv-g",
+    "marca": "Mazda",
+    "modello": "CX-30 2.0 Skyactiv-G M Hybrid 122 CV (2019-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 540A EFB (Start&Stop)",
+    "codice_oem": "PEY5-18-5209B",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco Specifico Mazda)",
+    "misure_pneumatici": "215/65 R16, 215/55 R18",
+    "lampadine_fari": "LED Integrati",
+    "filtro_olio": "Mann-Filter W 610/6 / OEM B6Y1-14-302A",
+    "filtro_aria": "Mann-Filter C 27 034 / OEM PA01-13-3A0",
+    "filtro_abitacolo": "Mann-Filter CU 22 026 / OEM KD45-61-J6X",
+    "pastiglie_freno": "Ferodo FDB4970 anteriori / OEM BDGF-33-28Z",
+    "avviso_compatibilita": "Impianto frenante posteriore con attuatore elettrico EPB: necessita modalità manutenzione diagnostica per cambio pastiglie.",
+    "fascia_prezzo_batteria": "€100 - €160",
+    "fascia_prezzo_tergi": "€30 - €48",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su Mazda CX-30 2.0 Skyactiv-G M Hybrid 122 CV la batteria di riferimento è il modello L2 60Ah 540A EFB (codice OEM PEY5-18-5209B) con dimensioni 242 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco Specifico Mazda)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Mazda CX-30 2.0 Skyactiv-G M Hybrid 122 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Mazda CX-30 2.0 Skyactiv-G M Hybrid 122 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 540A EFB (codice OEM PEY5-18-5209B) con ingombro 242 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Mazda CX-30 2.0 Skyactiv-G M Hybrid 122 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Mazda CX-30 2.0 Skyactiv-G M Hybrid 122 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco Specifico Mazda). Pneumatici omologati a libretto: 215/65 R16, 215/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Mazda CX-30 2.0 Skyactiv-G M Hybrid 122 CV la sigla L2 60Ah 540A EFB, le dimensioni 242 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Mazda CX-30 2.0 Skyactiv-G M Hybrid 122 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Mazda CX-30 2.0 Skyactiv-G M Hybrid 122 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "suzuki-vitara-14-boosterjet",
+    "marca": "Suzuki",
+    "modello": "Vitara IV 1.4 BoosterJet 140 CV (2015-2020)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L1 50Ah 480A (Standard)",
+    "codice_oem": "33610-61M10",
+    "dimensioni_batteria_mm": "207 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "215/55 R17",
+    "lampadine_fari": "H11 Anabbagliante / HB3 Abbagliante (o LED sui livelli superiori)",
+    "filtro_olio": "Mann-Filter W 610/6 / OEM 16510-82703",
+    "filtro_aria": "Mann-Filter C 22 033 / OEM 13780-61M00",
+    "filtro_abitacolo": "Mann-Filter CU 19 019 / OEM 95861-61M00",
+    "pastiglie_freno": "Ferodo FDB4864 anteriori / OEM 55810-61M00",
+    "avviso_compatibilita": "Versioni 4WD AllGrip: verificare tolleranza passaruota e uso catene da neve (consigliate catene sottili 9 mm o ragni).",
+    "fascia_prezzo_batteria": "€75 - €120",
+    "fascia_prezzo_tergi": "€18 - €30",
+    "fascia_prezzo_catene": "€45 - €85",
+    "nota_tecnica_ai": "Su Suzuki Vitara IV 1.4 BoosterJet 140 CV la batteria di riferimento è il modello L1 50Ah 480A (codice OEM 33610-61M10) con dimensioni 207 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Suzuki Vitara IV 1.4 BoosterJet 140 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Suzuki Vitara IV 1.4 BoosterJet 140 CV?",
+        "a": "Il riferimento tecnico è L1 50Ah 480A (codice OEM 33610-61M10) con ingombro 207 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Suzuki Vitara IV 1.4 BoosterJet 140 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Suzuki Vitara IV 1.4 BoosterJet 140 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 215/55 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Suzuki Vitara IV 1.4 BoosterJet 140 CV la sigla L1 50Ah 480A, le dimensioni 207 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Suzuki Vitara IV 1.4 BoosterJet 140 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Suzuki Vitara IV 1.4 BoosterJet 140 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "skoda-scala-10-tsi",
+    "marca": "Škoda",
+    "modello": "Scala 1.0 TSI 115 CV (2019-2026)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "000915105EB",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "195/60 R16, 205/50 R17, 205/45 R18",
+    "lampadine_fari": "H7 / LED",
+    "filtro_olio": "Mann-Filter HU 7020 z / OEM 04E115561H",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 04C129620A",
+    "filtro_abitacolo": "Mann-Filter FP 26 010 / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 158 anteriori / OEM 2Q0698151G",
+    "avviso_compatibilita": "Piattaforma MQB A0: compatibile con catene da neve tradizionali solo con pneumatici da 16 pollici (195/60 R16).",
+    "fascia_prezzo_batteria": "€95 - €150",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€45 - €89",
+    "nota_tecnica_ai": "Su Škoda Scala 1.0 TSI 115 CV la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 000915105EB) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Škoda Scala 1.0 TSI 115 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Škoda Scala 1.0 TSI 115 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 000915105EB) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Škoda Scala 1.0 TSI 115 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Škoda Scala 1.0 TSI 115 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 195/60 R16, 205/50 R17, 205/45 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Škoda Scala 1.0 TSI 115 CV la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Škoda Scala 1.0 TSI 115 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Škoda Scala 1.0 TSI 115 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-golf-8-1-5-etsi",
+    "marca": "Volkswagen",
+    "modello": "Golf VIII 1.5 eTSI ACT OPF 150 CV DSG (2019-2026)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "000915105CD",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "205/55 R16, 225/45 R17, 225/40 R18",
+    "lampadine_fari": "Full LED integrati",
+    "filtro_olio": "Mann-Filter HU 6002 z / OEM 04E115561H",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 04E129620",
+    "filtro_abitacolo": "Mann-Filter FP 26 010 (Biofunctional) / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 150 anteriori / OEM 5Q0698151D",
+    "avviso_compatibilita": "Richiede batteria AGM obbligatoria per sistema mild-hybrid 48V e codifica diagnostica per sostituzione batteria.",
+    "fascia_prezzo_batteria": "€130 - €210",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€55 - €95",
+    "nota_tecnica_ai": "Su Volkswagen Golf VIII 1.5 eTSI ACT OPF 150 CV DSG la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 000915105CD) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Volkswagen Golf VIII 1.5 eTSI ACT OPF 150 CV DSG.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Volkswagen Golf VIII 1.5 eTSI ACT OPF 150 CV DSG?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 000915105CD) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Volkswagen Golf VIII 1.5 eTSI ACT OPF 150 CV DSG?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Volkswagen Golf VIII 1.5 eTSI ACT OPF 150 CV DSG?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17, 225/40 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Volkswagen Golf VIII 1.5 eTSI ACT OPF 150 CV DSG la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Volkswagen Golf VIII 1.5 eTSI ACT OPF 150 CV DSG; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Volkswagen Golf VIII 1.5 eTSI ACT OPF 150 CV DSG; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "nissan-qashqai-2-1-5-dci",
+    "marca": "Nissan",
+    "modello": "Qashqai II 1.5 dCi 115 CV (2018-2021)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A EFB (Start&Stop)",
+    "codice_oem": "KE24170S00NY",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Bayonet)",
+    "misure_pneumatici": "215/65 R16, 215/60 R17, 215/55 R18, 225/45 R19",
+    "lampadine_fari": "H7 Anabbagliante / LED",
+    "filtro_olio": "Mann-Filter W 7015 / OEM 152095CB0A",
+    "filtro_aria": "Mann-Filter C 25 040 / OEM 165464EA0A",
+    "filtro_abitacolo": "Mann-Filter CU 25 007 / OEM 272774BU0A",
+    "pastiglie_freno": "Brembo P 56 099 anteriori / OEM D10604EA0A",
+    "avviso_compatibilita": "Motore Renault K9K rivisto, verificare attacco tubazioni filtro gasolio e presenza sensore livello urea AdBlue.",
+    "fascia_prezzo_batteria": "€110 - €175",
+    "fascia_prezzo_tergi": "€22 - €38",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su Nissan Qashqai II 1.5 dCi 115 CV la batteria di riferimento è il modello L3 70Ah 720A EFB (codice OEM KE24170S00NY) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Bayonet)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Nissan Qashqai II 1.5 dCi 115 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Nissan Qashqai II 1.5 dCi 115 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A EFB (codice OEM KE24170S00NY) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Nissan Qashqai II 1.5 dCi 115 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Nissan Qashqai II 1.5 dCi 115 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Bayonet). Pneumatici omologati a libretto: 215/65 R16, 215/60 R17, 215/55 R18, 225/45 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Nissan Qashqai II 1.5 dCi 115 CV la sigla L3 70Ah 720A EFB, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Nissan Qashqai II 1.5 dCi 115 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Nissan Qashqai II 1.5 dCi 115 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "jeep-compass-4xe-phev",
+    "marca": "Jeep",
+    "modello": "Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6 (2020-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Servizi 12V)",
+    "codice_oem": "51955639",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco Speciale Jeep)",
+    "misure_pneumatici": "215/65 R16, 235/55 R17, 235/45 R19, 235/40 R20",
+    "lampadine_fari": "Full LED",
+    "filtro_olio": "Mann-Filter HU 6003 z / OEM 55263623",
+    "filtro_aria": "Mann-Filter C 27 042 / OEM 51958824",
+    "filtro_abitacolo": "Mann-Filter FP 25 003 / OEM 68406048AA",
+    "pastiglie_freno": "Brembo P 23 183 anteriori / OEM 68398436AA",
+    "avviso_compatibilita": "Sistema ibrido plug-in con batteria di trazione ad alta tensione; per manutenzione freni anteriori attivare la modalità service tramite OBD.",
+    "fascia_prezzo_batteria": "€125 - €195",
+    "fascia_prezzo_tergi": "€28 - €45",
+    "fascia_prezzo_catene": "€70 - €120",
+    "nota_tecnica_ai": "Su Jeep Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6 la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 51955639) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco Speciale Jeep)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Jeep Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Jeep Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 51955639) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Jeep Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Jeep Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco Speciale Jeep). Pneumatici omologati a libretto: 215/65 R16, 235/55 R17, 235/45 R19, 235/40 R20."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Jeep Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6 la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Jeep Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Jeep Compass II 1.3 T4 4xe Plug-In Hybrid 190 CV AT6; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "alfa-romeo-giulietta-1-4-tb-multiair",
+    "marca": "Alfa Romeo",
+    "modello": "Giulietta 1.4 TB MultiAir 150 CV (2014-2020)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 720A EFB (Start&Stop)",
+    "codice_oem": "51832458",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "225/45 R17, 225/40 R18",
+    "lampadine_fari": "H7 Anabbagliante / H1 Abbagliante",
+    "filtro_olio": "Mann-Filter HU 932/6 x / OEM 71754230",
+    "filtro_aria": "Mann-Filter C 28 012 / OEM 51834241",
+    "filtro_abitacolo": "Mann-Filter CUK 2004 / OEM 77366348",
+    "pastiglie_freno": "Brembo P 23 115 anteriori / OEM 77365611",
+    "avviso_compatibilita": "Verificare il sistema Start&Stop e l'attuatore del modulo MultiAir durante i tagliandi.",
+    "fascia_prezzo_batteria": "€110 - €175",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€55 - €95",
+    "nota_tecnica_ai": "Su Alfa Romeo Giulietta 1.4 TB MultiAir 150 CV la batteria di riferimento è il modello L3 70Ah 720A EFB (codice OEM 51832458) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Alfa Romeo Giulietta 1.4 TB MultiAir 150 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Alfa Romeo Giulietta 1.4 TB MultiAir 150 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A EFB (codice OEM 51832458) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Alfa Romeo Giulietta 1.4 TB MultiAir 150 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Alfa Romeo Giulietta 1.4 TB MultiAir 150 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 225/45 R17, 225/40 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Alfa Romeo Giulietta 1.4 TB MultiAir 150 CV la sigla L3 70Ah 720A EFB, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Alfa Romeo Giulietta 1.4 TB MultiAir 150 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Alfa Romeo Giulietta 1.4 TB MultiAir 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "nissan-juke-i-1-5-dci",
+    "marca": "Nissan",
+    "modello": "Juke I 1.5 dCi 110 CV (2010-2019)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L1 50Ah 480A Standard",
+    "codice_oem": "KE241-55S00-NY",
+    "dimensioni_batteria_mm": "207 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "550 mm Lato Guida + 380 mm Passeggero (Attacco a Gancio)",
+    "misure_pneumatici": "205/60 R16, 215/55 R17",
+    "lampadine_fari": "H4 Bi-alogeno",
+    "filtro_olio": "Mann-Filter W 7015 / OEM 1520900Q0F",
+    "filtro_aria": "Mann-Filter C 20 029 / OEM 1654600Q1H",
+    "filtro_abitacolo": "Mann-Filter CU 19 004 / OEM 272771KA4A",
+    "pastiglie_freno": "Brembo P 56 062 anteriori / OEM 410601KK0A",
+    "avviso_compatibilita": "Controllare il serraggio del collettore aspirazione e lo stato del filtro gasolio nei cicli invernali.",
+    "fascia_prezzo_batteria": "€75 - €120",
+    "fascia_prezzo_tergi": "€18 - €30",
+    "fascia_prezzo_catene": "€45 - €80",
+    "nota_tecnica_ai": "Su Nissan Juke I 1.5 dCi 110 CV la batteria di riferimento è il modello L1 50Ah 480A Standard (codice OEM KE241-55S00-NY) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (550 mm Lato Guida + 380 mm Passeggero (Attacco a Gancio)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Nissan Juke I 1.5 dCi 110 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Nissan Juke I 1.5 dCi 110 CV?",
+        "a": "Il riferimento tecnico è L1 50Ah 480A Standard (codice OEM KE241-55S00-NY) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Nissan Juke I 1.5 dCi 110 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Nissan Juke I 1.5 dCi 110 CV?",
+        "a": "Spazzole: 550 mm Lato Guida + 380 mm Passeggero (Attacco a Gancio). Pneumatici omologati a libretto: 205/60 R16, 215/55 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Nissan Juke I 1.5 dCi 110 CV la sigla L1 50Ah 480A Standard, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Nissan Juke I 1.5 dCi 110 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Nissan Juke I 1.5 dCi 110 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "hyundai-ix35-1-7-crdi",
+    "marca": "Hyundai",
+    "modello": "ix35 1.7 CRDi 116 CV (2010-2015)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 75Ah 720A Standard",
+    "codice_oem": "37110-2S680",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco a Gancio)",
+    "misure_pneumatici": "215/70 R16, 225/60 R17, 225/55 R18",
+    "lampadine_fari": "H7 Anabbagliante / H1 Abbagliante",
+    "filtro_olio": "Mann-Filter HU 711/4 x / OEM 26320-2F000",
+    "filtro_aria": "Mann-Filter C 27 029 / OEM 28113-2S000",
+    "filtro_abitacolo": "Mann-Filter CU 24 009 / OEM 97133-2E260",
+    "pastiglie_freno": "Brembo P 30 041 anteriori / OEM 58101-2SA70",
+    "avviso_compatibilita": "Attenzione al verso del polo (Polo SX): verificare la lunghezza dei cavi sul duomo anteriore.",
+    "fascia_prezzo_batteria": "€100 - €160",
+    "fascia_prezzo_tergi": "€20 - €35",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su Hyundai ix35 1.7 CRDi 116 CV la batteria di riferimento è il modello L3 75Ah 720A Standard (codice OEM 37110-2S680) con dimensioni 278 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco a Gancio)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Hyundai ix35 1.7 CRDi 116 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Hyundai ix35 1.7 CRDi 116 CV?",
+        "a": "Il riferimento tecnico è L3 75Ah 720A Standard (codice OEM 37110-2S680) con ingombro 278 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Hyundai ix35 1.7 CRDi 116 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Hyundai ix35 1.7 CRDi 116 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco a Gancio). Pneumatici omologati a libretto: 215/70 R16, 225/60 R17, 225/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Hyundai ix35 1.7 CRDi 116 CV la sigla L3 75Ah 720A Standard, le dimensioni 278 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Hyundai ix35 1.7 CRDi 116 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Hyundai ix35 1.7 CRDi 116 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-golf-vii-1-4-tsi",
+    "marca": "Volkswagen",
+    "modello": "Golf VII 1.4 TSI 125 CV (2014-2019)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "000915105CC",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "205/55 R16, 225/45 R17",
+    "lampadine_fari": "H7 Anabbagliante / H15 Abbagliante",
+    "filtro_olio": "Mann-Filter W 712/94 / OEM 04E115561H",
+    "filtro_aria": "Mann-Filter C 30 005 / OEM 5Q0129620B",
+    "filtro_abitacolo": "Mann-Filter CUK 26 009 / OEM 5Q0819653",
+    "pastiglie_freno": "Brembo P 85 126 anteriori / OEM 5Q0698151D",
+    "avviso_compatibilita": "Sostituzione batteria richiede la codifica del nuovo seriale nella centralina Gateway.",
+    "fascia_prezzo_batteria": "€95 - €150",
+    "fascia_prezzo_tergi": "€25 - €40",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Volkswagen Golf VII 1.4 TSI 125 CV la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 000915105CC) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Volkswagen Golf VII 1.4 TSI 125 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Volkswagen Golf VII 1.4 TSI 125 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 000915105CC) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Volkswagen Golf VII 1.4 TSI 125 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Volkswagen Golf VII 1.4 TSI 125 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Volkswagen Golf VII 1.4 TSI 125 CV la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Volkswagen Golf VII 1.4 TSI 125 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Volkswagen Golf VII 1.4 TSI 125 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "fiat-tipo-station-wagon-1-0-t3",
+    "marca": "Fiat",
+    "modello": "Tipo Station Wagon 1.0 T3 FireFly 100 CV (2020-2024)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L2 60Ah 600A EFB",
+    "codice_oem": "51832675",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 380 mm Passeggero (Attacco Speciale Fiat)",
+    "misure_pneumatici": "205/55 R16, 225/45 R17",
+    "lampadine_fari": "H7 per anabbaglianti / H7 per abbaglianti",
+    "filtro_olio": "Mann-Filter HU 6013 z / OEM 55268567",
+    "filtro_aria": "Mann-Filter C 27 034 / OEM 52055614",
+    "filtro_abitacolo": "Mann-Filter CU 22 011 / OEM 77367311",
+    "pastiglie_freno": "Brembo P 23 158 anteriori / OEM 77368361",
+    "avviso_compatibilita": "Impianto frenante anteriore con pinze TRW. Verificare usura cavi sensori.",
+    "fascia_prezzo_batteria": "€85 - €135",
+    "fascia_prezzo_tergi": "€20 - €35",
+    "fascia_prezzo_catene": "€55 - €99",
+    "nota_tecnica_ai": "Su Fiat Tipo Station Wagon 1.0 T3 FireFly 100 CV la batteria di riferimento è il modello L2 60Ah 600A EFB (codice OEM 51832675) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 380 mm Passeggero (Attacco Speciale Fiat)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Fiat Tipo Station Wagon 1.0 T3 FireFly 100 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Fiat Tipo Station Wagon 1.0 T3 FireFly 100 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 600A EFB (codice OEM 51832675) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Fiat Tipo Station Wagon 1.0 T3 FireFly 100 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Fiat Tipo Station Wagon 1.0 T3 FireFly 100 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 380 mm Passeggero (Attacco Speciale Fiat). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Fiat Tipo Station Wagon 1.0 T3 FireFly 100 CV la sigla L2 60Ah 600A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Fiat Tipo Station Wagon 1.0 T3 FireFly 100 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Fiat Tipo Station Wagon 1.0 T3 FireFly 100 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   }
 ]
