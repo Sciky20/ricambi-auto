@@ -12,7 +12,8 @@
       ],
       "match_all": [
         "batteria",
-        "jeep renegade"
+        "l3",
+        "70ah"
       ],
       "match_none": [
         "caricabatteria",
@@ -69,7 +70,8 @@
       ],
       "match_all": [
         "batteria",
-        "dacia sandero"
+        "l2",
+        "60ah"
       ],
       "match_none": [
         "caricabatteria",
