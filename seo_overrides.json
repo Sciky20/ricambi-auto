@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "pages": {
+    "guida/sostituzione-jeep-renegade/index.html": {
+      "description": "Guida batteria e tagliando Jeep Renegade 1.6 MultiJet e 1.0 T3: specifica L3 70Ah 720A EFB/AGM, filtri olio/aria/abitacolo e spazzole compatibili."
+    },
+    "modello/jeep-renegade/index.html": {
+      "description": "Ricambi Jeep Renegade 1.6 MultiJet e 1.0 T3: batteria L3 70Ah 720A EFB/AGM, kit tagliando, filtri e spazzole Bosch Aerotwin con specifiche tecniche."
+    },
+    "modello/dacia-sandero-3/index.html": {
+      "description": "Ricambi Dacia Sandero e Stepway III: batteria L2 60Ah 640A EFB, kit tagliando, filtri olio/aria/abitacolo e spazzole Bosch Aerotwin compatibili."
+    }
+  }
+}

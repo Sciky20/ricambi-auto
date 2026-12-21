@@ -32,7 +32,9 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-        run: python build_site.py
+        run: |
+          python build_site.py
+          python apply_growth_upgrades.py
 
       - name: Salva modifiche su GitHub
         run: |

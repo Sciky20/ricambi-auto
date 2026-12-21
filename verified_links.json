@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "affiliate_tag": "ricambiauto-21",
+  "entries": [
+    {
+      "id": "jeep-renegade-batteria",
+      "slot": "batteria",
+      "merchant": "amazon",
+      "pages": [
+        "modello/jeep-renegade/index.html",
+        "guida/sostituzione-jeep-renegade/index.html"
+      ],
+      "match_all": [
+        "batteria",
+        "jeep renegade"
+      ],
+      "match_none": [
+        "caricabatteria",
+        "chiave"
+      ],
+      "label": "Batteria L3 70Ah 720A EFB/AGM (da verificare)",
+      "asin": "",
+      "direct_url": "",
+      "verified_at": "",
+      "enabled": false
+    },
+    {
+      "id": "jeep-renegade-spazzole",
+      "slot": "spazzole",
+      "merchant": "amazon",
+      "pages": [
+        "modello/jeep-renegade/index.html",
+        "guida/sostituzione-jeep-renegade/index.html"
+      ],
+      "match_all": [
+        "spazzole",
+        "jeep renegade"
+      ],
+      "label": "Spazzole tergicristallo Bosch Aerotwin (da verificare)",
+      "asin": "",
+      "direct_url": "",
+      "verified_at": "",
+      "enabled": false
+    },
+    {
+      "id": "jeep-renegade-filtro-olio",
+      "slot": "filtro-olio",
+      "merchant": "amazon",
+      "pages": [
+        "modello/jeep-renegade/index.html",
+        "guida/sostituzione-jeep-renegade/index.html"
+      ],
+      "match_all": [
+        "filtro olio",
+        "jeep renegade"
+      ],
+      "label": "Filtro olio Jeep Renegade 1.6 MultiJet / 1.0 T3",
+      "asin": "",
+      "direct_url": "",
+      "verified_at": "",
+      "enabled": false
+    },
+    {
+      "id": "dacia-sandero-3-batteria",
+      "slot": "batteria",
+      "merchant": "amazon",
+      "pages": [
+        "modello/dacia-sandero-3/index.html"
+      ],
+      "match_all": [
+        "batteria",
+        "dacia sandero"
+      ],
+      "match_none": [
+        "caricabatteria",
+        "chiave"
+      ],
+      "label": "Batteria L2 60Ah 640A EFB (da verificare)",
+      "asin": "",
+      "direct_url": "",
+      "verified_at": "",
+      "enabled": false
+    },
+    {
+      "id": "dacia-sandero-3-spazzole",
+      "slot": "spazzole",
+      "merchant": "amazon",
+      "pages": [
+        "modello/dacia-sandero-3/index.html"
+      ],
+      "match_all": [
+        "spazzole",
+        "dacia sandero"
+      ],
+      "label": "Spazzole tergicristallo Bosch Aerotwin Sandero III",
+      "asin": "",
+      "direct_url": "",
+      "verified_at": "",
+      "enabled": false
+    },
+    {
+      "id": "dacia-sandero-3-filtro-olio",
+      "slot": "filtro-olio",
+      "merchant": "amazon",
+      "pages": [
+        "modello/dacia-sandero-3/index.html"
+      ],
+      "match_all": [
+        "filtro olio",
+        "dacia sandero"
+      ],
+      "label": "Filtro olio Dacia Sandero e Stepway III",
+      "asin": "",
+      "direct_url": "",
+      "verified_at": "",
+      "enabled": false
+    }
+  ]
+}
