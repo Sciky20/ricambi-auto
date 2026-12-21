@@ -36,6 +36,7 @@ jobs:
           python build_site.py
           python optimize_affiliate_queries.py
           python apply_growth_upgrades.py
+          python optimize_pg_funnel.py
       - name: Salva modifiche su GitHub
         run: |
           git config user.name "github-actions[bot]"
