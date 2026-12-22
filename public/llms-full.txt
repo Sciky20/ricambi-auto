@@ -114,3 +114,15 @@
 - [Renault Arkana 1.3 TCe Mild Hybrid 140 CV EDC](https://ricambiautocheck.it/modello/renault-arkana-1-3-tce-hybrid/): Batteria `L3 70Ah 720A EFB`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `215/60 R17, 215/55 R18`.
 - [Volkswagen Golf VI 2.0 TDI 140 CV](https://ricambiautocheck.it/modello/volkswagen-golf-vi-2-0-tdi/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `205/55 R16, 225/45 R17`.
 - [Citroën C3 Picasso 1.4 VTi 95 CV](https://ricambiautocheck.it/modello/citroen-c3-picasso-1-4-vti/): Batteria `L2 50Ah 480A`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `195/55 R16, 205/45 R17`.
+- [Citroën C1 II 1.0 VTi 72 CV](https://ricambiautocheck.it/modello/citroen-c1-ii-1-0-vti/): Batteria `L1 50Ah 420A`, misure `207 x 175 x 190 mm (Polo SX)`, gomme `165/65 R14, 165/60 R15`.
+- [Opel Astra J 1.3 CDTI 95 CV](https://ricambiautocheck.it/modello/opel-astra-j-1-3-cdti/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `205/60 R16, 215/50 R17`.
+- [Ford EcoSport II 1.5 TDCi 95 CV](https://ricambiautocheck.it/modello/ford-ecosport-ii-1-5-tdci/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `205/60 R16, 205/50 R17`.
+- [Volkswagen up! 1.0 MPI 60 CV](https://ricambiautocheck.it/modello/volkswagen-up-1-0-mpi/): Batteria `L1 44Ah 440A`, misure `207 x 175 x 190 mm (Polo SX)`, gomme `165/70 R14, 185/55 R15`.
+- [Alfa Romeo Stelvio 2.2 Turbo D 190 CV Q4](https://ricambiautocheck.it/modello/alfa-romeo-stelvio-2-2-turbo-d/): Batteria `L5 95Ah 850A AGM`, misure `353 x 175 x 190 mm (Polo DX)`, gomme `235/65 R17, 235/55 R19, 255/45 R20`.
+- [Hyundai Tucson III 1.7 CRDi 115 CV](https://ricambiautocheck.it/modello/hyundai-tucson-iii-1-7-crdi-2015-2018/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo SX)`, gomme `215/70 R16, 225/60 R17, 245/45 R19`.
+- [Renault Megane IV 1.3 TCe FAP 140 CV](https://ricambiautocheck.it/modello/renault-megane-iv-1-3-tce-140/): Batteria `L3 70Ah 720A EFB`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `205/55 R16, 205/50 R17`.
+- [Ford EcoSport II 1.0 EcoBoost 125 CV](https://ricambiautocheck.it/modello/ford-ecosport-ii-1-0-ecoboost-125/): Batteria `L2 60Ah 600A EFB`, misure `242 x 175 x 190 mm (Polo DX)`, gomme `205/60 R16, 205/50 R17`.
+- [Kia Sportage VI 1.6 T-GDI HEV 215 CV](https://ricambiautocheck.it/modello/kia-sportage-vi-1-6-tgdi-hybrid-2024/): Batteria `L3 70Ah 720A AGM`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `235/50 R19, 235/55 R18`.
+- [Peugeot 3008 III 1.2 Hybrid e-DSC6 136 CV](https://ricambiautocheck.it/modello/peugeot-3008-iii-hybrid-2024/): Batteria `L3 70Ah 760A EFB`, misure `278 x 175 x 190 mm (Polo DX)`, gomme `235/50 R19, 235/55 R18`.
+- [Volkswagen Tiguan III 2.0 TDI SCR 150 CV DSG](https://ricambiautocheck.it/modello/volkswagen-tiguan-iii-2024/): Batteria `L4 75Ah 730A AGM`, misure `315 x 175 x 190 mm (Polo DX)`, gomme `235/55 R18, 235/50 R19, 255/40 R20`.
+- [Toyota C-HR II 1.8 Hybrid 140 CV](https://ricambiautocheck.it/modello/toyota-c-hr-ii-hybrid-2023/): Batteria `L1 45Ah 330A AGM`, misure `207 x 175 x 190 mm (Polo DX)`, gomme `215/60 R17, 225/50 R18, 245/45 R19`.
