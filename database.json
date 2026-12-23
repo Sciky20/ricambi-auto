@@ -6277,5 +6277,653 @@
         "text": "Avvia Toyota C-HR II 1.8 Hybrid 140 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
       }
     ]
+  },
+  {
+    "id": "suzuki-ignis-iii-1-2-dualjet-hybrid-2020-2026",
+    "marca": "Suzuki",
+    "modello": "Ignis III 1.2 Dualjet Hybrid (2020-2026)",
+    "categoria": "Auto Ibride e Citycar",
+    "codice_batteria_din": "L0 42Ah 360A AGM (Start&Stop)",
+    "codice_oem": "33610-63R00",
+    "dimensioni_batteria_mm": "175 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "500 mm Lato Guida + 400 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "175/60 R16, 185/55 R16",
+    "lampadine_fari": "LED Integrati / H4",
+    "filtro_olio": "Mann-Filter W 610/6 / OEM 16510-81403",
+    "filtro_aria": "Mann-Filter C 17 003 / OEM 13780-62R00",
+    "filtro_abitacolo": "Mann-Filter CU 18 001 / OEM 95860-63R00",
+    "pastiglie_freno": "Brembo P 79 030 anteriori / OEM 55810-63R50",
+    "avviso_compatibilita": "Richiede batteria AGM specifica per sistema mild-hybrid 12V SHVS e reset service.",
+    "fascia_prezzo_batteria": "€85 - €130",
+    "fascia_prezzo_tergi": "€18 - €30",
+    "fascia_prezzo_catene": "€40 - €75",
+    "nota_tecnica_ai": "Su Suzuki Ignis III 1.2 Dualjet Hybrid la batteria di riferimento è il modello L0 42Ah 360A AGM (codice OEM 33610-63R00) con dimensioni 175 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (500 mm Lato Guida + 400 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Suzuki Ignis III 1.2 Dualjet Hybrid.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Suzuki Ignis III 1.2 Dualjet Hybrid?",
+        "a": "Il riferimento tecnico è L0 42Ah 360A AGM (codice OEM 33610-63R00) con ingombro 175 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Suzuki Ignis III 1.2 Dualjet Hybrid?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Suzuki Ignis III 1.2 Dualjet Hybrid?",
+        "a": "Spazzole: 500 mm Lato Guida + 400 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 175/60 R16, 185/55 R16."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Suzuki Ignis III 1.2 Dualjet Hybrid la sigla L0 42Ah 360A AGM, le dimensioni 175 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Suzuki Ignis III 1.2 Dualjet Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Suzuki Ignis III 1.2 Dualjet Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "bmw-x1-f48-sdr18d-2015-2022",
+    "marca": "BMW",
+    "modello": "X1 (F48) sDrive18d 150 CV (2015-2022)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L5 95Ah 850A AGM (Start&Stop)",
+    "codice_oem": "61217555719",
+    "dimensioni_batteria_mm": "353 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab Specifico)",
+    "misure_pneumatici": "225/55 R17, 225/50 R18",
+    "lampadine_fari": "H7 / LED",
+    "filtro_olio": "Mann-Filter HU 6014 z / OEM 11428575211",
+    "filtro_aria": "Mann-Filter C 29 024 / OEM 13718576151",
+    "filtro_abitacolo": "Mann-Filter CUK 25 005 / OEM 64119289848",
+    "pastiglie_freno": "Brembo P 06 088 anteriori / OEM 34106884577",
+    "avviso_compatibilita": "Necessaria registrazione sostituzione batteria tramite diagnosi (BMS) e utilizzo catene 9 mm o ragno.",
+    "fascia_prezzo_batteria": "€160 - €260",
+    "fascia_prezzo_tergi": "€30 - €50",
+    "fascia_prezzo_catene": "€60 - €120",
+    "nota_tecnica_ai": "Su BMW X1 sDrive18d 150 CV la batteria di riferimento è il modello L5 95Ah 850A AGM (codice OEM 61217555719) con dimensioni 353 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab Specifico)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su BMW X1 sDrive18d 150 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta BMW X1 sDrive18d 150 CV?",
+        "a": "Il riferimento tecnico è L5 95Ah 850A AGM (codice OEM 61217555719) con ingombro 353 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su BMW X1 sDrive18d 150 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa BMW X1 sDrive18d 150 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab Specifico). Pneumatici omologati a libretto: 225/55 R17, 225/50 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su BMW X1 sDrive18d 150 CV la sigla L5 95Ah 850A AGM, le dimensioni 353 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di BMW X1 sDrive18d 150 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia BMW X1 sDrive18d 150 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "hyundai-ix35-2-0-crdi-2010-2015",
+    "marca": "Hyundai",
+    "modello": "ix35 2.0 CRDI 4WD 136 CV (2010-2015)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 75Ah 720A (Standard)",
+    "codice_oem": "37110-2S680",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "225/60 R17, 225/55 R18",
+    "lampadine_fari": "H7 Anabbagliante / H7 Abbagliante",
+    "filtro_olio": "Mann-Filter HU 7010 z / OEM 26320-2F000",
+    "filtro_aria": "Mann-Filter C 27 028 / OEM 28113-2S000",
+    "filtro_abitacolo": "Mann-Filter CU 24 004 / OEM 97133-2E250",
+    "pastiglie_freno": "Brembo P 30 041 anteriori / OEM 58101-2SA70",
+    "avviso_compatibilita": "Verificare tolleranza passaruota per catene da neve; consigliato l'uso di catene 9 mm o calze omologate.",
+    "fascia_prezzo_batteria": "€100 - €160",
+    "fascia_prezzo_tergi": "€18 - €30",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Hyundai ix35 2.0 CRDI 4WD 136 CV la batteria di riferimento è il modello L3 75Ah 720A (codice OEM 37110-2S680) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Hyundai ix35 2.0 CRDI 4WD 136 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Hyundai ix35 2.0 CRDI 4WD 136 CV?",
+        "a": "Il riferimento tecnico è L3 75Ah 720A (codice OEM 37110-2S680) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Hyundai ix35 2.0 CRDI 4WD 136 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Hyundai ix35 2.0 CRDI 4WD 136 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 225/60 R17, 225/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Hyundai ix35 2.0 CRDI 4WD 136 CV la sigla L3 75Ah 720A, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Hyundai ix35 2.0 CRDI 4WD 136 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Hyundai ix35 2.0 CRDI 4WD 136 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "hyundai-tucson-iii-1-6-gdi-132",
+    "marca": "Hyundai",
+    "modello": "Tucson III 1.6 GDI 132 CV (2015-2020)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 680A DIN",
+    "codice_oem": "37110-C1100",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo SX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "215/70 R16, 225/60 R17, 245/45 R19",
+    "lampadine_fari": "H7 Anabbagliante, H7 Abbagliante",
+    "filtro_olio": "Mann-Filter W 811/80 / OEM 26300-35504",
+    "filtro_aria": "Mann-Filter C 26 014 / OEM 28113-D3100",
+    "filtro_abitacolo": "Mann-Filter FP 24 012 / OEM 97133-D1000",
+    "pastiglie_freno": "Brembo P 30 065 anteriori / OEM 58101-D3A70",
+    "avviso_compatibilita": "Motore aspirato a iniezione diretta. Verificare gioco valvole e stato delle candele ogni 60.000 km. Per le catene da neve su cerchio da 19 pollici verificare spazio passaruota.",
+    "fascia_prezzo_batteria": "€90 - €150",
+    "fascia_prezzo_tergi": "€22 - €38",
+    "fascia_prezzo_catene": "€55 - €99",
+    "nota_tecnica_ai": "Su Hyundai Tucson III 1.6 GDI 132 CV la batteria di riferimento è il modello L3 70Ah 680A DIN (codice OEM 37110-C1100) con dimensioni 278 x 175 x 190 mm (Polo SX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Hyundai Tucson III 1.6 GDI 132 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Hyundai Tucson III 1.6 GDI 132 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 680A DIN (codice OEM 37110-C1100) con ingombro 278 x 175 x 190 mm (Polo SX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Hyundai Tucson III 1.6 GDI 132 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Hyundai Tucson III 1.6 GDI 132 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 215/70 R16, 225/60 R17, 245/45 R19."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Hyundai Tucson III 1.6 GDI 132 CV la sigla L3 70Ah 680A DIN, le dimensioni 278 x 175 x 190 mm (Polo SX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Hyundai Tucson III 1.6 GDI 132 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Hyundai Tucson III 1.6 GDI 132 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "renault-captur-i-0-9-tce-90-cv-2013-2019",
+    "marca": "Renault",
+    "modello": "Captur I 0.9 TCe 90 CV (2013-2019)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "244109403R",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "205/60 R16, 205/55 R17",
+    "lampadine_fari": "H4 Anabbagliante/Abbagliante",
+    "filtro_olio": "Mann-Filter W 7015 / OEM 152085084R",
+    "filtro_aria": "Mann-Filter C 27 030 / OEM 165463033R",
+    "filtro_abitacolo": "Mann-Filter CUK 2235 / OEM 272773539R",
+    "pastiglie_freno": "Brembo P 68 043 anteriori / OEM 410600030R",
+    "avviso_compatibilita": "Controllo serraggio collettori e verifica integrità manicotti turbocompressore consigliati ai tagliandi. Catene da neve da 9 mm per pneumatici 16 pollici.",
+    "fascia_prezzo_batteria": "€90 - €140",
+    "fascia_prezzo_tergi": "€20 - €35",
+    "fascia_prezzo_catene": "€45 - €80",
+    "nota_tecnica_ai": "Su Renault Captur I 0.9 TCe 90 CV la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 244109403R) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Renault Captur I 0.9 TCe 90 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Renault Captur I 0.9 TCe 90 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 244109403R) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Renault Captur I 0.9 TCe 90 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Renault Captur I 0.9 TCe 90 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 400 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 205/60 R16, 205/55 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Renault Captur I 0.9 TCe 90 CV la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Renault Captur I 0.9 TCe 90 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Renault Captur I 0.9 TCe 90 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "audi-a3-sportback-8p-2-0-tdi",
+    "marca": "Audi",
+    "modello": "A3 Sportback (8P) 2.0 TDI 140 CV (2004-2013)",
+    "categoria": "Auto Berline e Compatte",
+    "codice_batteria_din": "L3 70Ah 720A AGM",
+    "codice_oem": "0092S40080",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 475 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "205/55 R16, 225/45 R17",
+    "lampadine_fari": "H7 Anabbagliante / H7 Abbagliante",
+    "filtro_olio": "Mann-Filter HU 719/7 x / OEM 071115562C",
+    "filtro_aria": "Mann-Filter C 35 154 / OEM 1K0129620D",
+    "filtro_abitacolo": "Mann-Filter CU 2939 / OEM 1K0819644",
+    "pastiglie_freno": "Brembo P 85 075 anteriori / OEM 3C0698151A",
+    "avviso_compatibilita": "Verificare diametro dischi freno anteriori (288mm o 312mm) prima dell'acquisto delle pastiglie.",
+    "fascia_prezzo_batteria": "€110 - €170",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Audi A3 Sportback 2.0 TDI 140 CV la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 0092S40080) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 475 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Audi A3 Sportback 2.0 TDI 140 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Audi A3 Sportback 2.0 TDI 140 CV?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 0092S40080) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Audi A3 Sportback 2.0 TDI 140 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Audi A3 Sportback 2.0 TDI 140 CV?",
+        "a": "Spazzole: 600 mm Lato Guida + 475 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 205/55 R16, 225/45 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Audi A3 Sportback 2.0 TDI 140 CV la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Audi A3 Sportback 2.0 TDI 140 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Audi A3 Sportback 2.0 TDI 140 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "fiat-panda-169-1-3-multijet",
+    "marca": "Fiat",
+    "modello": "Panda (169) 1.3 JTD 16V 4x4 (2004-2012)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L1 50Ah 480A",
+    "codice_oem": "51832442",
+    "dimensioni_batteria_mm": "207 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Unificato)",
+    "misure_pneumatici": "165/70 R14, 185/65 R14",
+    "lampadine_fari": "H4 Anabbagliante/Abbagliante",
+    "filtro_olio": "Mann-Filter HU 712/2 x / OEM 73500049",
+    "filtro_aria": "Mann-Filter C 27 024 / OEM 55187123",
+    "filtro_abitacolo": "Mann-Filter CU 2140 / OEM 46723321",
+    "pastiglie_freno": "Brembo P 23 085 anteriori / OEM 77362254",
+    "avviso_compatibilita": "Versione 4x4 dotata di ponte posteriore specifico; attenzione alle trasmissioni durante il sollevamento.",
+    "fascia_prezzo_batteria": "€65 - €105",
+    "fascia_prezzo_tergi": "€15 - €28",
+    "fascia_prezzo_catene": "€40 - €75",
+    "nota_tecnica_ai": "Su Fiat Panda 1.3 JTD 16V 4x4 la batteria di riferimento è il modello L1 50Ah 480A (codice OEM 51832442) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Unificato)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Fiat Panda 1.3 JTD 16V 4x4.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Fiat Panda 1.3 JTD 16V 4x4?",
+        "a": "Il riferimento tecnico è L1 50Ah 480A (codice OEM 51832442) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Fiat Panda 1.3 JTD 16V 4x4?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Fiat Panda 1.3 JTD 16V 4x4?",
+        "a": "Spazzole: 550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Unificato). Pneumatici omologati a libretto: 165/70 R14, 185/65 R14."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Fiat Panda 1.3 JTD 16V 4x4 la sigla L1 50Ah 480A, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Fiat Panda 1.3 JTD 16V 4x4; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Fiat Panda 1.3 JTD 16V 4x4; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "citroen-c3-max-1-2-puretech",
+    "marca": "Citroën",
+    "modello": "C3 IV 1.2 PureTech 100 CV (2024-2026)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "9818812880",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button)",
+    "misure_pneumatici": "195/65 R15, 205/50 R17",
+    "lampadine_fari": "LED integrati",
+    "filtro_olio": "Mann-Filter HU 712/8 x / OEM 9818944780",
+    "filtro_aria": "Mann-Filter C 27 034 / OEM 9813958980",
+    "filtro_abitacolo": "Mann-Filter FP 24 012 / OEM 9807572580",
+    "pastiglie_freno": "Brembo P 61 118 anteriori / OEM 1619730580",
+    "avviso_compatibilita": "Richiede olio a specifica PSA B71 2010 per la cinghia a bagno d'olio.",
+    "fascia_prezzo_batteria": "€95 - €150",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Citroën C3 IV 1.2 PureTech 100 CV la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 9818812880) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Citroën C3 IV 1.2 PureTech 100 CV.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Citroën C3 IV 1.2 PureTech 100 CV?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 9818812880) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Citroën C3 IV 1.2 PureTech 100 CV?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Citroën C3 IV 1.2 PureTech 100 CV?",
+        "a": "Spazzole: 650 mm Lato Guida + 400 mm Passeggero (Attacco Push Button). Pneumatici omologati a libretto: 195/65 R15, 205/50 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Citroën C3 IV 1.2 PureTech 100 CV la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Citroën C3 IV 1.2 PureTech 100 CV; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Citroën C3 IV 1.2 PureTech 100 CV; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "fiat-panda-mhev-2025",
+    "marca": "Fiat",
+    "modello": "Pandina 1.0 Hybrid (2024-2026)",
+    "categoria": "Auto Utilitarie e Citycar",
+    "codice_batteria_din": "L1 50Ah 480A EFB (Start&Stop)",
+    "codice_oem": "52054378",
+    "dimensioni_batteria_mm": "207 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "175/65 R14, 185/65 R15",
+    "lampadine_fari": "H4 Anabbagliante/Abbagliante",
+    "filtro_olio": "Mann-Filter W 610/6 / OEM 55278385",
+    "filtro_aria": "Mann-Filter C 27 024 / OEM 51888998",
+    "filtro_abitacolo": "Mann-Filter CU 21 003 / OEM 77366607",
+    "pastiglie_freno": "Brembo P 23 118 anteriori / OEM 77367335",
+    "avviso_compatibilita": "Sistema BSG a 12V con batteria ausiliaria di supporto nel vano motore.",
+    "fascia_prezzo_batteria": "€75 - €120",
+    "fascia_prezzo_tergi": "€15 - €28",
+    "fascia_prezzo_catene": "€40 - €75",
+    "nota_tecnica_ai": "Su Fiat Pandina 1.0 Hybrid la batteria di riferimento è il modello L1 50Ah 480A EFB (codice OEM 52054378) con dimensioni 207 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Fiat Pandina 1.0 Hybrid.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Fiat Pandina 1.0 Hybrid?",
+        "a": "Il riferimento tecnico è L1 50Ah 480A EFB (codice OEM 52054378) con ingombro 207 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Fiat Pandina 1.0 Hybrid?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Fiat Pandina 1.0 Hybrid?",
+        "a": "Spazzole: 600 mm Lato Guida + 380 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 175/65 R14, 185/65 R15."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Fiat Pandina 1.0 Hybrid la sigla L1 50Ah 480A EFB, le dimensioni 207 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Fiat Pandina 1.0 Hybrid; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Fiat Pandina 1.0 Hybrid; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "alfa-romeo-tonale-diesel",
+    "marca": "Alfa Romeo",
+    "modello": "Tonale 1.6 Diesel 130 CV DCT (2022-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L3 70Ah 720A AGM (Start&Stop)",
+    "codice_oem": "50552341",
+    "dimensioni_batteria_mm": "278 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "650 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "215/60 R17, 235/50 R19, 235/40 R20",
+    "lampadine_fari": "Full LED Matrix",
+    "filtro_olio": "Mann-Filter HU 7010 z / OEM 55282531",
+    "filtro_aria": "Mann-Filter C 28 016 / OEM 52058412",
+    "filtro_abitacolo": "Mann-Filter FP 28 001 / OEM 68436034AA",
+    "pastiglie_freno": "Brembo P 23 192 anteriori / OEM 77368310",
+    "avviso_compatibilita": "Sostituzione pastiglie posteriori richiede procedura sblocco EPB via diagnosi.",
+    "fascia_prezzo_batteria": "€130 - €210",
+    "fascia_prezzo_tergi": "€25 - €45",
+    "fascia_prezzo_catene": "€60 - €110",
+    "nota_tecnica_ai": "Su Alfa Romeo Tonale 1.6 Diesel 130 CV DCT la batteria di riferimento è il modello L3 70Ah 720A AGM (codice OEM 50552341) con dimensioni 278 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (650 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Alfa Romeo Tonale 1.6 Diesel 130 CV DCT.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Alfa Romeo Tonale 1.6 Diesel 130 CV DCT?",
+        "a": "Il riferimento tecnico è L3 70Ah 720A AGM (codice OEM 50552341) con ingombro 278 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Alfa Romeo Tonale 1.6 Diesel 130 CV DCT?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Alfa Romeo Tonale 1.6 Diesel 130 CV DCT?",
+        "a": "Spazzole: 650 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 215/60 R17, 235/50 R19, 235/40 R20."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Alfa Romeo Tonale 1.6 Diesel 130 CV DCT la sigla L3 70Ah 720A AGM, le dimensioni 278 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Alfa Romeo Tonale 1.6 Diesel 130 CV DCT; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Alfa Romeo Tonale 1.6 Diesel 130 CV DCT; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "mg-zs-ev-suv",
+    "marca": "MG",
+    "modello": "ZS 1.0 T-GDI Automatic (2020-2024)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 540A Standard",
+    "codice_oem": "10321554",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard)",
+    "misure_pneumatici": "215/55 R17",
+    "lampadine_fari": "H7 Anabbagliante",
+    "filtro_olio": "Bosch F 026 407 157 / OEM 10293847",
+    "filtro_aria": "Bosch F 026 400 562 / OEM 10284759",
+    "filtro_abitacolo": "Bosch P 9364 / OEM 10332849",
+    "pastiglie_freno": "Ferodo FDB4989 anteriori / OEM 10392817",
+    "avviso_compatibilita": "Verificare il corretto posizionamento dei morsetti batteria per evitare spie motore.",
+    "fascia_prezzo_batteria": "€85 - €135",
+    "fascia_prezzo_tergi": "€18 - €30",
+    "fascia_prezzo_catene": "€45 - €85",
+    "nota_tecnica_ai": "Su MG ZS 1.0 T-GDI Automatic la batteria di riferimento è il modello L2 60Ah 540A Standard (codice OEM 10321554) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su MG ZS 1.0 T-GDI Automatic.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta MG ZS 1.0 T-GDI Automatic?",
+        "a": "Il riferimento tecnico è L2 60Ah 540A Standard (codice OEM 10321554) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su MG ZS 1.0 T-GDI Automatic?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa MG ZS 1.0 T-GDI Automatic?",
+        "a": "Spazzole: 550 mm Lato Guida + 450 mm Passeggero (Attacco Gancio Standard). Pneumatici omologati a libretto: 215/55 R17."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su MG ZS 1.0 T-GDI Automatic la sigla L2 60Ah 540A Standard, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di MG ZS 1.0 T-GDI Automatic; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia MG ZS 1.0 T-GDI Automatic; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
+  },
+  {
+    "id": "jeep-avenger-benzina",
+    "marca": "Jeep",
+    "modello": "Avenger 1.2 Turbo 100 CV Manuale (2023-2026)",
+    "categoria": "SUV e Crossover",
+    "codice_batteria_din": "L2 60Ah 640A EFB (Start&Stop)",
+    "codice_oem": "9818812880",
+    "dimensioni_batteria_mm": "242 x 175 x 190 mm (Polo DX)",
+    "spazzole_tergicristallo": "600 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)",
+    "misure_pneumatici": "215/60 R16, 215/55 R18",
+    "lampadine_fari": "Full LED",
+    "filtro_olio": "Mann-Filter HU 712/8 x / OEM 9818944780",
+    "filtro_aria": "Mann-Filter C 27 034 / OEM 9813958980",
+    "filtro_abitacolo": "Mann-Filter CUK 29 005 / OEM 68423984AA",
+    "pastiglie_freno": "Brembo P 23 188 anteriori / OEM 77368305",
+    "avviso_compatibilita": "Piattaforma CMP: utilizzare esclusivamente lubrificanti certificati Stellantis FPW9.5535/03.",
+    "fascia_prezzo_batteria": "€95 - €150",
+    "fascia_prezzo_tergi": "€22 - €35",
+    "fascia_prezzo_catene": "€50 - €95",
+    "nota_tecnica_ai": "Su Jeep Avenger 1.2 Turbo 100 CV Manuale la batteria di riferimento è il modello L2 60Ah 640A EFB (codice OEM 9818812880) con dimensioni 242 x 175 x 190 mm (Polo DX). Rispetta sempre la tecnologia richiesta dal costruttore (EFB o AGM per versioni con Start&Stop) e controlla lunghezza e attacco delle spazzole (600 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab)) prima dell'ordine.",
+    "sintomo_guasto_ai": "Avviamento difficoltoso al mattino, messaggio Start&Stop non disponibile sul cruscotto o reset dell'orologio su Jeep Avenger 1.2 Turbo 100 CV Manuale.",
+    "faq_ai": [
+      {
+        "q": "Quale batteria monta Jeep Avenger 1.2 Turbo 100 CV Manuale?",
+        "a": "Il riferimento tecnico è L2 60Ah 640A EFB (codice OEM 9818812880) con ingombro 242 x 175 x 190 mm (Polo DX)."
+      },
+      {
+        "q": "Posso montare una batteria con più Ampere (Ah o CCA) su Jeep Avenger 1.2 Turbo 100 CV Manuale?",
+        "a": "Sì, purché le dimensioni esterne in millimetri, il bordo inferiore di fissaggio e la posizione del polo positivo siano identici."
+      },
+      {
+        "q": "Quali misure di spazzole e pneumatici usa Jeep Avenger 1.2 Turbo 100 CV Manuale?",
+        "a": "Spazzole: 600 mm Lato Guida + 450 mm Passeggero (Attacco Pinch Tab). Pneumatici omologati a libretto: 215/60 R16, 215/55 R18."
+      }
+    ],
+    "guida_passi_ai": [
+      {
+        "name": "Verifica codice DIN, misure e tecnologia",
+        "text": "Controlla sull'etichetta della batteria installata su Jeep Avenger 1.2 Turbo 100 CV Manuale la sigla L2 60Ah 640A EFB, le dimensioni 242 x 175 x 190 mm (Polo DX) e la posizione del polo positivo."
+      },
+      {
+        "name": "Scollegamento morsetti a quadro spento",
+        "text": "Spegni il motore, estrai la chiave e attendi 5 minuti per lo spegnimento delle centraline di Jeep Avenger 1.2 Turbo 100 CV Manuale; scollega prima il morsetto negativo nero e poi il positivo rosso."
+      },
+      {
+        "name": "Montaggio nuova batteria e staffa di blocco",
+        "text": "Allenta il fermo inferiore alla base del vano, estrai la batteria esaurita verticalmente, inserisci la nuova e fissa saldamente la staffa prima di collegare prima il polo positivo e poi il negativo."
+      },
+      {
+        "name": "Avviamento e calibrazione spie cruscotto",
+        "text": "Avvia Jeep Avenger 1.2 Turbo 100 CV Manuale; se compare la spia servosterzo o ESP, ruota il volante a fine corsa a destra e a sinistra per completare l'apprendimento."
+      }
+    ]
   }
 ]
