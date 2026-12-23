@@ -41,7 +41,7 @@ for f in files:
     else: descs[d].append(f)
     if not re.search(r'<meta[^>]+name=["\']viewport["\']', s, re.I): err("viewport-mancante", f)
     if not re.search(r"<h1[\s>]", s): err("h1-mancante", f)
-    if "Affiliato Amazon, eBay e Awin" not in s: err("disclaimer-affiliati-mancante", f)
+    if "Affiliato Amazon, ricevo un guadagno" not in s: err("disclaimer-affiliati-mancante", f)
     mc = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', s, re.I)
     if not mc: err("canonical-mancante", f)
     elif base != "404.html":
