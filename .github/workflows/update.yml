@@ -26,7 +26,7 @@ jobs:
       - name: Espandi catalogo veicoli (Auto-Pilot)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python auto_pilot.py
+        run: echo "Pausa aggiunta nuovi modelli fino al 2027-01-12 (osservazione GSC)"
 
       - name: Genera portale HTML e Sitemap
         env:
